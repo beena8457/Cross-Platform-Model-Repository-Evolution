@@ -70,8 +70,6 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 
 ## Directory and file information
 
-This section lists the main files in each directory so that the repository is self-contained without a separate file-manifest CSV.
-
 ### Root files
 
 | File | Type | Rows | Size | Description |
