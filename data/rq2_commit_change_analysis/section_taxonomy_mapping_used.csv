@@ -1,0 +1,1587 @@
+model_id,section_text,section_category
+BAAI/bge-base-en-v1.5,BGE Reranker,Applications_Intended_Use
+BAAI/bge-base-en-v1.5,Usage for Reranker,Applications_Intended_Use
+BAAI/bge-base-en-v1.5,"corpus in retrieval task can still use encode() or encode_corpus(), since they don't need instruction",Applications_Intended_Use
+BAAI/bge-base-en-v1.5,Compute token embeddings,Architecture_Technical_Details
+BAAI/bge-base-en-v1.5,BAAI Embedding,Artifacts_Noise
+BAAI/bge-base-en-v1.5,Sentences we want sentence embeddings for,Artifacts_Noise
+BAAI/bge-base-en-v1.5,"encoded_input = tokenizer([instruction + q for q in queries], padding=True, truncation=True, return_tensors='pt')",Artifacts_Noise
+BAAI/bge-base-en-v1.5,"for s2p(short query to long passage) retrieval task, add an instruction to query (not add instruction for passages)",Artifacts_Noise
+BAAI/bge-base-en-v1.5,"for s2p(short query to long passage) retrieval task, please use encode_queries() which will automatically add the instruction to each query",Artifacts_Noise
+BAAI/bge-base-en-v1.5,"for s2p(short query to long passage) retrieval task, suggest to use encode_queries() which will automatically add the instruction to each query",Artifacts_Noise
+BAAI/bge-base-en-v1.5,Load model from HuggingFace Hub,Data_Datasets
+BAAI/bge-base-en-v1.5,Evaluation,Evaluation_Benchmarks
+BAAI/bge-base-en-v1.5,Citation,Licensing_Citation_Authorship
+BAAI/bge-base-en-v1.5,Contact,Licensing_Citation_Authorship
+BAAI/bge-base-en-v1.5,License,Licensing_Citation_Authorship
+BAAI/bge-base-en-v1.5,News,Model_Overview
+BAAI/bge-base-en-v1.5,Frequently asked questions,Resources_Community
+BAAI/bge-base-en-v1.5,Model List,Resources_Community
+BAAI/bge-base-en-v1.5,model_output and model_output_ort are identical,Resources_Community
+BAAI/bge-base-en-v1.5,Train,Training
+BAAI/bge-base-en-v1.5,"Perform pooling. In this case, cls pooling.",Usage_Inference
+BAAI/bge-base-en-v1.5,Tokenize sentences,Usage_Inference
+BAAI/bge-base-en-v1.5,Usage,Usage_Inference
+BAAI/bge-base-en-v1.5,Usage for Embedding Model,Usage_Inference
+BAAI/bge-base-en-v1.5,normalize embeddings,Usage_Inference
+BAAI/bge-large-en-v1.5,BGE Reranker,Applications_Intended_Use
+BAAI/bge-large-en-v1.5,Usage for Reranker,Applications_Intended_Use
+BAAI/bge-large-en-v1.5,corpus in retrieval task can still use encode() or encode_corpus(),Applications_Intended_Use
+BAAI/bge-large-en-v1.5,"corpus in retrieval task can still use encode() or encode_corpus(), since they don't need instruction",Applications_Intended_Use
+BAAI/bge-large-en-v1.5,Compute token embeddings,Architecture_Technical_Details
+BAAI/bge-large-en-v1.5,BAAI Embedding,Artifacts_Noise
+BAAI/bge-large-en-v1.5,Sentences we want sentence embeddings for,Artifacts_Noise
+BAAI/bge-large-en-v1.5,"encoded_input = tokenizer([instruction + q for q in queries], padding=True, truncation=True, return_tensors='pt')",Artifacts_Noise
+BAAI/bge-large-en-v1.5,"for retrieval task, add an instruction to query",Artifacts_Noise
+BAAI/bge-large-en-v1.5,"for retrieval task, please use encode_queries() which will automatically add the instruction to each query",Artifacts_Noise
+BAAI/bge-large-en-v1.5,"for s2p(short query to long passage) retrieval task, add an instruction to query (not add instruction for passages)",Artifacts_Noise
+BAAI/bge-large-en-v1.5,"for s2p(short query to long passage) retrieval task, suggest to use encode_queries() which will automatically add the instruction to each query",Artifacts_Noise
+BAAI/bge-large-en-v1.5,Load model from HuggingFace Hub,Data_Datasets
+BAAI/bge-large-en-v1.5,Evaluation,Evaluation_Benchmarks
+BAAI/bge-large-en-v1.5,Citation,Licensing_Citation_Authorship
+BAAI/bge-large-en-v1.5,Contact,Licensing_Citation_Authorship
+BAAI/bge-large-en-v1.5,License,Licensing_Citation_Authorship
+BAAI/bge-large-en-v1.5,News,Model_Overview
+BAAI/bge-large-en-v1.5,Frequently asked questions,Resources_Community
+BAAI/bge-large-en-v1.5,Model List,Resources_Community
+BAAI/bge-large-en-v1.5,model_output and model_output_ort are identical,Resources_Community
+BAAI/bge-large-en-v1.5,Train,Training
+BAAI/bge-large-en-v1.5,"Perform pooling. In this case, cls pooling.",Usage_Inference
+BAAI/bge-large-en-v1.5,Tokenize sentences,Usage_Inference
+BAAI/bge-large-en-v1.5,Usage,Usage_Inference
+BAAI/bge-large-en-v1.5,Usage for Embedding Model,Usage_Inference
+BAAI/bge-large-en-v1.5,normalize embeddings,Usage_Inference
+BAAI/bge-m3,Compute score for text pairs,Architecture_Technical_Details
+BAAI/bge-m3,Full Model Architecture,Architecture_Technical_Details
+BAAI/bge-m3,Model Specs,Architecture_Technical_Details
+BAAI/bge-m3,Specs,Architecture_Technical_Details
+BAAI/bge-m3,compute the scores via lexical mathcing,Architecture_Technical_Details
+BAAI/bge-m3,"'colbert': [0.7796499729156494, 0.4621465802192688, 0.4523794651031494, 0.7898575067520142],",Artifacts_Noise
+BAAI/bge-m3,"'colbert+sparse+dense': [0.6013619303703308, 0.3255828022956848, 0.32089319825172424, 0.6232916116714478]",Artifacts_Noise
+BAAI/bge-m3,"'colbert+sparse+dense': [0.6366440653800964, 0.3531297743320465, 0.3487969636917114, 0.6618075370788574]",Artifacts_Noise
+BAAI/bge-m3,"'dense': [0.6259765625, 0.347412109375, 0.349853515625, 0.67822265625],",Artifacts_Noise
+BAAI/bge-m3,"'sparse': [0.05865478515625, 0.0026397705078125, 0.0, 0.0540771484375],",Artifacts_Noise
+BAAI/bge-m3,"'sparse': [0.195556640625, 0.00879669189453125, 0.0, 0.1802978515625],",Artifacts_Noise
+BAAI/bge-m3,"'sparse+dense': [0.482503205537796, 0.23454029858112335, 0.2332356721162796, 0.5122477412223816],",Artifacts_Noise
+BAAI/bge-m3,"'sparse+dense': [0.5266395211219788, 0.2692706882953644, 0.2691181004047394, 0.563307523727417],",Artifacts_Noise
+BAAI/bge-m3,0.0,Artifacts_Noise
+BAAI/bge-m3,0.19554901123046875,Artifacts_Noise
+BAAI/bge-m3,0.4620,Artifacts_Noise
+BAAI/bge-m3,0.7797,Artifacts_Noise
+BAAI/bge-m3,BGE-M3,Artifacts_Noise
+BAAI/bge-m3,Generate Embedding for text,Artifacts_Noise
+BAAI/bge-m3,"[[0.6265, 0.3477], [0.3499, 0.678 ]]",Artifacts_Noise
+BAAI/bge-m3,"[{'What': 0.08356, 'is': 0.0814, 'B': 0.1296, 'GE': 0.252, 'M': 0.1702, '3': 0.2695, '?': 0.04092},",Artifacts_Noise
+BAAI/bge-m3,you can see the weight for each token:,Artifacts_Noise
+BAAI/bge-m3,{,Artifacts_Noise
+BAAI/bge-m3,"{'De': 0.05005, 'fin': 0.1368, 'ation': 0.04498, 'of': 0.0633, 'BM': 0.2515, '25': 0.3335}]",Artifacts_Noise
+BAAI/bge-m3,{MODEL_NAME},Artifacts_Noise
+BAAI/bge-m3,},Artifacts_Noise
+BAAI/bge-m3,Benchmarks from the open-source community,Evaluation_Benchmarks
+BAAI/bge-m3,Evaluation,Evaluation_Benchmarks
+BAAI/bge-m3,Evaluation Results,Evaluation_Benchmarks
+BAAI/bge-m3,Our results,Evaluation_Benchmarks
+BAAI/bge-m3,Acknowledgement,Licensing_Citation_Authorship
+BAAI/bge-m3,"BGE-M3 ([paper](https://arxiv.org/pdf/2402.03216.pdf), [code](https://github.com/FlagOpen/FlagEmbedding/tree/master/FlagEmbedding/BGE_M3))",Licensing_Citation_Authorship
+BAAI/bge-m3,Citation,Licensing_Citation_Authorship
+BAAI/bge-m3,Citing & Authors,Licensing_Citation_Authorship
+BAAI/bge-m3,News:,Model_Overview
+BAAI/bge-m3,FAQ,Resources_Community
+BAAI/bge-m3,Models,Resources_Community
+BAAI/bge-m3,Training,Training
+BAAI/bge-m3,Usage,Usage_Inference
+BAAI/bge-m3,Usage (Sentence-Transformers),Usage_Inference
+BAAI/bge-reranker-v2-m3,Reranker,Applications_Intended_Use
+BAAI/bge-reranker-v2-m3,Using FlagEmbedding,Artifacts_Noise
+BAAI/bge-reranker-v2-m3,"You can map the scores into 0-1 by set ""normalize=True"", which will apply sigmoid function to the score",Artifacts_Noise
+BAAI/bge-reranker-v2-m3,"reranker = FlagLLMReranker('BAAI/bge-reranker-v2-gemma', use_bf16=True) # You can also set use_bf16=True to speed up computation with a slight performance degradation",Artifacts_Noise
+BAAI/bge-reranker-v2-m3,"reranker = LayerWiseFlagLLMReranker('BAAI/bge-reranker-v2-minicpm-layerwise', use_bf16=True) # You can also set use_bf16=True to speed up computation with a slight performance degradation",Artifacts_Noise
+BAAI/bge-reranker-v2-m3,Data Format,Data_Datasets
+BAAI/bge-reranker-v2-m3,Using Huggingface transformers,Data_Datasets
+BAAI/bge-reranker-v2-m3,Evaluation,Evaluation_Benchmarks
+BAAI/bge-reranker-v2-m3,Citation,Licensing_Citation_Authorship
+BAAI/bge-reranker-v2-m3,Model List,Resources_Community
+BAAI/bge-reranker-v2-m3,Fine-tune,Training
+BAAI/bge-reranker-v2-m3,Train,Training
+BAAI/bge-reranker-v2-m3,Usage,Usage_Inference
+BAAI/bge-small-en-v1.5,BGE Reranker,Applications_Intended_Use
+BAAI/bge-small-en-v1.5,Usage for Reranker,Applications_Intended_Use
+BAAI/bge-small-en-v1.5,corpus in retrieval task can still use encode() or encode_corpus(),Applications_Intended_Use
+BAAI/bge-small-en-v1.5,"corpus in retrieval task can still use encode() or encode_corpus(), since they don't need instruction",Applications_Intended_Use
+BAAI/bge-small-en-v1.5,Compute token embeddings,Architecture_Technical_Details
+BAAI/bge-small-en-v1.5,BAAI Embedding,Artifacts_Noise
+BAAI/bge-small-en-v1.5,Sentences we want sentence embeddings for,Artifacts_Noise
+BAAI/bge-small-en-v1.5,"encoded_input = tokenizer([instruction + q for q in queries], padding=True, truncation=True, return_tensors='pt')",Artifacts_Noise
+BAAI/bge-small-en-v1.5,"for retrieval task, add an instruction to query",Artifacts_Noise
+BAAI/bge-small-en-v1.5,"for retrieval task, please use encode_queries() which will automatically add the instruction to each query",Artifacts_Noise
+BAAI/bge-small-en-v1.5,"for s2p(short query to long passage) retrieval task, add an instruction to query (not add instruction for passages)",Artifacts_Noise
+BAAI/bge-small-en-v1.5,"for s2p(short query to long passage) retrieval task, suggest to use encode_queries() which will automatically add the instruction to each query",Artifacts_Noise
+BAAI/bge-small-en-v1.5,Load model from HuggingFace Hub,Data_Datasets
+BAAI/bge-small-en-v1.5,Evaluation,Evaluation_Benchmarks
+BAAI/bge-small-en-v1.5,Citation,Licensing_Citation_Authorship
+BAAI/bge-small-en-v1.5,Contact,Licensing_Citation_Authorship
+BAAI/bge-small-en-v1.5,License,Licensing_Citation_Authorship
+BAAI/bge-small-en-v1.5,News,Model_Overview
+BAAI/bge-small-en-v1.5,Frequently asked questions,Resources_Community
+BAAI/bge-small-en-v1.5,Model List,Resources_Community
+BAAI/bge-small-en-v1.5,model_output and model_output_ort are identical,Resources_Community
+BAAI/bge-small-en-v1.5,Train,Training
+BAAI/bge-small-en-v1.5,"Perform pooling. In this case, cls pooling.",Usage_Inference
+BAAI/bge-small-en-v1.5,Tokenize sentences,Usage_Inference
+BAAI/bge-small-en-v1.5,Usage,Usage_Inference
+BAAI/bge-small-en-v1.5,Usage for Embedding Model,Usage_Inference
+BAAI/bge-small-en-v1.5,normalize embeddings,Usage_Inference
+Bingsu/adetailer,Datasets,Data_Datasets
+Bingsu/adetailer,Face,Data_Datasets
+Bingsu/adetailer,Hand,Data_Datasets
+Bingsu/adetailer,Person,Data_Datasets
+Bingsu/adetailer,YOLOv8 for Face Detection,Data_Datasets
+Bingsu/adetailer,deepfashion2,Data_Datasets
+Bingsu/adetailer,Unsafe files,Limitations_Risks_Safety
+Bingsu/adetailer,Info,Model_Overview
+Bingsu/adetailer,YOLOv8 Detection Model,Resources_Community
+Bingsu/adetailer,Usage,Usage_Inference
+Datadog/Toto-Open-Base-1.0,"Prepare timestamp information (optional, but expected by API; not used by the current model release)",Applications_Intended_Use
+Datadog/Toto-Open-Base-1.0,Training Hyperparameters - TODO keep or remove?,Architecture_Technical_Details
+Datadog/Toto-Open-Base-1.0,Create a MaskedTimeseries object,Artifacts_Noise
+Datadog/Toto-Open-Base-1.0,Navigate to the project directory,Artifacts_Noise
+Datadog/Toto-Open-Base-1.0,"Prepare your input time series (channels, time_steps)",Artifacts_Noise
+Datadog/Toto-Open-Base-1.0,Resources - TODO,Artifacts_Noise
+Datadog/Toto-Open-Base-1.0,TODO(Anna) - update these with correct instructions,Artifacts_Noise
+Datadog/Toto-Open-Base-1.0,Toto-Open-Base-1.0,Artifacts_Noise
+Datadog/Toto-Open-Base-1.0,"{{ model_id | default(""TOTO"", true) }}",Artifacts_Noise
+Datadog/Toto-Open-Base-1.0,Pre-Training Data,Data_Datasets
+Datadog/Toto-Open-Base-1.0,PreTraining Data,Data_Datasets
+Datadog/Toto-Open-Base-1.0,💾 Available Checkpoints,Data_Datasets
+Datadog/Toto-Open-Base-1.0,📚 Training Data Summary,Data_Datasets
+Datadog/Toto-Open-Base-1.0,Access results,Evaluation_Benchmarks
+Datadog/Toto-Open-Base-1.0,Performance Recommendations,Evaluation_Benchmarks
+Datadog/Toto-Open-Base-1.0,Results - TODO keep or remove?,Evaluation_Benchmarks
+Datadog/Toto-Open-Base-1.0,"Example input series (7 variables, 4096 timesteps)",Examples_Demos
+Datadog/Toto-Open-Base-1.0,Usage Recommendations - TODO remove or develop,Examples_Demos
+Datadog/Toto-Open-Base-1.0,🚀 Inference Example,Examples_Demos
+Datadog/Toto-Open-Base-1.0,Clone the repository,Installation_Setup
+Datadog/Toto-Open-Base-1.0,Install dependencies,Installation_Setup
+Datadog/Toto-Open-Base-1.0,Install the required dependencies,Installation_Setup
+Datadog/Toto-Open-Base-1.0,Installation,Installation_Setup
+Datadog/Toto-Open-Base-1.0,Optional: compile model for enhanced speed,Installation_Setup
+Datadog/Toto-Open-Base-1.0,Citation,Licensing_Citation_Authorship
+Datadog/Toto-Open-Base-1.0,Citation - TODO,Licensing_Citation_Authorship
+Datadog/Toto-Open-Base-1.0,📖 Citation,Licensing_Citation_Authorship
+Datadog/Toto-Open-Base-1.0,Key Features,Model_Overview
+Datadog/Toto-Open-Base-1.0,Key Features - TODO develop those or remove them,Model_Overview
+Datadog/Toto-Open-Base-1.0,Training Details,Model_Overview
+Datadog/Toto-Open-Base-1.0,Training Details - TODO keep or remove?,Model_Overview
+Datadog/Toto-Open-Base-1.0,✨ Key Features,Model_Overview
+Datadog/Toto-Open-Base-1.0,Model Weights,Resources_Community
+Datadog/Toto-Open-Base-1.0,🔗 Additional Resources,Resources_Community
+Datadog/Toto-Open-Base-1.0,Load pre-trained Toto model,Training
+Datadog/Toto-Open-Base-1.0,Load the pre-trained model,Training
+Datadog/Toto-Open-Base-1.0,Generate forecasts for next 336 timesteps,Usage_Inference
+Datadog/Toto-Open-Base-1.0,Generate forecasts for the next 336 timesteps,Usage_Inference
+Datadog/Toto-Open-Base-1.0,Optionally compile the model for faster inference,Usage_Inference
+Datadog/Toto-Open-Base-1.0,Running an Inference,Usage_Inference
+Datadog/Toto-Open-Base-1.0,Usage,Usage_Inference
+Datadog/Toto-Open-Base-1.0,⚡ Quick Start: Model Inference,Usage_Inference
+FacebookAI/roberta-base,Intended uses & limitations,Applications_Intended_Use
+FacebookAI/roberta-base,Training data,Data_Datasets
+FacebookAI/roberta-base,Preprocessing,Training
+FacebookAI/xlm-roberta-base,Intended uses & limitations,Applications_Intended_Use
+FacebookAI/xlm-roberta-base,XLM-RoBERTa (base-sized model),Artifacts_Noise
+FacebookAI/xlm-roberta-base,BibTeX entry and citation info,Licensing_Citation_Authorship
+FacebookAI/xlm-roberta-base,Model description,Model_Overview
+FacebookAI/xlm-roberta-base,Usage,Usage_Inference
+FacebookAI/xlm-roberta-base,forward pass,Usage_Inference
+FacebookAI/xlm-roberta-base,prepare input,Usage_Inference
+Intel/zoedepth-nyu-kitti,How to use,Applications_Intended_Use
+Intel/zoedepth-nyu-kitti,Intended uses & limitations,Applications_Intended_Use
+Intel/zoedepth-nyu-kitti,BibTeX entry and citation info,Licensing_Citation_Authorship
+Intel/zoedepth-nyu-kitti,Model description,Model_Overview
+Intel/zoedepth-nyu-kitti,ZoeDepth (fine-tuned on NYU and KITT),Training
+Intel/zoedepth-nyu-kitti,ZoeDepth (fine-tuned on NYU and KITTI),Training
+Intel/zoedepth-nyu-kitti,inference,Usage_Inference
+Intel/zoedepth-nyu-kitti,load image,Usage_Inference
+Intel/zoedepth-nyu-kitti,load pipe,Usage_Inference
+MahmoodLab/TITAN,A multimodal whole-slide foundation model for pathology,Artifacts_Noise
+MahmoodLab/TITAN,extract slide embedding,Artifacts_Noise
+MahmoodLab/TITAN,BibTeX,Licensing_Citation_Authorship
+MahmoodLab/TITAN,Model Card for TITAN,Model_Overview
+MahmoodLab/TITAN,Model Description,Model_Overview
+MahmoodLab/TITAN,Model Usage,Usage_Inference
+MahmoudAshraf/mms-300m-1130-forced-aligner,"""jonatasgrosman/wav2vec2-large-xlsr-53-arabic""",Artifacts_Noise
+MahmoudAshraf/mms-300m-1130-forced-aligner,also compatible with other Wav2Vec2 Checkpoints such as,Artifacts_Noise
+MahmoudAshraf/mms-300m-1130-forced-aligner,native vocabulary of the text,Artifacts_Noise
+MahmoudAshraf/mms-300m-1130-forced-aligner,Forced Alignment with Hugging Face CTC Models,Data_Datasets
+MahmoudAshraf/mms-300m-1130-forced-aligner,Installation,Installation_Setup
+MahmoudAshraf/mms-300m-1130-forced-aligner,it should be changed to `False` when using models that support the,Resources_Community
+MahmoudAshraf/mms-300m-1130-forced-aligner,romanization should be enabled when using multilingual models,Resources_Community
+MahmoudAshraf/mms-300m-1130-forced-aligner,Usage,Usage_Inference
+NovaSearch/stella_en_400M_v5,"This model supports two prompts: ""s2p_query"" and ""s2s_query"" for sentence-to-passage and sentence-to-sentence tasks, respectively.",Applications_Intended_Use
+NovaSearch/stella_en_400M_v5,you can also use this model without the features of `use_memory_efficient_attention` and `unpad_inputs`. It can be worked in CPU.,Applications_Intended_Use
+NovaSearch/stella_en_400M_v5,Embed the documents,Architecture_Technical_Details
+NovaSearch/stella_en_400M_v5,Model directory structure,Architecture_Technical_Details
+NovaSearch/stella_en_400M_v5,"""dunzhang/stella_en_400M_v5"",",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"(2, 1024) (2, 1024)",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,),Artifacts_Noise
+NovaSearch/stella_en_400M_v5,Embed the queries,Artifacts_Noise
+NovaSearch/stella_en_400M_v5,The path of your model after cloning it,Artifacts_Noise
+NovaSearch/stella_en_400M_v5,They are defined in `config_sentence_transformers.json`,Artifacts_Noise
+NovaSearch/stella_en_400M_v5,[0.32818374 0.80954516]],Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"[0.3282, 0.8095]])",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,[[0.8397531  0.29900077],Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"config_kwargs={""use_memory_efficient_attention"": False, ""unpad_inputs"": False}",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,doc do not need any prompts,Artifacts_Noise
+NovaSearch/stella_en_400M_v5,docs do not need any prompts,Artifacts_Noise
+NovaSearch/stella_en_400M_v5,infinity_emb,Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"model = AutoModel.from_pretrained(model_dir, trust_remote_code=True,use_memory_efficient_attention=False,unpad_inputs=False).cuda().eval()",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,model = SentenceTransformer(,Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"tensor([[0.8398, 0.2990],",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"trust_remote_code=True,",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"！The default dimension is 1024, if you need other dimensions, please clone the model and modify `modules.json` to replace `2_Dense_1024` with another dimension, e.g. `2_Dense_256` or `2_Dense_8192` !",Artifacts_Noise
+NovaSearch/stella_en_400M_v5,"！！！！The default dimension is 8192，if you need other dimensions, please copy the files from the `2_Dense_{dims}` folder to overwrite them. For example, `copy -r ./2_Dense_1024/* ./2_Dense/` ！！！！",Examples_Demos
+NovaSearch/stella_en_400M_v5,"device=""cpu"",",Installation_Setup
+NovaSearch/stella_en_400M_v5,on gpu,Installation_Setup
+NovaSearch/stella_en_400M_v5,Citation,Licensing_Citation_Authorship
+NovaSearch/stella_en_400M_v5,Introduction,Model_Overview
+NovaSearch/stella_en_400M_v5,FAQ,Resources_Community
+NovaSearch/stella_en_400M_v5,Updates,Resources_Community
+NovaSearch/stella_en_400M_v5,Sentence Transformers,Usage_Inference
+NovaSearch/stella_en_400M_v5,Transformers,Usage_Inference
+NovaSearch/stella_en_400M_v5,Usage,Usage_Inference
+OpenGVLab/InternVL2-2B,"Since the first GPU will be used for ViT, treat it as half a GPU.",Applications_Intended_Use
+OpenGVLab/InternVL2-2B,Define the generation configuration,Artifacts_Noise
+OpenGVLab/InternVL2-2B,Frame1: <image>\nFrame2: <image>\n...\nFrame31: <image>\n{question},Artifacts_Noise
+OpenGVLab/InternVL2-2B,Frame1: <image>\nFrame2: <image>\n...\nFrame8: <image>\n{question},Artifacts_Noise
+OpenGVLab/InternVL2-2B,Frame1:<image>\nFrame2:<image>\n...\nFrame31:<image>\n{question},Artifacts_Noise
+OpenGVLab/InternVL2-2B,Initialize an empty string to store the generated text,Artifacts_Noise
+OpenGVLab/InternVL2-2B,Initialize the streamer,Artifacts_Noise
+OpenGVLab/InternVL2-2B,InternVL2-2B,Artifacts_Noise
+OpenGVLab/InternVL2-2B,LMDeploy,Artifacts_Noise
+OpenGVLab/InternVL2-2B,Loop through the streamer to get the new text as it is generated,Artifacts_Noise
+OpenGVLab/InternVL2-2B,Numbering images improves multi-image conversations,Artifacts_Noise
+OpenGVLab/InternVL2-2B,Streaming output,Artifacts_Noise
+OpenGVLab/InternVL2-2B,calculate the existing image aspect ratio,Artifacts_Noise
+OpenGVLab/InternVL2-2B,calculate the target width and height,Artifacts_Noise
+OpenGVLab/InternVL2-2B,find the closest aspect ratio to the target,Artifacts_Noise
+OpenGVLab/InternVL2-2B,multi-image multi-round conversation (多图多轮对话),Artifacts_Noise
+OpenGVLab/InternVL2-2B,"multi-image multi-round conversation, combined images (多图多轮对话，拼接图像)",Artifacts_Noise
+OpenGVLab/InternVL2-2B,"multi-image multi-round conversation, separate images (多图多轮对话，独立图像)",Artifacts_Noise
+OpenGVLab/InternVL2-2B,"pixel_values, num_patches_list = load_video(video_path, num_segments=32, max_num=1)",Artifacts_Noise
+OpenGVLab/InternVL2-2B,pure-text conversation (纯文本对话),Artifacts_Noise
+OpenGVLab/InternVL2-2B,resize the image,Artifacts_Noise
+OpenGVLab/InternVL2-2B,set the max number of tiles in `max_num`,Artifacts_Noise
+OpenGVLab/InternVL2-2B,single-image multi-round conversation (单图多轮对话),Artifacts_Noise
+OpenGVLab/InternVL2-2B,single-image single-round conversation (单图单轮对话),Artifacts_Noise
+OpenGVLab/InternVL2-2B,split the image,Artifacts_Noise
+OpenGVLab/InternVL2-2B,video multi-round conversation (视频多轮对话),Artifacts_Noise
+OpenGVLab/InternVL2-2B,图像相关评测,Artifacts_Noise
+OpenGVLab/InternVL2-2B,定位相关评测,Artifacts_Noise
+OpenGVLab/InternVL2-2B,开源许可证,Artifacts_Noise
+OpenGVLab/InternVL2-2B,引用,Artifacts_Noise
+OpenGVLab/InternVL2-2B,微调,Artifacts_Noise
+OpenGVLab/InternVL2-2B,快速启动,Artifacts_Noise
+OpenGVLab/InternVL2-2B,性能测试,Artifacts_Noise
+OpenGVLab/InternVL2-2B,模型细节,Artifacts_Noise
+OpenGVLab/InternVL2-2B,简介,Artifacts_Noise
+OpenGVLab/InternVL2-2B,视频相关评测,Artifacts_Noise
+OpenGVLab/InternVL2-2B,邀请评测 InternVL,Artifacts_Noise
+OpenGVLab/InternVL2-2B,部署,Artifacts_Noise
+OpenGVLab/InternVL2-2B,Grounding Benchmarks,Evaluation_Benchmarks
+OpenGVLab/InternVL2-2B,Image Benchmarks,Evaluation_Benchmarks
+OpenGVLab/InternVL2-2B,Performance,Evaluation_Benchmarks
+OpenGVLab/InternVL2-2B,Video Benchmarks,Evaluation_Benchmarks
+OpenGVLab/InternVL2-2B,Deployment,Installation_Setup
+OpenGVLab/InternVL2-2B,"If you want to load a model using multiple GPUs, please refer to the `Multiple GPUs` section.",Installation_Setup
+OpenGVLab/InternVL2-2B,Acknowledgement,Licensing_Citation_Authorship
+OpenGVLab/InternVL2-2B,Citation,Licensing_Citation_Authorship
+OpenGVLab/InternVL2-2B,License,Licensing_Citation_Authorship
+OpenGVLab/InternVL2-2B,Introduction,Model_Overview
+OpenGVLab/InternVL2-2B,Model Card for InternVL2-2B,Model_Overview
+OpenGVLab/InternVL2-2B,Model Details,Model_Overview
+OpenGVLab/InternVL2-2B,Invitation to Evaluate InternVL,Resources_Community
+OpenGVLab/InternVL2-2B,Finetune,Training
+OpenGVLab/InternVL2-2B,Inference with Transformers,Usage_Inference
+OpenGVLab/InternVL2-2B,Model Loading,Usage_Inference
+OpenGVLab/InternVL2-2B,Model Usage,Usage_Inference
+OpenGVLab/InternVL2-2B,Ollama,Usage_Inference
+OpenGVLab/InternVL2-2B,Quick Start,Usage_Inference
+OpenGVLab/InternVL2-2B,Start the model chat in a separate thread,Usage_Inference
+OpenGVLab/InternVL2-2B,"batch inference, single image per sample (单图批处理)",Usage_Inference
+OpenGVLab/InternVL2-2B,vLLM,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Excepted output: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|vision_end|>Describe this image.<|im_end|>\n<|im_start|>assistant\n',Applications_Intended_Use
+Qwen/Qwen2-VL-2B-Instruct,"""Qwen/Qwen2-VL-2B-Instruct"",",Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Base64 encoded image,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Combine messages for batch processing,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Image URL,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Local file path,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Messages containing a images list as a video and a text query,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Messages containing a video and a text query,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Messages containing multiple images and a text query,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Qwen2-VL-2B-Instruct,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,What’s New in Qwen2-VL?,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,min_pixels and max_pixels,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,"processor = AutoProcessor.from_pretrained(""Qwen/Qwen2-VL-2B-Instruct"", min_pixels=min_pixels, max_pixels=max_pixels)",Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,resized_height and resized_width,Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,"torch_dtype=torch.bfloat16,",Artifacts_Noise
+Qwen/Qwen2-VL-2B-Instruct,Image Benchmarks,Evaluation_Benchmarks
+Qwen/Qwen2-VL-2B-Instruct,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2-VL-2B-Instruct,Limitations,Limitations_Risks_Safety
+Qwen/Qwen2-VL-2B-Instruct,Batch Inference,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Image,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Inference,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Inference: Generation of the output,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Load the model in half-precision on the available device(s),Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Preparation for batch inference,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Preparation for inference,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,Sample messages for batch inference,Usage_Inference
+Qwen/Qwen2-VL-2B-Instruct,default: Load the model on the available device(s),Usage_Inference
+Qwen/Qwen2.5-0.5B,Evaluation & Performance,Evaluation_Benchmarks
+Qwen/Qwen2.5-0.5B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2.5-1.5B-Instruct,Evaluation & Performance,Evaluation_Benchmarks
+Qwen/Qwen2.5-1.5B-Instruct,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2.5-1.5B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen2.5-14B-Instruct,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen2.5-14B-Instruct,Evaluation & Performance,Evaluation_Benchmarks
+Qwen/Qwen2.5-14B-Instruct,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2.5-14B-Instruct,Introduction,Model_Overview
+Qwen/Qwen2.5-14B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen2.5-3B-Instruct,Evaluation & Performance,Evaluation_Benchmarks
+Qwen/Qwen2.5-3B-Instruct,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2.5-3B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen2.5-7B,Evaluation & Performance,Evaluation_Benchmarks
+Qwen/Qwen2.5-7B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2.5-7B-Instruct,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen2.5-7B-Instruct,Qwen2.5-7B-Instruct,Artifacts_Noise
+Qwen/Qwen2.5-7B-Instruct,Evaluation & Performance,Evaluation_Benchmarks
+Qwen/Qwen2.5-7B-Instruct,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2.5-7B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen2.5-Coder-7B-Instruct,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen2.5-Coder-7B-Instruct,Qwen2.5-Coder-7B-Instruct,Artifacts_Noise
+Qwen/Qwen2.5-Coder-7B-Instruct,Evaluation & Performance,Evaluation_Benchmarks
+Qwen/Qwen2.5-Coder-7B-Instruct,Citation,Licensing_Citation_Authorship
+Qwen/Qwen2.5-Coder-7B-Instruct,Introduction,Model_Overview
+Qwen/Qwen2.5-Coder-7B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen2.5-VL-3B-Instruct,It's highly recommanded to use `[decord]` feature for faster video loading.,Applications_Intended_Use
+Qwen/Qwen2.5-VL-3B-Instruct,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen2.5-VL-3B-Instruct,Base64 encoded image,Artifacts_Noise
+Qwen/Qwen2.5-VL-3B-Instruct,Image benchmark,Evaluation_Benchmarks
+Qwen/Qwen2.5-VL-3B-Instruct,Requirements,Installation_Setup
+Qwen/Qwen2.5-VL-3B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen2.5-VL-7B-Instruct,It's highly recommanded to use `[decord]` feature for faster video loading.,Applications_Intended_Use
+Qwen/Qwen2.5-VL-7B-Instruct,Requirements,Installation_Setup
+Qwen/Qwen2.5-VL-7B-Instruct,Introduction,Model_Overview
+Qwen/Qwen2.5-VL-7B-Instruct,Quickstart,Usage_Inference
+Qwen/Qwen3-0.6B,Advanced Usage: Switching Between Thinking and Non-Thinking Modes via User Input,Applications_Intended_Use
+Qwen/Qwen3-0.6B,Agentic Use,Applications_Intended_Use
+Qwen/Qwen3-0.6B,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-0.6B,Use the endpoint provided by Alibaba Model Studio:,Applications_Intended_Use
+Qwen/Qwen3-0.6B,# Do not add: When the response has been separated by reasoning_content and content.,Artifacts_Noise
+Qwen/Qwen3-0.6B,"'api_key': os.getenv('DASHSCOPE_API_KEY'),",Artifacts_Noise
+Qwen/Qwen3-0.6B,'generate_cfg': {,Artifacts_Noise
+Qwen/Qwen3-0.6B,"'model_type': 'qwen_dashscope',",Artifacts_Noise
+Qwen/Qwen3-0.6B,"'thought_in_content': True,",Artifacts_Noise
+Qwen/Qwen3-0.6B,Best Practices,Artifacts_Noise
+Qwen/Qwen3-0.6B,Define Agent,Artifacts_Noise
+Qwen/Qwen3-0.6B,Define LLM,Artifacts_Noise
+Qwen/Qwen3-0.6B,Define Tools,Artifacts_Noise
+Qwen/Qwen3-0.6B,"First input (without /think or /no_think tags, thinking mode is enabled by default)",Artifacts_Noise
+Qwen/Qwen3-0.6B,Other parameters:,Artifacts_Noise
+Qwen/Qwen3-0.6B,Qwen3-0.6B,Artifacts_Noise
+Qwen/Qwen3-0.6B,Second input with /no_think,Artifacts_Noise
+Qwen/Qwen3-0.6B,Switching Between Thinking and Non-Thinking Mode,Artifacts_Noise
+Qwen/Qwen3-0.6B,Third input with /think,Artifacts_Noise
+Qwen/Qwen3-0.6B,`enable_thinking=False`,Artifacts_Noise
+Qwen/Qwen3-0.6B,`enable_thinking=True`,Artifacts_Noise
+Qwen/Qwen3-0.6B,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-0.6B,prepare the model input,Artifacts_Noise
+Qwen/Qwen3-0.6B,rindex finding 151668 (</think>),Artifacts_Noise
+Qwen/Qwen3-0.6B,"},",Artifacts_Noise
+Qwen/Qwen3-0.6B,# Add: When the response content is `<think>this is the thought</think>this is the answer;,Evaluation_Benchmarks
+Qwen/Qwen3-0.6B,Example Usage,Examples_Demos
+Qwen/Qwen3-0.6B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-0.6B,Model Overview,Model_Overview
+Qwen/Qwen3-0.6B,Qwen3 Highlights,Model_Overview
+Qwen/Qwen3-0.6B,parsing thinking content,Model_Overview
+Qwen/Qwen3-0.6B,Update history,Resources_Community
+Qwen/Qwen3-0.6B,Quickstart,Usage_Inference
+Qwen/Qwen3-0.6B,Streaming generation,Usage_Inference
+Qwen/Qwen3-0.6B,load the tokenizer and the model,Usage_Inference
+Qwen/Qwen3-1.7B,Advanced Usage: Switching Between Thinking and Non-Thinking Modes via User Input,Applications_Intended_Use
+Qwen/Qwen3-1.7B,Agentic Use,Applications_Intended_Use
+Qwen/Qwen3-1.7B,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-1.7B,Use the endpoint provided by Alibaba Model Studio:,Applications_Intended_Use
+Qwen/Qwen3-1.7B,# Do not add: When the response has been separated by reasoning_content and content.,Artifacts_Noise
+Qwen/Qwen3-1.7B,"'api_key': os.getenv('DASHSCOPE_API_KEY'),",Artifacts_Noise
+Qwen/Qwen3-1.7B,'generate_cfg': {,Artifacts_Noise
+Qwen/Qwen3-1.7B,"'model_type': 'qwen_dashscope',",Artifacts_Noise
+Qwen/Qwen3-1.7B,"'thought_in_content': True,",Artifacts_Noise
+Qwen/Qwen3-1.7B,Best Practices,Artifacts_Noise
+Qwen/Qwen3-1.7B,Define Agent,Artifacts_Noise
+Qwen/Qwen3-1.7B,Define LLM,Artifacts_Noise
+Qwen/Qwen3-1.7B,Define Tools,Artifacts_Noise
+Qwen/Qwen3-1.7B,"First input (without /think or /no_think tags, thinking mode is enabled by default)",Artifacts_Noise
+Qwen/Qwen3-1.7B,Other parameters:,Artifacts_Noise
+Qwen/Qwen3-1.7B,Qwen3-1.7B,Artifacts_Noise
+Qwen/Qwen3-1.7B,Second input with /no_think,Artifacts_Noise
+Qwen/Qwen3-1.7B,Switching Between Thinking and Non-Thinking Mode,Artifacts_Noise
+Qwen/Qwen3-1.7B,Third input with /think,Artifacts_Noise
+Qwen/Qwen3-1.7B,`enable_thinking=False`,Artifacts_Noise
+Qwen/Qwen3-1.7B,`enable_thinking=True`,Artifacts_Noise
+Qwen/Qwen3-1.7B,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-1.7B,prepare the model input,Artifacts_Noise
+Qwen/Qwen3-1.7B,rindex finding 151668 (</think>),Artifacts_Noise
+Qwen/Qwen3-1.7B,"},",Artifacts_Noise
+Qwen/Qwen3-1.7B,# Add: When the response content is `<think>this is the thought</think>this is the answer;,Evaluation_Benchmarks
+Qwen/Qwen3-1.7B,Example Usage,Examples_Demos
+Qwen/Qwen3-1.7B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-1.7B,Model Overview,Model_Overview
+Qwen/Qwen3-1.7B,Qwen3 Highlights,Model_Overview
+Qwen/Qwen3-1.7B,parsing thinking content,Model_Overview
+Qwen/Qwen3-1.7B,Update history,Resources_Community
+Qwen/Qwen3-1.7B,Quickstart,Usage_Inference
+Qwen/Qwen3-1.7B,Streaming generation,Usage_Inference
+Qwen/Qwen3-1.7B,load the tokenizer and the model,Usage_Inference
+Qwen/Qwen3-14B,Advanced Usage: Switching Between Thinking and Non-Thinking Modes via User Input,Applications_Intended_Use
+Qwen/Qwen3-14B,Agentic Use,Applications_Intended_Use
+Qwen/Qwen3-14B,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-14B,Use the endpoint provided by Alibaba Model Studio:,Applications_Intended_Use
+Qwen/Qwen3-14B,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen3-14B,# Do not add: When the response has been separated by reasoning_content and content.,Artifacts_Noise
+Qwen/Qwen3-14B,"'api_key': os.getenv('DASHSCOPE_API_KEY'),",Artifacts_Noise
+Qwen/Qwen3-14B,'generate_cfg': {,Artifacts_Noise
+Qwen/Qwen3-14B,"'model_type': 'qwen_dashscope',",Artifacts_Noise
+Qwen/Qwen3-14B,"'thought_in_content': True,",Artifacts_Noise
+Qwen/Qwen3-14B,Best Practices,Artifacts_Noise
+Qwen/Qwen3-14B,Define Agent,Artifacts_Noise
+Qwen/Qwen3-14B,Define LLM,Artifacts_Noise
+Qwen/Qwen3-14B,Define Tools,Artifacts_Noise
+Qwen/Qwen3-14B,"First input (without /think or /no_think tags, thinking mode is enabled by default)",Artifacts_Noise
+Qwen/Qwen3-14B,Other parameters:,Artifacts_Noise
+Qwen/Qwen3-14B,Qwen3-14B,Artifacts_Noise
+Qwen/Qwen3-14B,Second input with /no_think,Artifacts_Noise
+Qwen/Qwen3-14B,Switching Between Thinking and Non-Thinking Mode,Artifacts_Noise
+Qwen/Qwen3-14B,Third input with /think,Artifacts_Noise
+Qwen/Qwen3-14B,`enable_thinking=False`,Artifacts_Noise
+Qwen/Qwen3-14B,`enable_thinking=True`,Artifacts_Noise
+Qwen/Qwen3-14B,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-14B,prepare the model input,Artifacts_Noise
+Qwen/Qwen3-14B,rindex finding 151668 (</think>),Artifacts_Noise
+Qwen/Qwen3-14B,"},",Artifacts_Noise
+Qwen/Qwen3-14B,# Add: When the response content is `<think>this is the thought</think>this is the answer;,Evaluation_Benchmarks
+Qwen/Qwen3-14B,Example Usage,Examples_Demos
+Qwen/Qwen3-14B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-14B,Model Overview,Model_Overview
+Qwen/Qwen3-14B,Qwen3 Highlights,Model_Overview
+Qwen/Qwen3-14B,parsing thinking content,Model_Overview
+Qwen/Qwen3-14B,Update history,Resources_Community
+Qwen/Qwen3-14B,Quickstart,Usage_Inference
+Qwen/Qwen3-14B,Streaming generation,Usage_Inference
+Qwen/Qwen3-14B,load the tokenizer and the model,Usage_Inference
+Qwen/Qwen3-30B-A3B-Instruct-2507,# Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-30B-A3B-Instruct-2507,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-30B-A3B-Instruct-2507,Processing Ultra-Long Texts,Architecture_Technical_Details
+Qwen/Qwen3-30B-A3B-Instruct-2507,"'api_key': 'EMPTY',",Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,'generate_cfg': {,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,"'model': 'Qwen3-30B-A3B-Thinking-2507',",Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,"'model_server': 'http://localhost:8000/v1',  # api_base without reasoning and tool call parsing",Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,"'thought_in_content': True,",Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,Best Practices,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,Define LLM,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,Qwen3-30B-A3B-Instruct-2507,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,Qwen3-30B-A3B-Thinking-2507,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,`VLLM_USE_MODELSCOPE=true vllm serve Qwen/Qwen3-30B-A3B-Thinking-2507 --served-model-name Qwen3-30B-A3B-Thinking-2507 --tensor-parallel-size 8 --max-model-len 262144`.,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,llm_cfg = {,Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,rindex finding 151668 (</think>),Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,},Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,"},",Artifacts_Noise
+Qwen/Qwen3-30B-A3B-Instruct-2507,Performance,Evaluation_Benchmarks
+Qwen/Qwen3-30B-A3B-Instruct-2507,"functionality of the deployment frameworks and let Qwen-Agent automate the related operations. For example,",Examples_Demos
+Qwen/Qwen3-30B-A3B-Instruct-2507,Using OpenAI-compatible API endpoint. It is recommended to disable the reasoning and the tool call parsing,Installation_Setup
+Qwen/Qwen3-30B-A3B-Instruct-2507,Highlights,Model_Overview
+Qwen/Qwen3-30B-A3B-Instruct-2507,Model Overview,Model_Overview
+Qwen/Qwen3-30B-A3B-Instruct-2507,parsing thinking content,Model_Overview
+Qwen/Qwen3-30B-A3B-Instruct-2507,How to Enable 1M Token Context,Usage_Inference
+Qwen/Qwen3-30B-A3B-Instruct-2507,Quickstart,Usage_Inference
+Qwen/Qwen3-30B-A3B-Instruct-2507,Using Alibaba Cloud Model Studio,Usage_Inference
+Qwen/Qwen3-32B,Advanced Usage: Switching Between Thinking and Non-Thinking Modes via User Input,Applications_Intended_Use
+Qwen/Qwen3-32B,Agentic Use,Applications_Intended_Use
+Qwen/Qwen3-32B,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-32B,Use the endpoint provided by Alibaba Model Studio:,Applications_Intended_Use
+Qwen/Qwen3-32B,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen3-32B,# Do not add: When the response has been separated by reasoning_content and content.,Artifacts_Noise
+Qwen/Qwen3-32B,"'api_key': os.getenv('DASHSCOPE_API_KEY'),",Artifacts_Noise
+Qwen/Qwen3-32B,'generate_cfg': {,Artifacts_Noise
+Qwen/Qwen3-32B,"'model_type': 'qwen_dashscope',",Artifacts_Noise
+Qwen/Qwen3-32B,"'thought_in_content': True,",Artifacts_Noise
+Qwen/Qwen3-32B,Best Practices,Artifacts_Noise
+Qwen/Qwen3-32B,Define Agent,Artifacts_Noise
+Qwen/Qwen3-32B,Define LLM,Artifacts_Noise
+Qwen/Qwen3-32B,Define Tools,Artifacts_Noise
+Qwen/Qwen3-32B,"First input (without /think or /no_think tags, thinking mode is enabled by default)",Artifacts_Noise
+Qwen/Qwen3-32B,Other parameters:,Artifacts_Noise
+Qwen/Qwen3-32B,Qwen3-32B,Artifacts_Noise
+Qwen/Qwen3-32B,Second input with /no_think,Artifacts_Noise
+Qwen/Qwen3-32B,Switching Between Thinking and Non-Thinking Mode,Artifacts_Noise
+Qwen/Qwen3-32B,Third input with /think,Artifacts_Noise
+Qwen/Qwen3-32B,`enable_thinking=False`,Artifacts_Noise
+Qwen/Qwen3-32B,`enable_thinking=True`,Artifacts_Noise
+Qwen/Qwen3-32B,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-32B,prepare the model input,Artifacts_Noise
+Qwen/Qwen3-32B,rindex finding 151668 (</think>),Artifacts_Noise
+Qwen/Qwen3-32B,"},",Artifacts_Noise
+Qwen/Qwen3-32B,# Add: When the response content is `<think>this is the thought</think>this is the answer;,Evaluation_Benchmarks
+Qwen/Qwen3-32B,Example Usage,Examples_Demos
+Qwen/Qwen3-32B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-32B,Model Overview,Model_Overview
+Qwen/Qwen3-32B,Qwen3 Highlights,Model_Overview
+Qwen/Qwen3-32B,parsing thinking content,Model_Overview
+Qwen/Qwen3-32B,Update history,Resources_Community
+Qwen/Qwen3-32B,Quickstart,Usage_Inference
+Qwen/Qwen3-32B,Streaming generation,Usage_Inference
+Qwen/Qwen3-32B,load the tokenizer and the model,Usage_Inference
+Qwen/Qwen3-4B,Advanced Usage: Switching Between Thinking and Non-Thinking Modes via User Input,Applications_Intended_Use
+Qwen/Qwen3-4B,Agentic Use,Applications_Intended_Use
+Qwen/Qwen3-4B,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-4B,Use the endpoint provided by Alibaba Model Studio:,Applications_Intended_Use
+Qwen/Qwen3-4B,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen3-4B,# Do not add: When the response has been separated by reasoning_content and content.,Artifacts_Noise
+Qwen/Qwen3-4B,"'api_key': os.getenv('DASHSCOPE_API_KEY'),",Artifacts_Noise
+Qwen/Qwen3-4B,'generate_cfg': {,Artifacts_Noise
+Qwen/Qwen3-4B,"'model_type': 'qwen_dashscope',",Artifacts_Noise
+Qwen/Qwen3-4B,"'thought_in_content': True,",Artifacts_Noise
+Qwen/Qwen3-4B,Best Practices,Artifacts_Noise
+Qwen/Qwen3-4B,Define Agent,Artifacts_Noise
+Qwen/Qwen3-4B,Define LLM,Artifacts_Noise
+Qwen/Qwen3-4B,Define Tools,Artifacts_Noise
+Qwen/Qwen3-4B,"First input (without /think or /no_think tags, thinking mode is enabled by default)",Artifacts_Noise
+Qwen/Qwen3-4B,Other parameters:,Artifacts_Noise
+Qwen/Qwen3-4B,Qwen3-4B,Artifacts_Noise
+Qwen/Qwen3-4B,Second input with /no_think,Artifacts_Noise
+Qwen/Qwen3-4B,Switching Between Thinking and Non-Thinking Mode,Artifacts_Noise
+Qwen/Qwen3-4B,Third input with /think,Artifacts_Noise
+Qwen/Qwen3-4B,`enable_thinking=False`,Artifacts_Noise
+Qwen/Qwen3-4B,`enable_thinking=True`,Artifacts_Noise
+Qwen/Qwen3-4B,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-4B,prepare the model input,Artifacts_Noise
+Qwen/Qwen3-4B,rindex finding 151668 (</think>),Artifacts_Noise
+Qwen/Qwen3-4B,"},",Artifacts_Noise
+Qwen/Qwen3-4B,# Add: When the response content is `<think>this is the thought</think>this is the answer;,Evaluation_Benchmarks
+Qwen/Qwen3-4B,Example Usage,Examples_Demos
+Qwen/Qwen3-4B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-4B,Model Overview,Model_Overview
+Qwen/Qwen3-4B,Qwen3 Highlights,Model_Overview
+Qwen/Qwen3-4B,parsing thinking content,Model_Overview
+Qwen/Qwen3-4B,Update history,Resources_Community
+Qwen/Qwen3-4B,Quickstart,Usage_Inference
+Qwen/Qwen3-4B,Streaming generation,Usage_Inference
+Qwen/Qwen3-4B,load the tokenizer and the model,Usage_Inference
+Qwen/Qwen3-4B-Instruct-2507,Agentic Use,Applications_Intended_Use
+Qwen/Qwen3-4B-Instruct-2507,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-4B-Instruct-2507,Best Practices,Artifacts_Noise
+Qwen/Qwen3-4B-Instruct-2507,Define Agent,Artifacts_Noise
+Qwen/Qwen3-4B-Instruct-2507,Define LLM,Artifacts_Noise
+Qwen/Qwen3-4B-Instruct-2507,Define Tools,Artifacts_Noise
+Qwen/Qwen3-4B-Instruct-2507,Qwen3-4B-Instruct-2507,Artifacts_Noise
+Qwen/Qwen3-4B-Instruct-2507,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-4B-Instruct-2507,prepare the model input,Artifacts_Noise
+Qwen/Qwen3-4B-Instruct-2507,Performance,Evaluation_Benchmarks
+Qwen/Qwen3-4B-Instruct-2507,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-4B-Instruct-2507,Highlights,Model_Overview
+Qwen/Qwen3-4B-Instruct-2507,Model Overview,Model_Overview
+Qwen/Qwen3-4B-Instruct-2507,Quickstart,Usage_Inference
+Qwen/Qwen3-4B-Instruct-2507,Streaming generation,Usage_Inference
+Qwen/Qwen3-4B-Instruct-2507,load the tokenizer and the model,Usage_Inference
+Qwen/Qwen3-8B,Advanced Usage: Switching Between Thinking and Non-Thinking Modes via User Input,Applications_Intended_Use
+Qwen/Qwen3-8B,Agentic Use,Applications_Intended_Use
+Qwen/Qwen3-8B,Use a custom endpoint compatible with OpenAI API:,Applications_Intended_Use
+Qwen/Qwen3-8B,Use the endpoint provided by Alibaba Model Studio:,Applications_Intended_Use
+Qwen/Qwen3-8B,Processing Long Texts,Architecture_Technical_Details
+Qwen/Qwen3-8B,# Do not add: When the response has been separated by reasoning_content and content.,Artifacts_Noise
+Qwen/Qwen3-8B,"'api_key': os.getenv('DASHSCOPE_API_KEY'),",Artifacts_Noise
+Qwen/Qwen3-8B,'generate_cfg': {,Artifacts_Noise
+Qwen/Qwen3-8B,"'model_type': 'qwen_dashscope',",Artifacts_Noise
+Qwen/Qwen3-8B,"'thought_in_content': True,",Artifacts_Noise
+Qwen/Qwen3-8B,Best Practices,Artifacts_Noise
+Qwen/Qwen3-8B,Define Agent,Artifacts_Noise
+Qwen/Qwen3-8B,Define LLM,Artifacts_Noise
+Qwen/Qwen3-8B,Define Tools,Artifacts_Noise
+Qwen/Qwen3-8B,"First input (without /think or /no_think tags, thinking mode is enabled by default)",Artifacts_Noise
+Qwen/Qwen3-8B,Other parameters:,Artifacts_Noise
+Qwen/Qwen3-8B,Qwen3-8B,Artifacts_Noise
+Qwen/Qwen3-8B,Second input with /no_think,Artifacts_Noise
+Qwen/Qwen3-8B,Switching Between Thinking and Non-Thinking Mode,Artifacts_Noise
+Qwen/Qwen3-8B,Third input with /think,Artifacts_Noise
+Qwen/Qwen3-8B,`enable_thinking=False`,Artifacts_Noise
+Qwen/Qwen3-8B,`enable_thinking=True`,Artifacts_Noise
+Qwen/Qwen3-8B,conduct text completion,Artifacts_Noise
+Qwen/Qwen3-8B,prepare the model input,Artifacts_Noise
+Qwen/Qwen3-8B,rindex finding 151668 (</think>),Artifacts_Noise
+Qwen/Qwen3-8B,"},",Artifacts_Noise
+Qwen/Qwen3-8B,# Add: When the response content is `<think>this is the thought</think>this is the answer;,Evaluation_Benchmarks
+Qwen/Qwen3-8B,Example Usage,Examples_Demos
+Qwen/Qwen3-8B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-8B,Model Overview,Model_Overview
+Qwen/Qwen3-8B,Qwen3 Highlights,Model_Overview
+Qwen/Qwen3-8B,parsing thinking content,Model_Overview
+Qwen/Qwen3-8B,Update history,Resources_Community
+Qwen/Qwen3-8B,Quickstart,Usage_Inference
+Qwen/Qwen3-8B,Streaming generation,Usage_Inference
+Qwen/Qwen3-8B,load the tokenizer and the model,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,"Here we use the prompt called ""query"" stored under `model.prompts`, but you can",Applications_Intended_Use
+Qwen/Qwen3-Embedding-0.6B,Compute the (cosine) similarity between the query and document embeddings,Architecture_Technical_Details
+Qwen/Qwen3-Embedding-0.6B,Encode the queries and documents. Note that queries benefit from using a prompt,Architecture_Technical_Details
+Qwen/Qwen3-Embedding-0.6B,"""Qwen/Qwen3-Embedding-0.6B"",",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,),Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,Each query must come with a one-sentence instruction that describes the task,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,No need to add instruction for retrieval documents,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,Qwen3-Embedding-0.6B,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,Requires sentence-transformers>=2.7.0,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,Requires transformers>=4.51.0,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,Requires vllm>=0.8.5,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,The queries and documents to embed,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"We recommend enabling flash_attention_2 for better acceleration and memory saving,",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,We recommend enabling flash_attention_2 for better acceleration and memory saving.,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"[0.1355, 0.6000]])",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"[[0.7620252966880798, 0.14078938961029053], [0.1358368694782257, 0.6013815999031067]]",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"[[0.7645568251609802, 0.14142508804798126], [0.13549736142158508, 0.5999549627304077]]",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,also pass your own prompt via the `prompt` argument,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"model = AutoModel.from_pretrained('Qwen/Qwen3-Embedding-0.6B', attn_implementation=""flash_attention_2"", torch_dtype=torch.float16).cuda()",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"model = AutoModel.from_pretrained('tongyi/Qwen3-Embedding-0.6B', attn_implementation=""flash_attention_2"", torch_dtype=torch.float16).cuda()",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,model = SentenceTransformer(,Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"model_kwargs={""attn_implementation"": ""flash_attention_2"", ""device_map"": ""auto""},",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"tensor([[0.7646, 0.1414],",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"together with setting `padding_side` to ""left"":",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,"tokenizer_kwargs={""padding_side"": ""left""},",Artifacts_Noise
+Qwen/Qwen3-Embedding-0.6B,C-MTEB (MTEB Chinese),Evaluation_Benchmarks
+Qwen/Qwen3-Embedding-0.6B,Evaluation,Evaluation_Benchmarks
+Qwen/Qwen3-Embedding-0.6B,MTEB (Eng v2),Evaluation_Benchmarks
+Qwen/Qwen3-Embedding-0.6B,MTEB (Multilingual),Evaluation_Benchmarks
+Qwen/Qwen3-Embedding-0.6B,Citation,Licensing_Citation_Authorship
+Qwen/Qwen3-Embedding-0.6B,Highlights,Model_Overview
+Qwen/Qwen3-Embedding-0.6B,Model Overview,Model_Overview
+Qwen/Qwen3-Embedding-0.6B,Qwen3 Embedding Series Model list,Resources_Community
+Qwen/Qwen3-Embedding-0.6B,Load the model,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,Sentence Transformers Usage,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,Text Embeddings Inference (TEI) Usage,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,Tokenize the input texts,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,Transformers Usage,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,Usage,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,normalize embeddings,Usage_Inference
+Qwen/Qwen3-Embedding-0.6B,vLLM Usage,Usage_Inference
+ResembleAI/chatterbox,Built-in PerTh Watermarking for Responsible AI,Artifacts_Noise
+ResembleAI/chatterbox,"If you want to synthesize with a different voice, specify the audio prompt",Artifacts_Noise
+ResembleAI/chatterbox,Tips,Artifacts_Noise
+ResembleAI/chatterbox,Installation,Installation_Setup
+ResembleAI/chatterbox,Acknowledgements,Licensing_Citation_Authorship
+ResembleAI/chatterbox,Disclaimer,Limitations_Risks_Safety
+ResembleAI/chatterbox,Key Details,Model_Overview
+ResembleAI/chatterbox,Multilingual Quickstart,Usage_Inference
+ResembleAI/chatterbox,Usage,Usage_Inference
+Salesforce/blip-image-captioning-base,BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation,Architecture_Technical_Details
+Salesforce/blip-image-captioning-base,>>> a photography of a woman and her dog,Artifacts_Noise
+Salesforce/blip-image-captioning-base,conditional image captioning,Artifacts_Noise
+Salesforce/blip-image-captioning-base,unconditional image captioning,Artifacts_Noise
+Salesforce/blip-image-captioning-base,Using the Pytorch model,Examples_Demos
+Salesforce/blip-image-captioning-base,Ethical Considerations,Limitations_Risks_Safety
+Salesforce/blip-image-captioning-large,BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation,Architecture_Technical_Details
+Salesforce/blip-image-captioning-large,unconditional image captioning,Artifacts_Noise
+Salesforce/blip-image-captioning-large,Ethical Considerations,Limitations_Risks_Safety
+Salesforce/moirai-2.0-R-small,Moirai-2.0-R-Small,Artifacts_Noise
+Salesforce/moirai-2.0-R-small,The Moirai Family,Artifacts_Noise
+Salesforce/moirai-2.0-R-small,Citation,Licensing_Citation_Authorship
+Salesforce/moirai-2.0-R-small,Ethical Considerations,Limitations_Risks_Safety
+Salesforce/moirai-2.0-R-small,Usage,Usage_Inference
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,We use the tokenizer's chat template to format each message - see https://huggingface.co/docs/transformers/main/en/chat_templating,Applications_Intended_Use
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,...,Artifacts_Noise
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,<|assistant|>,Artifacts_Noise
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,<|system|>,Artifacts_Noise
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,<|user|>,Artifacts_Noise
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,How many helicopters can a human eat in one sitting?</s>,Artifacts_Noise
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,Install transformers from source - only needed for versions <= v4.34,Artifacts_Noise
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,TinyLlama-1.1B,Artifacts_Noise
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,pip install git+https://github.com/huggingface/transformers.git,Data_Datasets
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,pip install accelerate,Installation_Setup
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,You are a friendly chatbot who always responds in the style of a pirate.</s>,Usage_Inference
+Xuhui/ToxDect-roberta-large,Model description,Model_Overview
+ZhengPeng7/BiRefNet,How to use,Applications_Intended_Use
+ZhengPeng7/BiRefNet,Use codes and weights locally,Applications_Intended_Use
+ZhengPeng7/BiRefNet,Use codes locally,Applications_Intended_Use
+ZhengPeng7/BiRefNet,0. Install Packages:,Artifacts_Noise
+ZhengPeng7/BiRefNet,1. Load BiRefNet:,Artifacts_Noise
+ZhengPeng7/BiRefNet,2. Use inference endpoint locally:,Artifacts_Noise
+ZhengPeng7/BiRefNet,Decode the Base64 string into bytes,Artifacts_Noise
+ZhengPeng7/BiRefNet,Load BiRefNet with weights,Artifacts_Noise
+ZhengPeng7/BiRefNet,Open the image using Pillow (PIL),Artifacts_Noise
+ZhengPeng7/BiRefNet,Option-2: From local disk,Artifacts_Noise
+ZhengPeng7/BiRefNet,"birefnet = ... -- BiRefNet has been loaded with codes above, either way.",Artifacts_Noise
+ZhengPeng7/BiRefNet,Create a BytesIO object to handle the image data,Data_Datasets
+ZhengPeng7/BiRefNet,Data settings,Data_Datasets
+ZhengPeng7/BiRefNet,Input Data,Data_Datasets
+ZhengPeng7/BiRefNet,Load weights from Hugging Face Models,Data_Datasets
+ZhengPeng7/BiRefNet,Option-1: From Hugging Face Models,Data_Datasets
+ZhengPeng7/BiRefNet,Remove the data URI prefix if present,Data_Datasets
+ZhengPeng7/BiRefNet,Show Results,Evaluation_Benchmarks
+ZhengPeng7/BiRefNet,Download Codes,Installation_Setup
+ZhengPeng7/BiRefNet,Download codes,Installation_Setup
+ZhengPeng7/BiRefNet,Imports,Installation_Setup
+ZhengPeng7/BiRefNet,Load weights,Installation_Setup
+ZhengPeng7/BiRefNet,Acknowledgement:,Licensing_Citation_Authorship
+ZhengPeng7/BiRefNet,Citation,Licensing_Citation_Authorship
+ZhengPeng7/BiRefNet,"This repo holds the official model weights of ""[<ins>Bilateral Reference for High-Resolution Dichotomous Image Segmentation</ins>](https://arxiv.org/pdf/2401.03407)"" (_CAAI AIR 2024_).",Licensing_Citation_Authorship
+ZhengPeng7/BiRefNet,"This repo holds the official model weights of ""[<ins>Bilateral Reference for High-Resolution Dichotomous Image Segmentation</ins>](https://arxiv.org/pdf/2401.03407)"" (_arXiv 2024_).",Licensing_Citation_Authorship
+ZhengPeng7/BiRefNet,Load Model,Usage_Inference
+ZhengPeng7/BiRefNet,Prediction,Usage_Inference
+ZhengPeng7/BiRefNet,Visualization,Usage_Inference
+albert/albert-base-v2,How to use,Applications_Intended_Use
+albert/albert-base-v2,Model description,Model_Overview
+amazon/chronos-bolt-base,Chronos-Bolt⚡ (Base),Artifacts_Noise
+amazon/chronos-bolt-base,Performance,Evaluation_Benchmarks
+amazon/chronos-bolt-base,Deploying a Chronos-Bolt endpoint to SageMaker,Installation_Setup
+amazon/chronos-bolt-base,Citation,Licensing_Citation_Authorship
+amazon/chronos-bolt-base,Usage,Usage_Inference
+amazon/chronos-bolt-base,Usage with AutoGluon,Usage_Inference
+amazon/chronos-bolt-base,Usage with inference library,Usage_Inference
+amazon/chronos-bolt-small,Chronos-Bolt⚡ (Small),Artifacts_Noise
+amazon/chronos-bolt-small,Performance,Evaluation_Benchmarks
+amazon/chronos-bolt-small,Deploying a Chronos-Bolt endpoint to SageMaker,Installation_Setup
+amazon/chronos-bolt-small,Citation,Licensing_Citation_Authorship
+amazon/chronos-bolt-small,Usage,Usage_Inference
+amazon/chronos-bolt-small,Usage with AutoGluon,Usage_Inference
+amazon/chronos-bolt-small,Usage with inference library,Usage_Inference
+amazon/chronos-bolt-tiny,Chronos-Bolt⚡ (Tiny),Artifacts_Noise
+amazon/chronos-bolt-tiny,Performance,Evaluation_Benchmarks
+amazon/chronos-bolt-tiny,Deploying a Chronos-Bolt endpoint to SageMaker,Installation_Setup
+amazon/chronos-bolt-tiny,Citation,Licensing_Citation_Authorship
+amazon/chronos-bolt-tiny,Usage,Usage_Inference
+amazon/chronos-bolt-tiny,Usage with AutoGluon,Usage_Inference
+amazon/chronos-bolt-tiny,Usage with inference library,Usage_Inference
+amazon/chronos-t5-base,Chronos-T5 (Base),Artifacts_Noise
+amazon/chronos-t5-base,Citation,Licensing_Citation_Authorship
+amazon/chronos-t5-small,Chronos-T5 (Small),Artifacts_Noise
+amazon/chronos-t5-small,Citation,Licensing_Citation_Authorship
+answerdotai/answerai-colbert-small-v1,Against ColBERTv2.0,Artifacts_Noise
+answerdotai/answerai-colbert-small-v1,RAGatouille,Artifacts_Noise
+answerdotai/answerai-colbert-small-v1,Stanford ColBERT,Artifacts_Noise
+answerdotai/answerai-colbert-small-v1,Results,Evaluation_Benchmarks
+answerdotai/answerai-colbert-small-v1,answerai-colbert-small-v1,Evaluation_Benchmarks
+answerdotai/answerai-colbert-small-v1,Referencing,Licensing_Citation_Authorship
+answerdotai/answerai-colbert-small-v1,Against single-vector models,Resources_Community
+autogluon/chronos-bolt-base,Chronos-Bolt,Artifacts_Noise
+autogluon/chronos-bolt-base,Chronos-Bolt⚡ (Base),Artifacts_Noise
+autogluon/chronos-bolt-base,Chronos⚡️-Base,Artifacts_Noise
+autogluon/chronos-bolt-base,Performance,Evaluation_Benchmarks
+autogluon/chronos-bolt-base,Deploying a Chronos-Bolt endpoint to SageMaker,Installation_Setup
+autogluon/chronos-bolt-base,Citation,Licensing_Citation_Authorship
+autogluon/chronos-bolt-base,License,Licensing_Citation_Authorship
+autogluon/chronos-bolt-base,Usage,Usage_Inference
+autogluon/chronos-bolt-base,Zero-shot inference with Chronos-Bolt in AutoGluon,Usage_Inference
+autogluon/chronos-bolt-small,Chronos-Bolt⚡ (Small),Artifacts_Noise
+autogluon/chronos-bolt-small,Chronos⚡️-Small,Artifacts_Noise
+autogluon/chronos-bolt-small,Performance,Evaluation_Benchmarks
+autogluon/chronos-bolt-small,Deploying a Chronos-Bolt endpoint to SageMaker,Installation_Setup
+autogluon/chronos-bolt-small,Citation,Licensing_Citation_Authorship
+autogluon/chronos-bolt-small,License,Licensing_Citation_Authorship
+autogluon/chronos-bolt-small,Usage,Usage_Inference
+autogluon/chronos-bolt-small,Zero-shot inference with Chronos-Bolt in AutoGluon,Usage_Inference
+bigscience/bloomz-560m,Evaluation,Evaluation_Benchmarks
+bigscience/bloomz-560m,Citation,Licensing_Citation_Authorship
+bigscience/bloomz-560m,Model Summary,Model_Overview
+black-forest-labs/FLUX.1-dev,Diffusers,Applications_Intended_Use
+black-forest-labs/FLUX.1-dev,API Endpoints,Installation_Setup
+black-forest-labs/FLUX.1-dev,Key Features,Model_Overview
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Expected input and output,Artifacts_Noise
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,SapBERT-PubMedBERT,Artifacts_Noise
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,replace with your own list of entity names,Artifacts_Noise
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Citation,Licensing_Citation_Authorship
+cardiffnlp/twitter-roberta-base-sentiment-latest,Twitter-roBERTa-base for Sentiment Analysis - UPDATED (2021),Applications_Intended_Use
+cardiffnlp/twitter-roberta-base-sentiment-latest,Twitter-roBERTa-base for Sentiment Analysis - UPDATED (2022),Applications_Intended_Use
+cardiffnlp/twitter-roberta-base-sentiment-latest,Print labels and scores,Artifacts_Noise
+cardiffnlp/twitter-roberta-base-sentiment-latest,References,Licensing_Citation_Authorship
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Full classification example,Applications_Intended_Use
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Preprocess text (username and link placeholders),Applications_Intended_Use
+cardiffnlp/twitter-xlm-roberta-base-sentiment,twitter-XLM-roBERTa-base for Sentiment Analysis,Applications_Intended_Use
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Print labels and scores,Artifacts_Noise
+cardiffnlp/twitter-xlm-roberta-base-sentiment,download label mapping,Artifacts_Noise
+cardiffnlp/twitter-xlm-roberta-base-sentiment,scores = softmax(scores),Artifacts_Noise
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Example Pipeline,Examples_Demos
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Reference,Licensing_Citation_Authorship
+colbert-ir/colbertv2.0,Indexing,Artifacts_Noise
+colbert-ir/colbertv2.0,Training,Training
+colbert-ir/colbertv2.0,"ColBERT is a _fast_ and _accurate_ retrieval model, enabling scalable BERT-based search over large text collections in tens of milliseconds.",Usage_Inference
+colbert-ir/colbertv2.0,Retrieval,Usage_Inference
+coqui/XTTS-v2,Languages,Architecture_Technical_Details
+coqui/XTTS-v2,generate speech by cloning a voice using custom settings,Artifacts_Noise
+coqui/XTTS-v2,generate speech by cloning a voice using default settings,Artifacts_Noise
+coqui/XTTS-v2,ⓍTTS,Artifacts_Noise
+coqui/XTTS-v2,Demo Spaces,Examples_Demos
+coqui/XTTS-v2,Code,Installation_Setup
+coqui/XTTS-v2,Contact,Licensing_Citation_Authorship
+coqui/XTTS-v2,License,Licensing_Citation_Authorship
+coqui/XTTS-v2,Features,Model_Overview
+coqui/XTTS-v2,Updates over XTTS-v1,Resources_Community
+cross-encoder/ms-marco-MiniLM-L12-v2,Cross-Encoder for MS Marco,Artifacts_Noise
+cross-encoder/ms-marco-MiniLM-L12-v2,[ 9.218911  -4.0780287],Artifacts_Noise
+cross-encoder/ms-marco-MiniLM-L12-v2,Performance,Evaluation_Benchmarks
+cross-encoder/ms-marco-MiniLM-L12-v2,Usage with SentenceTransformers,Usage_Inference
+cross-encoder/ms-marco-MiniLM-L12-v2,Usage with Transformers,Usage_Inference
+cross-encoder/ms-marco-MiniLM-L2-v2,Cross-Encoder for MS Marco,Artifacts_Noise
+cross-encoder/ms-marco-MiniLM-L2-v2,[ 8.510401 -4.860082],Artifacts_Noise
+cross-encoder/ms-marco-MiniLM-L2-v2,Performance,Evaluation_Benchmarks
+cross-encoder/ms-marco-MiniLM-L2-v2,Usage with SentenceTransformers,Usage_Inference
+cross-encoder/ms-marco-MiniLM-L2-v2,Usage with Transformers,Usage_Inference
+cross-encoder/ms-marco-MiniLM-L6-v2,Cross-Encoder for MS Marco,Artifacts_Noise
+cross-encoder/ms-marco-MiniLM-L6-v2,[ 8.607138 -4.320078],Artifacts_Noise
+cross-encoder/ms-marco-MiniLM-L6-v2,Performance,Evaluation_Benchmarks
+cross-encoder/ms-marco-MiniLM-L6-v2,Usage with SentenceTransformers,Usage_Inference
+cross-encoder/ms-marco-MiniLM-L6-v2,Usage with Transformers,Usage_Inference
+dandelin/vilt-b32-mlm,How to use,Applications_Intended_Use
+dandelin/vilt-b32-mlm,Intended uses & limitations,Applications_Intended_Use
+dandelin/vilt-b32-mlm,"gradually fill in the MASK tokens, one by one",Artifacts_Noise
+dandelin/vilt-b32-mlm,only take into account text,Artifacts_Noise
+dandelin/vilt-b32-mlm,only take into account text features (minus CLS and SEP token),Artifacts_Noise
+dandelin/vilt-b32-mlm,forward pass,Usage_Inference
+dandelin/vilt-b32-mlm,prepare inputs,Usage_Inference
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,1. Introduction,Artifacts_Noise
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,8. Citation,Artifacts_Noise
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,DeepSeek-R1,Artifacts_Noise
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,Usage Recommendations,Examples_Demos
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,DeepSeek-R1 Models,Resources_Community
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,DeepSeek-R1-Distill Models,Resources_Community
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,1. Introduction,Artifacts_Noise
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,8. Citation,Artifacts_Noise
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,DeepSeek-R1,Artifacts_Noise
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,Usage Recommendations,Examples_Demos
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,DeepSeek-R1 Models,Resources_Community
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,DeepSeek-R1-Distill Models,Resources_Community
+emilyalsentzer/Bio_ClinicalBERT,Questions?,Licensing_Citation_Authorship
+facebook/bart-base,How to use,Applications_Intended_Use
+facebook/bart-base,Model description,Model_Overview
+facebook/bart-large-cnn,How to use,Applications_Intended_Use
+facebook/bart-large-cnn,Intended uses & limitations,Applications_Intended_Use
+facebook/bart-large-cnn,BibTeX entry and citation info,Licensing_Citation_Authorship
+facebook/bart-large-cnn,Model description,Model_Overview
+facebook/bart-large-cnn,"BART (large-sized model), fine-tuned on CNN Daily Mail",Training
+facebook/bart-large-mnli,'sequence': 'one day I will see the world'},Artifacts_Noise
+facebook/bart-large-mnli,pose sequence as a NLI premise and label as a hypothesis,Artifacts_Noise
+facebook/dinov2-base,Model description,Model_Overview
+facebook/dinov2-base,Vision Transformer (base-sized model) trained using DINOv2,Training
+facebook/encodec_24khz,Direct Use,Applications_Intended_Use
+facebook/encodec_24khz,Downstream Use,Applications_Intended_Use
+facebook/encodec_24khz,Uses,Applications_Intended_Use
+facebook/encodec_24khz,Model Sources,Architecture_Technical_Details
+facebook/encodec_24khz,Objective metric for restoration:,Artifacts_Noise
+facebook/encodec_24khz,Subjectif metric for restoration:,Artifacts_Noise
+facebook/encodec_24khz,explicitly encode then decode the audio inputs,Artifacts_Noise
+facebook/encodec_24khz,pre-process the inputs,Artifacts_Noise
+facebook/encodec_24khz,Training Data,Data_Datasets
+facebook/encodec_24khz,cast the audio data to the correct sampling rate for the model,Data_Datasets
+facebook/encodec_24khz,load a demonstration datasets,Data_Datasets
+facebook/encodec_24khz,Evaluation,Evaluation_Benchmarks
+facebook/encodec_24khz,Results,Evaluation_Benchmarks
+facebook/encodec_24khz,How to Get Started with the Model,Examples_Demos
+facebook/encodec_24khz,Citation,Licensing_Citation_Authorship
+facebook/encodec_24khz,Model Card for EnCodec,Model_Overview
+facebook/encodec_24khz,Model Description,Model_Overview
+facebook/encodec_24khz,Model Details,Model_Overview
+facebook/encodec_24khz,Training Details,Model_Overview
+facebook/encodec_24khz,load the model + processor (for pre-processing the audio),Usage_Inference
+facebook/encodec_24khz,or the equivalent with a forward pass,Usage_Inference
+facebook/musicgen-medium,Intended use,Applications_Intended_Use
+facebook/musicgen-medium,MusicGen - Medium - 1.5B,Artifacts_Noise
+facebook/musicgen-medium,"Will save under {idx}.wav, with loudness normalization at -14 db LUFS.",Artifacts_Noise
+facebook/musicgen-medium,Data,Data_Datasets
+facebook/musicgen-medium,Evaluation datasets,Data_Datasets
+facebook/musicgen-medium,Training datasets,Data_Datasets
+facebook/musicgen-medium,Evaluation results,Evaluation_Benchmarks
+facebook/musicgen-medium,Metrics,Evaluation_Benchmarks
+facebook/musicgen-medium,Quantitative analysis,Evaluation_Benchmarks
+facebook/musicgen-medium,Example,Examples_Demos
+facebook/musicgen-medium,Limitations and biases,Limitations_Risks_Safety
+facebook/musicgen-medium,Model details,Model_Overview
+facebook/musicgen-medium,Audiocraft Usage,Usage_Inference
+facebook/musicgen-medium,🤗 Transformers Usage,Usage_Inference
+facebook/opt-125m,How to use,Applications_Intended_Use
+facebook/opt-125m,Intended uses & limitations,Applications_Intended_Use
+facebook/opt-125m,Framework versions,Architecture_Technical_Details
+facebook/opt-125m,OPT : Open Pre-trained Transformer Language Models,Architecture_Technical_Details
+facebook/opt-125m,Training hyperparameters,Architecture_Technical_Details
+facebook/opt-125m,opt-125m,Artifacts_Noise
+facebook/opt-125m,Training and evaluation data,Data_Datasets
+facebook/opt-125m,Training data,Data_Datasets
+facebook/opt-125m,Training results,Evaluation_Benchmarks
+facebook/opt-125m,BibTeX entry and citation info,Licensing_Citation_Authorship
+facebook/opt-125m,Limitations and bias,Limitations_Risks_Safety
+facebook/opt-125m,Intro,Model_Overview
+facebook/opt-125m,Model description,Model_Overview
+facebook/opt-125m,Collection process,Training
+facebook/opt-125m,Preprocessing,Training
+facebook/wav2vec2-base,Wav2Vec2-Base,Artifacts_Noise
+facebook/wav2vec2-base,Usage,Usage_Inference
+facebook/wav2vec2-base-960h,Wav2Vec2-Base-960h,Artifacts_Noise
+facebook/wav2vec2-base-960h,define function to read in sound file,Artifacts_Noise
+facebook/wav2vec2-base-960h,retrieve logits,Artifacts_Noise
+facebook/wav2vec2-base-960h,take argmax and decode,Artifacts_Noise
+facebook/wav2vec2-base-960h,load dummy dataset and read soundfiles,Data_Datasets
+facebook/wav2vec2-base-960h,Evaluation,Evaluation_Benchmarks
+facebook/wav2vec2-base-960h,Evalution,Evaluation_Benchmarks
+facebook/wav2vec2-base-960h,Usage,Usage_Inference
+facebook/wav2vec2-base-960h,load model and tokenizer,Usage_Inference
+facebook/wav2vec2-base-960h,tokenize,Usage_Inference
+google-bert/bert-base-chinese,Uses,Applications_Intended_Use
+google-bert/bert-base-chinese,Model Sources,Architecture_Technical_Details
+google-bert/bert-base-chinese,Bert-base-chinese,Artifacts_Noise
+google-bert/bert-base-chinese,Evaluation,Evaluation_Benchmarks
+google-bert/bert-base-chinese,How to Get Started With the Model,Examples_Demos
+google-bert/bert-base-chinese,"Risks, Limitations and Biases",Limitations_Risks_Safety
+google-bert/bert-base-chinese,Model Description,Model_Overview
+google-bert/bert-base-chinese,Model Details,Model_Overview
+google-bert/bert-base-chinese,Table of Contents,Model_Overview
+google-bert/bert-base-chinese,Training,Training
+google-bert/bert-base-uncased,Intended uses & limitations,Applications_Intended_Use
+google-bert/bert-base-uncased,Model description,Model_Overview
+google-bert/bert-base-uncased,Model variations,Resources_Community
+google-bert/bert-base-uncased,Preprocessing,Training
+google-t5/t5-3b,Direct Use and Downstream Use,Applications_Intended_Use
+google-t5/t5-3b,Uses,Applications_Intended_Use
+google-t5/t5-3b,All T5 checkpoints,Artifacts_Noise
+google-t5/t5-3b,Out-of-Scope Use,Artifacts_Noise
+google-t5/t5-3b,"Testing Data, Factors & Metrics",Data_Datasets
+google-t5/t5-3b,Training Data,Data_Datasets
+google-t5/t5-3b,Evaluation,Evaluation_Benchmarks
+google-t5/t5-3b,Recommendations,Evaluation_Benchmarks
+google-t5/t5-3b,Results,Evaluation_Benchmarks
+google-t5/t5-3b,How to Get Started with the Model,Examples_Demos
+google-t5/t5-3b,Environmental Impact,Installation_Setup
+google-t5/t5-3b,Citation,Licensing_Citation_Authorship
+google-t5/t5-3b,Model Card Authors,Licensing_Citation_Authorship
+google-t5/t5-3b,Paper,Licensing_Citation_Authorship
+google-t5/t5-3b,"Bias, Risks, and Limitations",Limitations_Risks_Safety
+google-t5/t5-3b,Model Card for T5-3B,Model_Overview
+google-t5/t5-3b,Model Description,Model_Overview
+google-t5/t5-3b,Model Details,Model_Overview
+google-t5/t5-3b,Table of Contents,Model_Overview
+google-t5/t5-3b,Training Details,Model_Overview
+google-t5/t5-3b,PreTraining,Training
+google-t5/t5-3b,Training Procedure,Training
+google-t5/t5-base,Direct Use and Downstream Use,Applications_Intended_Use
+google-t5/t5-base,Uses,Applications_Intended_Use
+google-t5/t5-base,All T5 checkpoints,Artifacts_Noise
+google-t5/t5-base,Out-of-Scope Use,Artifacts_Noise
+google-t5/t5-base,"Testing Data, Factors & Metrics",Data_Datasets
+google-t5/t5-base,Training Data,Data_Datasets
+google-t5/t5-base,Evaluation,Evaluation_Benchmarks
+google-t5/t5-base,Recommendations,Evaluation_Benchmarks
+google-t5/t5-base,Results,Evaluation_Benchmarks
+google-t5/t5-base,How to Get Started with the Model,Examples_Demos
+google-t5/t5-base,Environmental Impact,Installation_Setup
+google-t5/t5-base,Citation,Licensing_Citation_Authorship
+google-t5/t5-base,Model Card Authors,Licensing_Citation_Authorship
+google-t5/t5-base,Paper,Licensing_Citation_Authorship
+google-t5/t5-base,"Bias, Risks, and Limitations",Limitations_Risks_Safety
+google-t5/t5-base,Model Card for T5 Base,Model_Overview
+google-t5/t5-base,Model Description,Model_Overview
+google-t5/t5-base,Model Details,Model_Overview
+google-t5/t5-base,Table of Contents,Model_Overview
+google-t5/t5-base,Training Details,Model_Overview
+google-t5/t5-base,PreTraining,Training
+google-t5/t5-base,Training Procedure,Training
+google-t5/t5-base,forward pass,Usage_Inference
+google-t5/t5-small,Direct Use and Downstream Use,Applications_Intended_Use
+google-t5/t5-small,Uses,Applications_Intended_Use
+google-t5/t5-small,All T5 checkpoints,Artifacts_Noise
+google-t5/t5-small,Out-of-Scope Use,Artifacts_Noise
+google-t5/t5-small,"Testing Data, Factors & Metrics",Data_Datasets
+google-t5/t5-small,Training Data,Data_Datasets
+google-t5/t5-small,Evaluation,Evaluation_Benchmarks
+google-t5/t5-small,Recommendations,Evaluation_Benchmarks
+google-t5/t5-small,Results,Evaluation_Benchmarks
+google-t5/t5-small,How to Get Started with the Model,Examples_Demos
+google-t5/t5-small,Environmental Impact,Installation_Setup
+google-t5/t5-small,Citation,Licensing_Citation_Authorship
+google-t5/t5-small,Model Card Authors,Licensing_Citation_Authorship
+google-t5/t5-small,Paper,Licensing_Citation_Authorship
+google-t5/t5-small,"Bias, Risks, and Limitations",Limitations_Risks_Safety
+google-t5/t5-small,Model Card for T5 Small,Model_Overview
+google-t5/t5-small,Model Description,Model_Overview
+google-t5/t5-small,Model Details,Model_Overview
+google-t5/t5-small,Table of Contents,Model_Overview
+google-t5/t5-small,Training Details,Model_Overview
+google-t5/t5-small,PreTraining,Training
+google-t5/t5-small,Training Procedure,Training
+google-t5/t5-small,forward pass,Usage_Inference
+google/flan-t5-base,"Testing Data, Factors & Metrics",Data_Datasets
+google/flan-t5-base,Model Recycling,Examples_Demos
+google/flan-t5-base,Running the model on a CPU,Installation_Setup
+google/flan-t5-base,pip install accelerate,Installation_Setup
+google/flan-t5-base,pip install bitsandbytes accelerate,Installation_Setup
+google/flan-t5-base,Model Card for FLAN-T5 base,Model_Overview
+google/flan-t5-large,Direct Use and Downstream Use,Applications_Intended_Use
+google/flan-t5-large,Sensitive Use:,Applications_Intended_Use
+google/flan-t5-large,TL;DR,Artifacts_Noise
+google/flan-t5-large,"Testing Data, Factors & Metrics",Data_Datasets
+google/flan-t5-large,Training Data,Data_Datasets
+google/flan-t5-large,Using the Pytorch model,Examples_Demos
+google/flan-t5-large,Environmental Impact,Installation_Setup
+google/flan-t5-large,Running the model on a CPU,Installation_Setup
+google/flan-t5-large,Running the model on a GPU,Installation_Setup
+google/flan-t5-large,Running the model on a GPU using different precisions,Installation_Setup
+google/flan-t5-large,Running the model on the CPU,Installation_Setup
+google/flan-t5-large,pip install accelerate,Installation_Setup
+google/flan-t5-large,pip install bistandbytes,Installation_Setup
+google/flan-t5-large,pip install bitsandbytes,Installation_Setup
+google/flan-t5-large,pip install bitsandbytes accelerate,Installation_Setup
+google/flan-t5-large,Citation,Licensing_Citation_Authorship
+google/flan-t5-large,"Bias, Risks, and Limitations",Limitations_Risks_Safety
+google/flan-t5-large,Ethical considerations and risks,Limitations_Risks_Safety
+google/flan-t5-large,Known Limitations,Limitations_Risks_Safety
+google/flan-t5-large,Model Card for FLAN-T5 large,Model_Overview
+google/flan-t5-large,Model Description,Model_Overview
+google/flan-t5-large,Table of Contents,Model_Overview
+google/flan-t5-large,Training Procedure,Training
+google/flan-t5-large,Usage,Usage_Inference
+google/fnet-base,How to use,Applications_Intended_Use
+google/fnet-base,BERT base model (uncased),Artifacts_Noise
+google/fnet-base,Contributions,Artifacts_Noise
+google/fnet-base,Training data,Data_Datasets
+google/fnet-base,Evaluation results,Evaluation_Benchmarks
+google/fnet-base,BibTeX entry and citation info,Licensing_Citation_Authorship
+google/fnet-base,Limitations and bias,Limitations_Risks_Safety
+google/fnet-base,Model description,Model_Overview
+google/fnet-base,FNet base model,Resources_Community
+google/fnet-base,Preprocessing,Training
+google/fnet-base,Pretraining,Training
+google/siglip-so400m-patch14-384,How to use,Applications_Intended_Use
+google/vit-base-patch16-224,How to use,Applications_Intended_Use
+google/vit-base-patch16-224,Vision Transformer (base-sized model),Examples_Demos
+google/vit-base-patch16-224,model predicts one of the 1000 ImageNet classes,Resources_Community
+google/vit-base-patch16-224-in21k,How to use,Applications_Intended_Use
+google/vit-base-patch16-224-in21k,Vision Transformer (base-sized model),Examples_Demos
+google/vit-base-patch16-224-in21k,Model description,Model_Overview
+hexgrad/Kokoro-82M,"2️⃣ Install espeak, used for English OOD fallback and some non-English languages",Applications_Intended_Use
+hexgrad/Kokoro-82M,"2️⃣ Install espeak, used for out-of-dictionary fallback",Applications_Intended_Use
+hexgrad/Kokoro-82M,"3️⃣ Call generate, which returns 24khz audio and the phonemes used",Applications_Intended_Use
+hexgrad/Kokoro-82M,Language is determined by the first letter of the VOICE_NAME:,Architecture_Technical_Details
+hexgrad/Kokoro-82M,Voices and Languages,Architecture_Technical_Details
+hexgrad/Kokoro-82M,2️⃣ Build the model and load the default voicepack,Artifacts_Noise
+hexgrad/Kokoro-82M,"3️⃣ Call generate, which returns a 24khz audio waveform and a string of output phonemes",Artifacts_Noise
+hexgrad/Kokoro-82M,3️⃣ Initalize a pipeline,Artifacts_Noise
+hexgrad/Kokoro-82M,4️⃣ Display the 24khz audio and print the output phonemes,Artifacts_Noise
+hexgrad/Kokoro-82M,Kokoro is getting an upgrade!,Artifacts_Noise
+hexgrad/Kokoro-82M,TODO: Add Discord server,Artifacts_Noise
+hexgrad/Kokoro-82M,"text = ""Allora cominciava l'insonnia, o un dormiveglia peggiore dell'insonnia, che talvolta assumeva i caratteri dell'incubo.""",Artifacts_Noise
+hexgrad/Kokoro-82M,text = 'Elabora relatórios de acompanhamento cronológico para as diferentes unidades do Departamento que propõem contratos.',Artifacts_Noise
+hexgrad/Kokoro-82M,text = 'Le dromadaire resplendissant déambulait tranquillement dans les méandres en mastiquant de petites feuilles vernissées.',Artifacts_Noise
+hexgrad/Kokoro-82M,text = 'Los partidos políticos tradicionales compiten con los populismos y los movimientos asamblearios.',Artifacts_Noise
+hexgrad/Kokoro-82M,"text = 'ट्रांसपोर्टरों की हड़ताल लगातार पांचवें दिन जारी, दिसंबर से इलेक्ट्रॉनिक टोल कलेक्शनल सिस्टम'",Artifacts_Noise
+hexgrad/Kokoro-82M,text = '「もしおれがただ偶然、そしてこうしようというつもりでなくここに立っているのなら、ちょっとばかり絶望するところだな」と、そんなことが彼の頭に思い浮かんだ。',Artifacts_Noise
+hexgrad/Kokoro-82M,text = '中國人民不信邪也不怕邪，不惹事也不怕事，任何外國不要指望我們會拿自己的核心利益做交易，不要指望我們會吞下損害我國主權、安全、發展利益的苦果！',Artifacts_Noise
+hexgrad/Kokoro-82M,🇧🇷 'p' => Brazilian Portuguese pt-br,Artifacts_Noise
+hexgrad/Kokoro-82M,🇨🇳 'z' => Mandarin Chinese: pip install misaki[zh],Artifacts_Noise
+hexgrad/Kokoro-82M,🇪🇸 'e' => Spanish es,Artifacts_Noise
+hexgrad/Kokoro-82M,🇫🇷 'f' => French fr-fr,Artifacts_Noise
+hexgrad/Kokoro-82M,"🇫🇷 'f' => French, 🇮🇳 'h' => Hindi: apt-get install espeak-ng",Artifacts_Noise
+hexgrad/Kokoro-82M,🇬🇧 'b' => British English,Artifacts_Noise
+hexgrad/Kokoro-82M,🇬🇧 'b' => British English => en-gb,Artifacts_Noise
+hexgrad/Kokoro-82M,🇮🇳 'h' => Hindi hi,Artifacts_Noise
+hexgrad/Kokoro-82M,🇮🇹 'i' => Italian it,Artifacts_Noise
+hexgrad/Kokoro-82M,🇯🇵 'j' => Japanese: pip install misaki[ja],Artifacts_Noise
+hexgrad/Kokoro-82M,🇺🇸 'a' => American English,Artifacts_Noise
+hexgrad/Kokoro-82M,🇺🇸 'a' => American English => en-us,Artifacts_Noise
+hexgrad/Kokoro-82M,"🇺🇸 'a' => American English, 🇬🇧 'b' => British English",Artifacts_Noise
+hexgrad/Kokoro-82M,Evaluation,Evaluation_Benchmarks
+hexgrad/Kokoro-82M,"4️⃣ Generate, display, and save audio files in a loop.",Examples_Demos
+hexgrad/Kokoro-82M,"The following text is for demonstration purposes only, unseen during training",Examples_Demos
+hexgrad/Kokoro-82M,"This text is for demonstration purposes only, unseen during training",Examples_Demos
+hexgrad/Kokoro-82M,1️⃣ Install dependencies silently,Installation_Setup
+hexgrad/Kokoro-82M,1️⃣ Install kokoro,Installation_Setup
+hexgrad/Kokoro-82M,"You can skip espeak installation, but OOD words will be skipped unless you provide a fallback",Installation_Setup
+hexgrad/Kokoro-82M,Acknowledgements,Licensing_Citation_Authorship
+hexgrad/Kokoro-82M,Creative Commons Attribution,Licensing_Citation_Authorship
+hexgrad/Kokoro-82M,Licenses,Licensing_Citation_Authorship
+hexgrad/Kokoro-82M,Model Card Contact,Licensing_Citation_Authorship
+hexgrad/Kokoro-82M,Limitations,Limitations_Risks_Safety
+hexgrad/Kokoro-82M,Model Description,Model_Overview
+hexgrad/Kokoro-82M,Model Facts,Model_Overview
+hexgrad/Kokoro-82M,Training Details,Model_Overview
+hexgrad/Kokoro-82M,Releases,Resources_Community
+hexgrad/Kokoro-82M,Usage,Usage_Inference
+hustvl/vitmatte-small-composition-1k,Model description,Model_Overview
+intfloat/e5-base-v2,Benchmark Evaluation,Evaluation_Benchmarks
+intfloat/e5-base-v2,FAQ,Resources_Community
+intfloat/e5-base-v2,Support for Sentence Transformers,Resources_Community
+intfloat/e5-base-v2,normalize embeddings,Usage_Inference
+intfloat/e5-large-v2,Benchmark Evaluation,Evaluation_Benchmarks
+intfloat/e5-large-v2,FAQ,Resources_Community
+intfloat/e5-large-v2,Support for Sentence Transformers,Resources_Community
+intfloat/e5-large-v2,normalize embeddings,Usage_Inference
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Wav2Vec2-Large-XLSR-53-Portuguese,Artifacts_Noise
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,We need to read the audio files as arrays,Artifacts_Noise
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Evaluation,Evaluation_Benchmarks
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Citation,Licensing_Citation_Authorship
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Fine-tuned XLSR-53 large model for speech recognition in Portuguese,Training
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Usage,Usage_Inference
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Wav2Vec2-Large-XLSR-53-Russian,Artifacts_Noise
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,We need to read the audio files as arrays,Artifacts_Noise
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Evaluation,Evaluation_Benchmarks
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Citation,Licensing_Citation_Authorship
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Fine-tuned XLSR-53 large model for speech recognition in Russian,Training
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Usage,Usage_Inference
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Direct Use,Applications_Intended_Use
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Downstream Use,Applications_Intended_Use
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Uses,Applications_Intended_Use
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Out-of-Scope Use,Artifacts_Noise
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Testing Data,Data_Datasets
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,"Testing Data, Factors & Metrics",Data_Datasets
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Training Data,Data_Datasets
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Evaluation,Evaluation_Benchmarks
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Results,Evaluation_Benchmarks
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,How to Get Started with the Model,Examples_Demos
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Model Card for CLIP ViT-H/14 - LAION-2B,Examples_Demos
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Acknowledgements,Licensing_Citation_Authorship
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Citation,Licensing_Citation_Authorship
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Model Description,Model_Overview
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Model Details,Model_Overview
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Table of Contents,Model_Overview
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Training Details,Model_Overview
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Training Procedure,Training
+llava-hf/llava-1.5-7b-hf,Define a chat histiry and use `apply_chat_template` to get correctly formatted prompt,Applications_Intended_Use
+llava-hf/llava-1.5-7b-hf,Define a chat history and use `apply_chat_template` to get correctly formatted prompt,Applications_Intended_Use
+llava-hf/llava-1.5-7b-hf,"Each value in ""content"" has to be a list of dicts with types (""text"", ""image"")",Artifacts_Noise
+llava-hf/llava-1.5-7b-hf,Using `pipeline`:,Artifacts_Noise
+llava-hf/llava-1.5-7b-hf,Using pure `transformers`:,Examples_Demos
+llava-hf/llava-1.5-7b-hf,LLaVA Model Card,Model_Overview
+llava-hf/llava-1.5-7b-hf,Model details,Model_Overview
+microsoft/TRELLIS-image-large,TRELLIS Image Large,Artifacts_Noise
+microsoft/deberta-large-mnli,DeBERTa: Decoding-enhanced BERT with Disentangled Attention,Artifacts_Noise
+microsoft/deberta-large-mnli,Citation,Licensing_Citation_Authorship
+microsoft/deberta-v3-base,DeBERTa: Decoding-enhanced BERT with Disentangled Attention,Artifacts_Noise
+microsoft/deberta-v3-base,Citation,Licensing_Citation_Authorship
+microsoft/deberta-v3-base,DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing,Training
+microsoft/table-transformer-detection,Model description,Model_Overview
+microsoft/table-transformer-detection,Usage,Usage_Inference
+microsoft/table-transformer-structure-recognition,Usage,Usage_Inference
+nvidia/bigvgan_v2_22khz_80band_256x,compute mel spectrogram from the ground truth audio,Architecture_Technical_Details
+nvidia/bigvgan_v2_22khz_80band_256x,load wav file and compute mel spectrogram,Architecture_Technical_Details
+nvidia/bigvgan_v2_22khz_80band_256x,Using Custom CUDA Kernel for Synthesis,Artifacts_Noise
+nvidia/bigvgan_v2_22khz_80band_256x,generate waveform from mel,Artifacts_Noise
+nvidia/bigvgan_v2_22khz_80band_256x,instantiate the model. You can optionally set use_cuda_kernel=True for faster inference.,Artifacts_Noise
+nvidia/bigvgan_v2_22khz_80band_256x,remove weight norm in the model and set to eval mode,Artifacts_Noise
+nvidia/bigvgan_v2_22khz_80band_256x,you can convert the generated waveform to 16 bit linear PCM,Artifacts_Noise
+nvidia/bigvgan_v2_22khz_80band_256x,Installation,Installation_Setup
+nvidia/bigvgan_v2_22khz_80band_256x,News,Model_Overview
+nvidia/bigvgan_v2_22khz_80band_256x,Pretrained Models,Resources_Community
+nvidia/bigvgan_v2_22khz_80band_256x,instantiate the model,Resources_Community
+nvidia/bigvgan_v2_22khz_80band_256x,BigVGAN: A Universal Neural Vocoder with Large-Scale Training,Training
+nvidia/bigvgan_v2_22khz_80band_256x,Usage,Usage_Inference
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">How to Use this Model:</span>",Applications_Intended_Use
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">License/Terms of Use:</span>",Applications_Intended_Use
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Use Case:</span>",Applications_Intended_Use
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Model Architecture:</span>",Architecture_Technical_Details
+nvidia/parakeet-tdt-0.6b-v2,** 🦜 Parakeet TDT 0.6B V2 (En)**,Artifacts_Noise
+nvidia/parakeet-tdt-0.6b-v2,**Parakeet TDT 0.6B V2 (En)**,Artifacts_Noise
+nvidia/parakeet-tdt-0.6b-v2,**🦜 Parakeet TDT 0.6B V2 (En)**,Artifacts_Noise
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Discover more from NVIDIA:</span>",Artifacts_Noise
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Explainability:</span>",Artifacts_Noise
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Output:</span>",Artifacts_Noise
+nvidia/parakeet-tdt-0.6b-v2,"by default, timestamps are enabled for char, word and segment level",Artifacts_Noise
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Training Dataset</span>",Data_Datasets
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Training and Evaluation Datasets:</span>",Data_Datasets
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Performance</span>",Evaluation_Benchmarks
+nvidia/parakeet-tdt-0.6b-v2,Base Performance,Evaluation_Benchmarks
+nvidia/parakeet-tdt-0.6b-v2,Noise Robustness,Evaluation_Benchmarks
+nvidia/parakeet-tdt-0.6b-v2,Telephony Audio Performance,Evaluation_Benchmarks
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Deployment Geography:</span>",Installation_Setup
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Software Integration:</span>",Installation_Setup
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Try via API — No Setup Required</span>",Installation_Setup
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">References</span>",Licensing_Citation_Authorship
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Bias:</span>",Limitations_Risks_Safety
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Ethical Considerations:</span>",Limitations_Risks_Safety
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Privacy:</span>",Limitations_Risks_Safety
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Safety:</span>",Limitations_Risks_Safety
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Description:</span>",Model_Overview
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Release Date:</span>",Resources_Community
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Training</span>",Training
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Inference:</span>",Usage_Inference
+nvidia/parakeet-tdt-0.6b-v2,"<span style=""color:#466f00;"">Input:</span>",Usage_Inference
+oliverguhr/fullstop-punctuation-multilang-large,Languages,Architecture_Technical_Details
+oliverguhr/fullstop-punctuation-multilang-large,Results,Evaluation_Benchmarks
+oliverguhr/fullstop-punctuation-multilang-large,Predict Labels,Examples_Demos
+oliverguhr/fullstop-punctuation-multilang-large,Restore Punctuation,Examples_Demos
+oliverguhr/fullstop-punctuation-multilang-large,Sample Code,Examples_Demos
+oliverguhr/fullstop-punctuation-multilang-large,Install,Installation_Setup
+oliverguhr/fullstop-punctuation-multilang-large,References,Licensing_Citation_Authorship
+oliverguhr/fullstop-punctuation-multilang-large,Community Models,Resources_Community
+oliverguhr/fullstop-punctuation-multilang-large,Models,Resources_Community
+oliverguhr/fullstop-punctuation-multilang-large,Where do I find the code and can I train my own model?,Training
+omni-research/Tarsier2-Recap-7b,How to Use,Applications_Intended_Use
+omni-research/Tarsier2-Recap-7b,Intended use,Applications_Intended_Use
+omni-research/Tarsier2-Recap-7b,Video Description,Artifacts_Noise
+omni-research/Tarsier2-Recap-7b,Model Performance,Evaluation_Benchmarks
+omni-research/Tarsier2-Recap-7b,Video Question-Answering,Evaluation_Benchmarks
+omni-research/Tarsier2-Recap-7b,License,Licensing_Citation_Authorship
+omni-research/Tarsier2-Recap-7b,Introduction,Model_Overview
+omni-research/Tarsier2-Recap-7b,Model details,Model_Overview
+omni-research/Tarsier2-Recap-7b,Tarsier Model Card,Model_Overview
+openai-community/gpt2,Model description,Model_Overview
+openai/clip-vit-base-patch16,Intended Use,Applications_Intended_Use
+openai/clip-vit-base-patch16,Model Use,Applications_Intended_Use
+openai/clip-vit-base-patch16,Use with Transformers,Applications_Intended_Use
+openai/clip-vit-base-patch16,Documents,Architecture_Technical_Details
+openai/clip-vit-base-patch16,Model Type,Architecture_Technical_Details
+openai/clip-vit-base-patch16,Feedback,Artifacts_Noise
+openai/clip-vit-base-patch16,Out-of-Scope Use Cases,Artifacts_Noise
+openai/clip-vit-base-patch16,Data,Data_Datasets
+openai/clip-vit-base-patch16,Data Mission Statement,Data_Datasets
+openai/clip-vit-base-patch16,Performance,Evaluation_Benchmarks
+openai/clip-vit-base-patch16,Performance and Limitations,Evaluation_Benchmarks
+openai/clip-vit-base-patch16,Model Card: CLIP,Examples_Demos
+openai/clip-vit-base-patch16,Bias and Fairness,Limitations_Risks_Safety
+openai/clip-vit-base-patch16,Limitations,Limitations_Risks_Safety
+openai/clip-vit-base-patch16,Model Details,Model_Overview
+openai/clip-vit-base-patch16,Model Date,Resources_Community
+openai/clip-vit-base-patch32,Model Type,Architecture_Technical_Details
+openai/clip-vit-base-patch32,Model Version,Architecture_Technical_Details
+openai/clip-vit-base-patch32,Model Card: CLIP,Examples_Demos
+openai/clip-vit-large-patch14,Use with Transformers,Applications_Intended_Use
+openai/clip-vit-large-patch14,Model Type,Architecture_Technical_Details
+openai/gpt-oss-120b,Tool use,Applications_Intended_Use
+openai/gpt-oss-120b,PyTorch / Triton,Artifacts_Noise
+openai/gpt-oss-120b,gpt-oss-120b,Artifacts_Noise
+openai/gpt-oss-120b,Inference examples,Examples_Demos
+openai/gpt-oss-120b,Download the model,Installation_Setup
+openai/gpt-oss-120b,Citation,Licensing_Citation_Authorship
+openai/gpt-oss-120b,Highlights,Model_Overview
+openai/gpt-oss-120b,Fine-tuning,Training
+openai/gpt-oss-120b,Ollama,Usage_Inference
+openai/gpt-oss-120b,Reasoning levels,Usage_Inference
+openai/gpt-oss-120b,Transformers,Usage_Inference
+openai/gpt-oss-120b,vLLM,Usage_Inference
+openai/gpt-oss-20b,Tool use,Applications_Intended_Use
+openai/gpt-oss-20b,PyTorch / Triton,Artifacts_Noise
+openai/gpt-oss-20b,gpt-oss-20b,Artifacts_Noise
+openai/gpt-oss-20b,Inference examples,Examples_Demos
+openai/gpt-oss-20b,Download the model,Installation_Setup
+openai/gpt-oss-20b,Citation,Licensing_Citation_Authorship
+openai/gpt-oss-20b,Highlights,Model_Overview
+openai/gpt-oss-20b,Fine-tuning,Training
+openai/gpt-oss-20b,Ollama,Usage_Inference
+openai/gpt-oss-20b,Reasoning levels,Usage_Inference
+openai/gpt-oss-20b,Transformers,Usage_Inference
+openai/gpt-oss-20b,vLLM,Usage_Inference
+openai/whisper-large-v3,Speculative Decoding,Architecture_Technical_Details
+openai/whisper-large-v3,2 warmup steps,Artifacts_Noise
+openai/whisper-large-v3,Additional Speed & Memory Improvements,Artifacts_Noise
+openai/whisper-large-v3,Chunked Long-Form,Artifacts_Noise
+openai/whisper-large-v3,Sequential Long-Form,Artifacts_Noise
+openai/whisper-large-v3,Whisper,Artifacts_Noise
+openai/whisper-large-v3,fast run,Artifacts_Noise
+openai/whisper-large-v3,Training Data,Data_Datasets
+openai/whisper-large-v3,Model details,Model_Overview
+openai/whisper-large-v3,Enable static cache and compile the forward pass,Usage_Inference
+openai/whisper-large-v3,Short-Form Transcription,Usage_Inference
+openai/whisper-large-v3,Usage,Usage_Inference
+openai/whisper-large-v3-turbo,Evaluated Use,Applications_Intended_Use
+openai/whisper-large-v3-turbo,2 warmup steps,Artifacts_Noise
+openai/whisper-large-v3-turbo,Additional Speed & Memory Improvements,Artifacts_Noise
+openai/whisper-large-v3-turbo,Chunked Long-Form,Artifacts_Noise
+openai/whisper-large-v3-turbo,Whisper,Artifacts_Noise
+openai/whisper-large-v3-turbo,fast run,Artifacts_Noise
+openai/whisper-large-v3-turbo,Training Data,Data_Datasets
+openai/whisper-large-v3-turbo,Performance and Limitations,Evaluation_Benchmarks
+openai/whisper-large-v3-turbo,BibTeX entry and citation info,Licensing_Citation_Authorship
+openai/whisper-large-v3-turbo,Broader Implications,Limitations_Risks_Safety
+openai/whisper-large-v3-turbo,Model details,Model_Overview
+openai/whisper-large-v3-turbo,Fine-Tuning,Training
+openai/whisper-large-v3-turbo,Enable static cache and compile the forward pass,Usage_Inference
+openai/whisper-large-v3-turbo,Usage,Usage_Inference
+openai/whisper-small,English to English,Artifacts_Noise
+openai/whisper-small,French to English,Artifacts_Noise
+openai/whisper-small,French to French,Artifacts_Noise
+openai/whisper-small,Whisper,Artifacts_Noise
+openai/whisper-small,Evaluation,Evaluation_Benchmarks
+openai/whisper-small,BibTeX entry and citation info,Licensing_Citation_Authorship
+openai/whisper-small,Model details,Model_Overview
+openai/whisper-small,Fine-Tuning,Training
+openai/whisper-small,Long-Form Transcription,Usage_Inference
+openai/whisper-small,Transcription,Usage_Inference
+openai/whisper-small,Translation,Usage_Inference
+openai/whisper-small,Usage,Usage_Inference
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,download the idf file from model hub. idf is used to give weights for query tokens,Applications_Intended_Use
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Detailed Search Relevance,Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"Token: now, Query score: 3.5895, Document score: 0.7473",Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"Token: ny, Query score: 5.7729, Document score: 1.4109",Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"Token: weather, Query score: 4.5684, Document score: 1.4673",Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,encode the document,Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"score in query: 3.5895, score in document: 0.7473, token: now",Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"score in query: 4.5684, score in document: 1.4673, token: weather",Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"score in query: 5.7729, score in document: 1.4109, token: ny",Architecture_Technical_Details
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Copyright,Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Download from the 🤗 Hub,Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Similarity: tensor([[17.5307]]),Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"Similarity: tensor([[17.5307]], device='cuda:0')",Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,encode the query,Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,get similarity score,Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,get sparse vector from dense vectors with shape batch_size * seq_len * vocab_size,Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,opensearch-neural-sparse-encoding-doc-v2-distill,Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,set the special tokens and id_to_token transform for post-process,Artifacts_Noise
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Usage (HuggingFace),Data_Datasets
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,result:,Evaluation_Benchmarks
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,License,Licensing_Citation_Authorship
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Overview,Model_Overview
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Select the model,Resources_Community
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,"transform the sparse vector to a dict of (token, weight)",Training
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Usage (Sentence Transformers),Usage_Inference
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,load the model,Usage_Inference
+patrickjohncyh/fashion-clip,Documents,Architecture_Technical_Details
+patrickjohncyh/fashion-clip,Model Type,Architecture_Technical_Details
+patrickjohncyh/fashion-clip,Data,Data_Datasets
+patrickjohncyh/fashion-clip,Model Card: Fashion CLIP,Examples_Demos
+patrickjohncyh/fashion-clip,Citation,Licensing_Citation_Authorship
+patrickjohncyh/fashion-clip,"Limitations, Bias and Fiarness",Limitations_Risks_Safety
+patrickjohncyh/fashion-clip,Model Details,Model_Overview
+patrickjohncyh/fashion-clip,Model Date,Resources_Community
+pyannote/segmentation,Overlapped speech detection,Applications_Intended_Use
+pyannote/segmentation,Resegmentation,Applications_Intended_Use
+pyannote/segmentation,Segmentation,Applications_Intended_Use
+pyannote/segmentation,Voice activity detection,Applications_Intended_Use
+pyannote/segmentation,`segmentation` is a pyannote.core.SlidingWindowFeature,Applications_Intended_Use
+pyannote/segmentation,`segmentation` now is a pyannote.core.Annotation,Applications_Intended_Use
+pyannote/segmentation,fill within speaker pauses shorter than that many seconds.,Applications_Intended_Use
+pyannote/segmentation,instance containing a hard binary segmentation,Applications_Intended_Use
+pyannote/segmentation,pyannote.audio // speaker segmentation,Applications_Intended_Use
+pyannote/segmentation,🎹 Speaker segmentation,Applications_Intended_Use
+pyannote/segmentation,1. visit hf.co/pyannote/segmentation and accept user conditions,Artifacts_Noise
+pyannote/segmentation,1. visit hf.co/pyannote/segmentation and accept user conditions (only if requested),Artifacts_Noise
+pyannote/segmentation,2. visit hf.co/settings/tokens to create an access token,Artifacts_Noise
+pyannote/segmentation,2. visit hf.co/settings/tokens to create an access token (only if you had to go through 1.),Artifacts_Noise
+pyannote/segmentation,3. instantiate pretrained model,Artifacts_Noise
+pyannote/segmentation,Raw scores,Artifacts_Noise
+pyannote/segmentation,`osd` is a pyannote.core.Annotation instance containing overlapped speech regions,Artifacts_Noise
+pyannote/segmentation,`vad` is a pyannote.core.Annotation instance containing speech regions,Artifacts_Noise
+pyannote/segmentation,fill non-speech regions shorter than that many seconds.,Artifacts_Noise
+pyannote/segmentation,instance containing raw segmentation scores like the,Artifacts_Noise
+pyannote/segmentation,one pictured above (output),Artifacts_Noise
+pyannote/segmentation,onset/offset activation thresholds,Artifacts_Noise
+pyannote/segmentation,remove speaker turn shorter than that many seconds.,Artifacts_Noise
+pyannote/segmentation,remove speech regions shorter than that many seconds.,Artifacts_Noise
+pyannote/segmentation,where `baseline` should be provided as a pyannote.core.Annotation instance,Artifacts_Noise
+pyannote/segmentation,Advanced usage,Examples_Demos
+pyannote/segmentation,Basic usage,Examples_Demos
+pyannote/segmentation,Requirements,Installation_Setup
+pyannote/segmentation,Citation,Licensing_Citation_Authorship
+pyannote/segmentation,like the one picutred above (reference),Licensing_Citation_Authorship
+pyannote/segmentation,Support,Resources_Community
+pyannote/segmentation,Reproducible research,Training
+pyannote/segmentation,Basic inference,Usage_Inference
+pyannote/segmentation,Usage,Usage_Inference
+pyannote/segmentation-3.0,Overlapped speech detection,Applications_Intended_Use
+pyannote/segmentation-3.0,Speaker diarization,Applications_Intended_Use
+pyannote/segmentation-3.0,Voice activity detection,Applications_Intended_Use
+pyannote/segmentation-3.0,1. visit hf.co/pyannote/segmentation-3.0 and accept user conditions,Artifacts_Noise
+pyannote/segmentation-3.0,1. visit hf.co/pyannote/segmentation-3.0.0 and accept user conditions,Artifacts_Noise
+pyannote/segmentation-3.0,2. visit hf.co/settings/tokens to create an access token,Artifacts_Noise
+pyannote/segmentation-3.0,3. instantiate pretrained model,Artifacts_Noise
+pyannote/segmentation-3.0,`osd` is a pyannote.core.Annotation instance containing overlapped speech regions,Artifacts_Noise
+pyannote/segmentation-3.0,`vad` is a pyannote.core.Annotation instance containing speech regions,Artifacts_Noise
+pyannote/segmentation-3.0,fill non-overlapped speech regions shorter than that many seconds.,Artifacts_Noise
+pyannote/segmentation-3.0,fill non-speech regions shorter than that many seconds.,Artifacts_Noise
+pyannote/segmentation-3.0,multi-label encoding (third row),Artifacts_Noise
+pyannote/segmentation-3.0,remove overlapped speech regions shorter than that many seconds.,Artifacts_Noise
+pyannote/segmentation-3.0,remove speech regions shorter than that many seconds.,Artifacts_Noise
+pyannote/segmentation-3.0,waveform (first row),Artifacts_Noise
+pyannote/segmentation-3.0,powerset multi-class encoding (second row),Evaluation_Benchmarks
+pyannote/segmentation-3.0,"🎹 ""Powerset"" speaker segmentation",Evaluation_Benchmarks
+pyannote/segmentation-3.0,🎹 Speaker segmentation with powerset encoding,Evaluation_Benchmarks
+pyannote/segmentation-3.0,Requirements,Installation_Setup
+pyannote/segmentation-3.0,Citation,Licensing_Citation_Authorship
+pyannote/segmentation-3.0,Citations,Licensing_Citation_Authorship
+pyannote/segmentation-3.0,instantiate the model,Resources_Community
+pyannote/segmentation-3.0,Usage,Usage_Inference
+pyannote/speaker-diarization-3.1,🎹 Speaker diarization 3.1,Applications_Intended_Use
+pyannote/speaker-diarization-3.1,Controlling the number of speakers,Artifacts_Noise
+pyannote/speaker-diarization-3.1,Monitoring progress,Artifacts_Noise
+pyannote/speaker-diarization-3.1,dump the diarization output to disk using RTTM format,Artifacts_Noise
+pyannote/speaker-diarization-3.1,instantiate the pipeline,Artifacts_Noise
+pyannote/speaker-diarization-3.1,run the pipeline on an audio file,Artifacts_Noise
+pyannote/speaker-diarization-3.1,Benchmark,Evaluation_Benchmarks
+pyannote/speaker-diarization-3.1,Processing on GPU,Installation_Setup
+pyannote/speaker-diarization-3.1,Requirements,Installation_Setup
+pyannote/speaker-diarization-3.1,Citations,Licensing_Citation_Authorship
+pyannote/speaker-diarization-3.1,Processing from memory,Usage_Inference
+pyannote/speaker-diarization-3.1,Usage,Usage_Inference
+pyannote/voice-activity-detection,🎹 Voice activity detection,Applications_Intended_Use
+pyannote/voice-activity-detection,1. visit hf.co/pyannote/segmentation and accept user conditions,Artifacts_Noise
+pyannote/voice-activity-detection,1. visit hf.co/pyannote/segmentation and accept user conditions (when requested),Artifacts_Noise
+pyannote/voice-activity-detection,2. visit hf.co/settings/tokens to create an access token,Artifacts_Noise
+pyannote/voice-activity-detection,2. visit hf.co/settings/tokens to create an access token (if you had to go through 1.),Artifacts_Noise
+pyannote/voice-activity-detection,3. instantiate pretrained voice activity detection pipeline,Artifacts_Noise
+pyannote/wespeaker-voxceleb-resnet34-LM,🎹 Wrapper around wespeaker-voxceleb-resnet34-LM,Artifacts_Noise
+pysentimiento/robertuito-sentiment-analysis,robertuito-sentiment-analysis,Applications_Intended_Use
+pysentimiento/robertuito-sentiment-analysis,"returns AnalyzerOutput(output=POS, probas={POS: 0.998, NEG: 0.002, NEU: 0.000})",Artifacts_Noise
+pysentimiento/robertuito-sentiment-analysis,Citation,Licensing_Citation_Authorship
+pysentimiento/robertuito-sentiment-analysis,Usage,Usage_Inference
+sentence-transformers/all-MiniLM-L12-v2,Intended uses,Applications_Intended_Use
+sentence-transformers/all-MiniLM-L12-v2,Background,Artifacts_Noise
+sentence-transformers/all-MiniLM-L12-v2,Fine-tuning,Training
+sentence-transformers/all-MiniLM-L6-v2,Intended uses,Applications_Intended_Use
+sentence-transformers/all-MiniLM-L6-v2,Background,Artifacts_Noise
+sentence-transformers/all-MiniLM-L6-v2,Fine-tuning,Training
+sentence-transformers/all-mpnet-base-v2,Intended uses,Applications_Intended_Use
+sentence-transformers/all-mpnet-base-v2,Background,Artifacts_Noise
+sentence-transformers/all-mpnet-base-v2,all-mpnet-base-v2,Artifacts_Noise
+sentence-transformers/all-mpnet-base-v2,Fine-tuning,Training
+sentence-transformers/all-mpnet-base-v2,Usage (Text Embeddings Inference (TEI)),Usage_Inference
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Compute token embeddings,Architecture_Technical_Details
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Technical Details,Architecture_Technical_Details
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Sentences we want sentence embeddings for,Artifacts_Noise
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Load model from HuggingFace Hub,Data_Datasets
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,PyTorch Usage (HuggingFace Transformers),Data_Datasets
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,TensorFlow Usage (HuggingFace Transformers),Data_Datasets
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Normalize embeddings,Usage_Inference
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Perform pooling,Usage_Inference
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Tokenize sentences,Usage_Inference
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Intended uses,Applications_Intended_Use
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Compute dot score between query and all document embeddings,Architecture_Technical_Details
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Encode query and documents,Architecture_Technical_Details
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Background,Artifacts_Noise
+sentence-transformers/multi-qa-mpnet-base-dot-v1,CLS Pooling - Take output from first token,Artifacts_Noise
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Combine docs & scores,Artifacts_Noise
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Encode query and docs,Artifacts_Noise
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Encode text,Artifacts_Noise
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Output passages & scores,Artifacts_Noise
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Sort by decreasing score,Artifacts_Noise
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Load the model,Usage_Inference
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Usage (Text Embeddings Inference (TEI)),Usage_Inference
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,Mean Pooling - Take attention mask into account for correct averaging,Artifacts_Noise
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,"Perform pooling. In this case, average pooling",Usage_Inference
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,"Perform pooling. In this case, mean pooling",Usage_Inference
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,Usage (Text Embeddings Inference (TEI)),Usage_Inference
+speechbrain/spkrec-ecapa-voxceleb,Perform Speaker Verification,Applications_Intended_Use
+speechbrain/spkrec-ecapa-voxceleb,Speaker Verification with ECAPA-TDNN embeddings on Voxceleb,Applications_Intended_Use
+speechbrain/spkrec-ecapa-voxceleb,Compute your speaker embeddings,Architecture_Technical_Details
+speechbrain/spkrec-ecapa-voxceleb,Pipeline description,Architecture_Technical_Details
+speechbrain/spkrec-ecapa-voxceleb,Inference on GPU,Installation_Setup
+speechbrain/spkrec-ecapa-voxceleb,Install SpeechBrain,Installation_Setup
+speechbrain/spkrec-ecapa-voxceleb,**Citing SpeechBrain**,Licensing_Citation_Authorship
+speechbrain/spkrec-ecapa-voxceleb,Limitations,Limitations_Risks_Safety
+speechbrain/spkrec-ecapa-voxceleb,**About SpeechBrain**,Model_Overview
+speechbrain/spkrec-ecapa-voxceleb,Training,Training
+stabilityai/sd-turbo,Diffusers,Applications_Intended_Use
+stabilityai/sd-turbo,Direct Use,Applications_Intended_Use
+stabilityai/sd-turbo,Model Sources,Architecture_Technical_Details
+stabilityai/sd-turbo,Evaluation,Evaluation_Benchmarks
+stabilityai/sd-turbo,Recommendations,Evaluation_Benchmarks
+stabilityai/sd-turbo,Limitations,Limitations_Risks_Safety
+stabilityai/sd-turbo,Model Description,Model_Overview
+stabilityai/sd-turbo,SD-Turbo Model Card,Model_Overview
+stabilityai/stable-diffusion-xl-base-1.0,Direct Use,Applications_Intended_Use
+stabilityai/stable-diffusion-xl-base-1.0,Uses,Applications_Intended_Use
+stabilityai/stable-diffusion-xl-base-1.0,🧨 Diffusers,Applications_Intended_Use
+stabilityai/stable-diffusion-xl-base-1.0,Model Sources,Architecture_Technical_Details
+stabilityai/stable-diffusion-xl-base-1.0,Define how many steps and what % of steps to be run on each experts (80/20) here,Artifacts_Noise
+stabilityai/stable-diffusion-xl-base-1.0,Optimum,Artifacts_Noise
+stabilityai/stable-diffusion-xl-base-1.0,Out-of-Scope Use,Artifacts_Noise
+stabilityai/stable-diffusion-xl-base-1.0,if using torch < 2.0,Artifacts_Noise
+stabilityai/stable-diffusion-xl-base-1.0,load both base & refiner,Artifacts_Noise
+stabilityai/stable-diffusion-xl-base-1.0,pipe.enable_xformers_memory_efficient_attention(),Artifacts_Noise
+stabilityai/stable-diffusion-xl-base-1.0,run both experts,Artifacts_Noise
+stabilityai/stable-diffusion-xl-base-1.0,Evaluation,Evaluation_Benchmarks
+stabilityai/stable-diffusion-xl-base-1.0,Bias,Limitations_Risks_Safety
+stabilityai/stable-diffusion-xl-base-1.0,Limitations,Limitations_Risks_Safety
+stabilityai/stable-diffusion-xl-base-1.0,Limitations and Bias,Limitations_Risks_Safety
+stabilityai/stable-diffusion-xl-base-1.0,Model,Model_Overview
+stabilityai/stable-diffusion-xl-base-1.0,Model Description,Model_Overview
+stabilityai/stable-diffusion-xl-base-1.0,SD-XL 1.0-base Model Card,Model_Overview
+stable-diffusion-v1-5/stable-diffusion-v1-5,"⚠️ This repository is a mirror of the now deprecated `ruwnayml/stable-diffusion-v1-5`, this repository or organization are not affiliated in any way with RunwayML.",Artifacts_Noise
+tech4humans/yolov8s-signature-detector,**How to Use**,Applications_Intended_Use
+tech4humans/yolov8s-signature-detector,**Autor**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,**Como Usar**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,**Licença**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,**Processo de Treinamento**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,**YOLOv8s - Detecção de Assinaturas Manuscritas**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,1.  **Seleção de Modelo:**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,"1.  **Seleção de Modelo:** Foram avaliados diversos modelos de detecção de objetos para identificar aquele com melhor equilíbrio entre precisão, recall e tempo de inferência:",Artifacts_Noise
+tech4humans/yolov8s-signature-detector,1. **Model Selection:**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,1. Download dos Pesos,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,2. **Ajuste de Hiperparâmetros:**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,"2. **Ajuste de Hiperparâmetros:** O modelo YOLOv8s, que apresentou um bom equilíbrio entre tempo de inferência, precisão e recall, foi selecionado para ajuste de hiperparâmetros.",Artifacts_Noise
+tech4humans/yolov8s-signature-detector,2. **Hyperparameter Tuning:**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,2. Uso via CLI,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,3.  **Avaliação:**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,"3.  **Avaliação:** Os modelos foram avaliados no conjunto de testes ao final do treinamento no formato ONNX (CPU) e TensoRT (GPU - T4). O desempenho foi medido usando métricas como precisão, recall, mAP50 e mAP50-95.",Artifacts_Noise
+tech4humans/yolov8s-signature-detector,3. **Evaluation:**,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,3. Uso em Python,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Autor,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Carregando o modelo,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Como Usar,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Comparação dos Resultados,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Converter as caixas de detecção para o formato do supervision,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Criar uma configuração de visualização,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Código Python,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Desenhar as caixas na imagem,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Destaques,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Detalhes,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Exibindo os resultados,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Licença,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Mostrar a imagem anotada,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Notas,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Processo de Treinamento,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Realizando a inferência em uma imagem,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,Resumo da Licença:,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,YOLOv8s - Detecção de Assinaturas Manuscritas,Artifacts_Noise
+tech4humans/yolov8s-signature-detector,**Dataset**,Data_Datasets
+tech4humans/yolov8s-signature-detector,**YOLOv8s - Handwritten Signature Detection**,Data_Datasets
+tech4humans/yolov8s-signature-detector,"Code, Training, Deployment, and Data – **Apache 2.0**",Data_Datasets
+tech4humans/yolov8s-signature-detector,Criação do Dataset Personalizado,Data_Datasets
+tech4humans/yolov8s-signature-detector,Dataset,Data_Datasets
+tech4humans/yolov8s-signature-detector,Detalhes do Dataset,Data_Datasets
+tech4humans/yolov8s-signature-detector,**Resultados**,Evaluation_Benchmarks
+tech4humans/yolov8s-signature-detector,**Results**,Evaluation_Benchmarks
+tech4humans/yolov8s-signature-detector,Resultados,Evaluation_Benchmarks
+tech4humans/yolov8s-signature-detector,Resultados do Treinamento,Evaluation_Benchmarks
+tech4humans/yolov8s-signature-detector,**Demo**,Examples_Demos
+tech4humans/yolov8s-signature-detector,CLI,Examples_Demos
+tech4humans/yolov8s-signature-detector,ONNX Runtime,Examples_Demos
+tech4humans/yolov8s-signature-detector,Python Code,Examples_Demos
+tech4humans/yolov8s-signature-detector,**Infraestrutura**,Installation_Setup
+tech4humans/yolov8s-signature-detector,**Infrastructure**,Installation_Setup
+tech4humans/yolov8s-signature-detector,Hardware,Installation_Setup
+tech4humans/yolov8s-signature-detector,Infraestrutura,Installation_Setup
+tech4humans/yolov8s-signature-detector,Software,Installation_Setup
+tech4humans/yolov8s-signature-detector,🔗 **Inference with Triton Server**,Installation_Setup
+tech4humans/yolov8s-signature-detector,🔗 **Inferência com Triton Server**,Installation_Setup
+tech4humans/yolov8s-signature-detector,**Author**,Licensing_Citation_Authorship
+tech4humans/yolov8s-signature-detector,**Contact and Information**,Licensing_Citation_Authorship
+tech4humans/yolov8s-signature-detector,**Contato e Informações**,Licensing_Citation_Authorship
+tech4humans/yolov8s-signature-detector,**License**,Licensing_Citation_Authorship
+tech4humans/yolov8s-signature-detector,Contato e Informações,Licensing_Citation_Authorship
+tech4humans/yolov8s-signature-detector,License Summary:,Licensing_Citation_Authorship
+tech4humans/yolov8s-signature-detector,**Key Resources**,Resources_Community
+tech4humans/yolov8s-signature-detector,**Training Process**,Training
+tech4humans/yolov8s-signature-detector,Model Weights (Fine-Tuned Model) – **AGPL-3.0**,Training
+thuml/sundial-base-128m,use raw predictions for mean/quantiles/confidence-interval estimation,Applications_Intended_Use
+thuml/sundial-base-128m,Specification,Architecture_Technical_Details
+thuml/sundial-base-128m,Sundial,Artifacts_Noise
+thuml/sundial-base-128m,Sundial (Timer 3.0),Artifacts_Noise
+thuml/sundial-base-128m,Evaluation,Evaluation_Benchmarks
+thuml/sundial-base-128m,Inference Time,Evaluation_Benchmarks
+thuml/sundial-base-128m,Acknowledgments,Licensing_Citation_Authorship
+thuml/sundial-base-128m,Citation,Licensing_Citation_Authorship
+thuml/sundial-base-128m,Contact,Licensing_Citation_Authorship
+thuml/sundial-base-128m,License,Licensing_Citation_Authorship
+thuml/sundial-base-128m,supports different lookback/forecast lengths,Resources_Community
+thuml/sundial-base-128m,supports different lookback/prediction lengths,Resources_Community
+thuml/sundial-base-128m,load pretrain model,Training
+thuml/sundial-base-128m,Note that Sundial can generate multiple probable predictions,Usage_Inference
+thuml/sundial-base-128m,Quickstart,Usage_Inference
+thuml/sundial-base-128m,generate forecast,Usage_Inference
+thuml/sundial-base-128m,generate multiple probable predictions,Usage_Inference
+thuml/sundial-base-128m,prepare input,Usage_Inference
+timm/ViT-B-16-SigLIP-i18n-256,With OpenCLIP,Examples_Demos
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,Tiny Qwen2ForCausalLM,Artifacts_Noise
+yuvalkirstain/PickScore_v1,Model Sources [optional],Architecture_Technical_Details
+yuvalkirstain/PickScore_v1,Citation [optional],Licensing_Citation_Authorship
+yuvalkirstain/PickScore_v1,Model Card for PickScore v1,Model_Overview
+yuvalkirstain/PickScore_v1,Model Description,Model_Overview

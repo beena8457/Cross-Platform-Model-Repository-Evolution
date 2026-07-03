@@ -1,0 +1,9 @@
+Category,Count,Min,Q1,Median,Q3,Max
+CI/CD,1,4.17,4.17,4.17,4.17,4.17
+Dependencies,3,0.16,2.16,4.17,7.64,11.11
+Code & Headers,17,0.49,3.45,4.17,30.0,51.61
+Configuration & Metadata,146,1.39,28.57,41.04,54.37,76.92
+Documentation & Model Cards,148,0.16,6.25,9.09,12.5,50.0
+Environment Setup,2,4.17,4.17,4.17,4.17,4.17
+Model Weights & Checkpoints,144,3.57,17.4,27.27,40.0,85.71
+Other,148,2.56,8.9,14.29,22.22,83.9

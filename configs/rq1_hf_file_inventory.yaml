@@ -1,0 +1,4 @@
+input_csv: data/rq0_dataset_construction/selected_models_dataset.csv
+output_csv: data/rq1_file_inventory/hf_file_inventory_long.csv
+counts_output_csv: results/rq1_file_inventory/hf_file_category_counts_per_model.csv
+max_workers: 8

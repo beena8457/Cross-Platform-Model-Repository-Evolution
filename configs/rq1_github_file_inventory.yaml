@@ -1,0 +1,4 @@
+input_csv: data/rq1_file_inventory/github_repositories_selected.csv
+output_csv: data/rq1_file_inventory/github_file_inventory_long.csv
+counts_output_csv: results/rq1_file_inventory/github_file_category_counts_per_model.csv
+max_workers: 4

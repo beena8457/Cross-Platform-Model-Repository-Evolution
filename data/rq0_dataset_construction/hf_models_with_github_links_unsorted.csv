@@ -1,0 +1,191 @@
+model_id,downloads,github_repos
+timm/mobilenetv3_small_100.lamb_in1k,131797303,https://github.com/huggingface/pytorch-image-models
+sentence-transformers/all-MiniLM-L6-v2,88092801,https://github.com/allenai/s2orc; https://github.com/pvl/wikihow_pairs_dataset; https://github.com/afader/oqa; https://github.com/PolyAI-LDN/conversational-datasets; https://github.com/allenai/specter; https://github.com/google-research-datasets/sentence-compression; https://github.com/allenai/gooaq; https://github.com/facebookresearch/PAQ; https://github.com/chridey/altlex
+google-bert/bert-base-uncased,55625280,https://github.com/google-research/bert
+tech4humans/yolov8s-signature-detector,42785890,https://github.com/tech4ai/t4ai-signature-detect-server; https://github.com/ultralytics/ultralytics; https://github.com/triton-inference-server/server; https://github.com/ultralytics/assets
+pyannote/segmentation-3.0,18590437,https://github.com/pyannote/pyannote-audio; https://github.com/FrenchKrab/IS2023-powerset-diarization
+pyannote/wespeaker-voxceleb-resnet34-LM,18230083,https://github.com/wenet-e2e/wespeaker
+pyannote/speaker-diarization-3.1,16740063,https://github.com/pyannote/pyannote-audio; https://github.com/joonson/voxconverse; https://github.com/BUTSpeechFIT/AMI-diarization-setup
+sentence-transformers/all-mpnet-base-v2,16697146,https://github.com/allenai/s2orc; https://github.com/pvl/wikihow_pairs_dataset; https://github.com/huggingface/text-embeddings-inference; https://github.com/afader/oqa; https://github.com/PolyAI-LDN/conversational-datasets; https://github.com/allenai/specter; https://github.com/google-research-datasets/sentence-compression; https://github.com/allenai/gooaq; https://github.com/facebookresearch/PAQ; https://github.com/chridey/altlex
+Bingsu/adetailer,15344476,https://github.com/jerryli27/AniSeg; https://github.com/switchablenorms/DeepFashion2; https://github.com/ultralytics/ultralytics
+openai/clip-vit-base-patch32,15136353,https://github.com/openai/CLIP
+openai-community/gpt2,12439279,https://github.com/openai/gpt-2
+FacebookAI/roberta-large,12353904,https://github.com/pytorch/fairseq; https://github.com/jcpeterson/openwebtext
+distilbert/distilbert-base-uncased,11876865,https://github.com/huggingface/transformers
+FacebookAI/roberta-base,11218939,https://github.com/pytorch/fairseq; https://github.com/jcpeterson/openwebtext
+facebook/opt-125m,9789846,https://github.com/huggingface/transformers; https://github.com/facebookresearch/metaseq
+prajjwal1/bert-tiny,9237367,https://github.com/prajjwal1/generalize_lm_nli; https://github.com/google-research/bert
+omni-research/Tarsier2-Recap-7b,9006802,https://github.com/bytedance/tarsier
+context-labs/meta-llama-Llama-3.2-3B-Instruct-FP16,8465081,https://github.com/meta-llama/llama-agentic-system; https://github.com/meta-llama/llama-models; https://github.com/meta-llama/llama; https://github.com/meta-llama/llama-recipes; https://github.com/meta-llama/PurpleLlama; https://github.com/huggingface/huggingface-llama-recipes; https://github.com/pytorch/executorch
+openai/clip-vit-large-patch14,8180330,https://github.com/openai/CLIP
+facebook/contriever,8053931,https://github.com/facebookresearch/contriever.
+google/vit-base-patch16-224-in21k,8016108,https://github.com/rwightman/pytorch-image-models; https://github.com/google-research/vision_transformer
+FacebookAI/xlm-roberta-base,7964909,https://github.com/pytorch/fairseq
+pyannote/segmentation,7758150,https://github.com/pyannote/pyannote-audio
+facebook/bart-base,7549691,https://github.com/pytorch/fairseq
+BAAI/bge-base-en-v1.5,7481801,https://github.com/staoxiao/RetroMAE; https://github.com/FlagOpen/FlagEmbedding; https://github.com/michaelfeil/infinity
+meta-llama/Llama-3.2-1B-Instruct,7477484,https://github.com/meta-llama/llama-agentic-system; https://github.com/meta-llama/llama-models; https://github.com/meta-llama/llama; https://github.com/meta-llama/llama-recipes; https://github.com/meta-llama/PurpleLlama; https://github.com/huggingface/huggingface-llama-recipes; https://github.com/pytorch/executorch
+openai/gpt-oss-20b,7309629,https://github.com/openai/harmony; https://github.com/openai/gpt-oss
+Qwen/Qwen2.5-3B-Instruct,7242372,https://github.com/QwenLM/Qwen2.5
+meta-llama/Llama-3.1-8B-Instruct,6942353,https://github.com/meta-llama/llama-agentic-system; https://github.com/meta-llama/llama-models; https://github.com/meta-llama/llama; https://github.com/meta-llama/llama3; https://github.com/meta-llama/llama-recipes; https://github.com/meta-llama/PurpleLlama; https://github.com/huggingface/huggingface-llama-recipes
+Qwen/Qwen2.5-7B-Instruct,6793526,https://github.com/QwenLM/Qwen2.5
+amazon/chronos-t5-small,6620404,https://github.com/amazon-science/chronos-forecasting; https://github.com/amazon-science/chronos-forecasting.git
+colbert-ir/colbertv2.0,6270311,https://github.com/huggingface/transformers; https://github.com/microsoft/MSMARCO-Passage-Ranking; https://github.com/stanford-futuredata/ColBERT; https://github.com/stanfordnlp/dsp
+pyannote/voice-activity-detection,6199548,https://github.com/pyannote/pyannote-audio
+Qwen/Qwen3-0.6B,5956875,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent
+Datadog/Toto-Open-Base-1.0,5870801,https://github.com/DataDog/toto; https://github.com/Dao-AILab/flash-attention; https://github.com/facebookresearch/xformers; https://github.com/DataDog/toto.git
+BAAI/bge-m3,5808211,https://github.com/texttron/tevatron; https://github.com/FlagOpen/FlagEmbedding.git; https://github.com/Yannael/multilingual-embeddings; https://github.com/FlagOpen/FlagEmbedding; https://github.com/castorini/pyserini; https://github.com/vespa-engine/pyvespa; https://github.com/staoxiao/RetroMAE; https://github.com/milvus-io/pymilvus
+nlpaueb/legal-bert-base-uncased,5595868,https://github.com/google-research/bert
+thuml/sundial-base-128m,5595833,https://github.com/thuml/Time-Series-Library; https://github.com/thuml/Sundial
+autogluon/chronos-bolt-base,5297387,https://github.com/amazon-science/chronos-forecasting
+coqui/XTTS-v2,5142963,https://github.com/coqui-ai/TTS
+Qwen/Qwen2.5-1.5B-Instruct,5035432,https://github.com/QwenLM/Qwen2.5
+Salesforce/moirai-2.0-R-small,4947502,https://github.com/SalesforceAIResearch/uni2ts.git; https://github.com/SalesforceAIResearch/uni2ts
+BAAI/bge-small-en-v1.5,4910430,https://github.com/staoxiao/RetroMAE; https://github.com/FlagOpen/FlagEmbedding; https://github.com/michaelfeil/infinity
+dphn/dolphin-2.9.1-yi-1.5-34b,4700104,https://github.com/OpenAccess-AI-Collective/axolotl
+google-t5/t5-small,4576204,https://github.com/google-research/text-to-text-transfer-transformer
+google-bert/bert-base-multilingual-cased,4572167,https://github.com/google-research/bert
+openai/whisper-large-v3,4441341,https://github.com/Dao-AILab/flash-attention
+Qwen/Qwen2.5-VL-7B-Instruct,4354284,https://github.com/QwenLM/Qwen2.5-VL; https://github.com/huggingface/transformers; https://github.com/dmlc/decord
+Qwen/Qwen2-VL-2B-Instruct,4284959,https://github.com/huggingface/transformers; https://github.com/QwenLM/Qwen2-VL
+autogluon/chronos-bolt-small,4250005,https://github.com/amazon-science/chronos-forecasting
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,4201553,https://github.com/huggingface/trl
+Kijai/WanVideo_comfy,4065569,https://github.com/MeiGen-AI/MultiTalk; https://github.com/D2I-ai/EchoShot; https://github.com/Fantasy-AMAP/fantasy-talking; https://github.com/madebyollin/taehv; https://github.com/kijai/ComfyUI-WanVideoWrapper
+hustvl/vitmatte-small-composition-1k,3989463,https://github.com/hustvl/ViTMatte
+Qwen/Qwen2.5-VL-3B-Instruct,3987798,https://github.com/QwenLM/Qwen2.5-VL; https://github.com/huggingface/transformers; https://github.com/dmlc/decord
+cross-encoder/ms-marco-MiniLM-L6-v2,3960854,https://github.com/microsoft/MSMARCO-Passage-Ranking; https://github.com/UKPLab/sentence-transformers
+cardiffnlp/twitter-roberta-base-sentiment-latest,3888691,https://github.com/cardiffnlp/tweeteval; https://github.com/cardiffnlp/tweetnlp; https://github.com/cardiffnlp/timelms
+timm/resnet50.a1_in1k,3870251,https://github.com/huggingface/pytorch-image-models
+FacebookAI/xlm-roberta-large,3846896,https://github.com/pytorch/fairseq
+distilbert/distilgpt2,3782414,https://github.com/openai/gpt-2; https://github.com/huggingface/transformers
+google-bert/bert-base-cased,3713278,https://github.com/google-research/bert
+Gensyn/Qwen2.5-0.5B-Instruct,3712207,https://github.com/gensyn-ai/rl-swarm; https://github.com/gensyn-ai/paper-rl-swarm
+facebook/bart-large-mnli,3633697,https://github.com/pytorch/fairseq
+openai/gpt-oss-120b,3627546,https://github.com/openai/harmony; https://github.com/openai/gpt-oss
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,3600966,https://github.com/jonatasgrosman/wav2vec2-sprint; https://github.com/Kyubyong/css10; https://github.com/jonatasgrosman/huggingsound
+openai/whisper-large-v3-turbo,3575118,https://github.com/Dao-AILab/flash-attention; https://github.com/openai/whisper
+Intel/zoedepth-nyu-kitti,3497128,https://github.com/isl-org/ZoeDepth
+hexgrad/Kokoro-82M,3494916,https://github.com/hexgrad/misaki; https://github.com/hexgrad/kokoro; https://github.com/yl4579/StyleTTS2; https://github.com/koniwa/koniwa
+BAAI/bge-large-en-v1.5,3470895,https://github.com/staoxiao/RetroMAE; https://github.com/FlagOpen/FlagEmbedding; https://github.com/michaelfeil/infinity
+sentence-transformers/all-MiniLM-L12-v2,3380128,https://github.com/allenai/s2orc; https://github.com/pvl/wikihow_pairs_dataset; https://github.com/afader/oqa; https://github.com/PolyAI-LDN/conversational-datasets; https://github.com/allenai/specter; https://github.com/google-research-datasets/sentence-compression; https://github.com/allenai/gooaq; https://github.com/facebookresearch/PAQ; https://github.com/chridey/altlex
+Qwen/Qwen3-Embedding-0.6B,3372030,https://github.com/QwenLM/Qwen3-Embedding
+answerdotai/answerai-colbert-small-v1,3317031,https://github.com/AnswerDotAI/rerankers
+meta-llama/Llama-3.2-1B,3306012,https://github.com/meta-llama/llama-agentic-system; https://github.com/meta-llama/llama-models; https://github.com/meta-llama/llama; https://github.com/meta-llama/llama-recipes; https://github.com/meta-llama/PurpleLlama; https://github.com/pytorch/executorch
+MahmoudAshraf/mms-300m-1130-forced-aligner,3241114,https://github.com/MahmoudAshraf97/ctc-forced-aligner.git
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,3239162,https://github.com/huggingface/text-embeddings-inference
+emilyalsentzer/Bio_ClinicalBERT,3149356,https://github.com/EmilyAlsentzer/clinicalBERT; https://github.com/google-research/bert
+facebook/bart-large-cnn,3049296,https://github.com/pytorch/fairseq
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,3013704,https://github.com/jonatasgrosman/wav2vec2-sprint; https://github.com/jonatasgrosman/huggingsound
+stable-diffusion-v1-5/stable-diffusion-v1-5,2997176,https://github.com/CompVis/stable-diffusion; https://github.com/vladmandic/automatic; https://github.com/comfyanonymous/ComfyUI; https://github.com/runwayml/stable-diffusion; https://github.com/huggingface/diffusers; https://github.com/invoke-ai/InvokeAI; https://github.com/christophschuhmann/improved-aesthetic-predictor; https://github.com/AUTOMATIC1111/stable-diffusion-webui
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,2970903,https://github.com/vllm-project/vllm; https://github.com/deepseek-ai/DeepSeek-V2; https://github.com/deepseek-ai/DeepSeek-R1; https://github.com/QwenLM/Qwen2.5; https://github.com/sgl-project/sglang; https://github.com/deepseek-ai/DeepSeek-V3
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,2945495,https://github.com/vllm-project/vllm; https://github.com/deepseek-ai/DeepSeek-V2; https://github.com/deepseek-ai/DeepSeek-R1; https://github.com/QwenLM/Qwen2.5; https://github.com/sgl-project/sglang; https://github.com/deepseek-ai/DeepSeek-V3
+intfloat/multilingual-e5-large,2914042,https://github.com/allenai/s2orc; https://github.com/facebookresearch/DPR; https://github.com/princeton-nlp/SimCSE; https://github.com/baidu/DuReader; https://github.com/microsoft/unilm
+google/siglip-so400m-patch14-384,2792661,https://github.com/google-research/big_vision
+patrickjohncyh/fashion-clip,2755489,https://github.com/patrickjohncyh/fashion-clip; https://github.com/openai/CLIP
+google-bert/bert-base-chinese,2751396,https://github.com/google-research/bert
+dandelin/vilt-b32-mlm,2698787,https://github.com/dandelin/ViLT
+openai/clip-vit-base-patch16,2646736,https://github.com/openai/CLIP
+usyd-community/vitpose-plus-base,2623163,https://github.com/ViTAE-Transformer/ViTPose
+sileod/deberta-v3-base-tasksource-nli,2613547,https://github.com/sileod/tasksource; https://github.com/sileod/tasknet
+google/vit-base-patch16-224,2611427,https://github.com/rwightman/pytorch-image-models; https://github.com/google-research/vision_transformer
+microsoft/TRELLIS-image-large,2539228,https://github.com/Microsoft/TRELLIS
+lpiccinelli/unidepth-v2-vitl14,2505066,https://github.com/lpiccinelli-eth/UniDepth
+timm/resnet18.a1_in1k,2395448,https://github.com/huggingface/pytorch-image-models
+openai/whisper-small,2379579,https://github.com/openai/whisper
+BAAI/bge-reranker-v2-m3,2368619,https://github.com/FlagOpen/FlagEmbedding
+Qwen/Qwen3-32B,2362009,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent
+facebook/wav2vec2-base-960h,2307119,https://github.com/pytorch/fairseq
+CIDAS/clipseg-rd64-refined,2299604,https://github.com/timojl/clipseg
+MahmoodLab/TITAN,2298579,https://github.com/google-research/big_vision; https://github.com/mahmoodlab/TITAN; https://github.com/bytedance/ibot; https://github.com/mbanani/lgssl; https://github.com/huggingface/pytorch-image-models; https://github.com/mlfoundations/open_clip
+nomic-ai/nomic-embed-text-v1.5,2269439,https://github.com/nomic-ai/contrastors; https://github.com/michaelfeil/infinity
+intfloat/multilingual-e5-large-instruct,2221596,https://github.com/microsoft/unilm; https://github.com/michaelfeil/infinity
+facebook/dinov2-base,2219223,https://github.com/facebookresearch/dinov2
+CompVis/stable-diffusion-safety-checker,2167483,https://github.com/CompVis/stable-diffusion
+stabilityai/stable-diffusion-xl-base-1.0,2149996,https://github.com/openai/CLIP; https://github.com/Stability-AI/generative-models; https://github.com/mlfoundations/open_clip; https://github.com/huggingface/optimum
+microsoft/table-transformer-detection,2123478,https://github.com/microsoft/table-transformer
+meta-llama/Meta-Llama-3-8B,2120910,https://github.com/meta-llama/llama-recipes; https://github.com/facebookresearch/PurpleLlama; https://github.com/meta-llama/PurpleLlama; https://github.com/meta-llama/llama3
+meta-llama/Llama-2-7b-hf,2098952,https://github.com/facebookresearch/llama; http://github.com/facebookresearch/llama
+amazon/chronos-bolt-small,2058700,https://github.com/amazon-science/chronos-forecasting
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,2047161,https://github.com/huggingface/transformers.git; https://github.com/jzhang38/TinyLlama; https://github.com/huggingface/trl
+bigscience/bloomz-560m,2038144,https://github.com/bigscience-workshop/Megatron-DeepSpeed; https://github.com/NVIDIA/apex; https://github.com/pytorch/pytorch; https://github.com/bigscience-workshop/xmtf; https://github.com/microsoft/DeepSpeed
+facebook/wav2vec2-base,2031954,https://github.com/pytorch/fairseq
+laion/CLIP-ViT-B-32-laion2B-s34B-b79K,1991136,https://github.com/LAION-AI/CLIP_benchmark; https://github.com/openai/CLIP; https://github.com/mlfoundations/open_clip
+Qwen/Qwen3-8B,1990317,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent
+microsoft/deberta-v3-base,1944916,https://github.com/microsoft/DeBERTa
+intfloat/multilingual-e5-small,1924784,https://github.com/allenai/s2orc; https://github.com/facebookresearch/DPR; https://github.com/princeton-nlp/SimCSE; https://github.com/baidu/DuReader; https://github.com/microsoft/unilm
+Salesforce/blip-image-captioning-base,1850524,https://github.com/salesforce/BLIP
+openai-community/gpt2-large,1842397,https://github.com/openai/gpt-2
+timm/ViT-B-16-SigLIP-i18n-256,1811791,https://github.com/google-research/big_vision
+Qwen/Qwen2.5-0.5B-Instruct,1754490,https://github.com/QwenLM/Qwen2.5
+Qwen/Qwen2.5-7B,1744516,https://github.com/QwenLM/Qwen2.5
+black-forest-labs/FLUX.1-dev,1701265,https://github.com/comfyanonymous/ComfyUI; https://github.com/black-forest-labs/flux
+meta-llama/Llama-3.2-3B-Instruct,1674918,https://github.com/meta-llama/llama-agentic-system; https://github.com/meta-llama/llama-models; https://github.com/meta-llama/llama; https://github.com/meta-llama/llama-recipes; https://github.com/meta-llama/PurpleLlama; https://github.com/huggingface/huggingface-llama-recipes; https://github.com/pytorch/executorch
+facebook/encodec_24khz,1648946,https://github.com/huggingface/transformers.git; https://github.com/facebookresearch/encodec
+amazon/chronos-t5-base,1615167,https://github.com/amazon-science/chronos-forecasting; https://github.com/amazon-science/chronos-forecasting.git
+google-bert/bert-base-multilingual-uncased,1582237,https://github.com/google-research/bert
+google/flan-t5-large,1582214,https://github.com/google-research/t5x; https://github.com/google/jax
+sentence-transformers/multi-qa-mpnet-base-dot-v1,1540231,https://github.com/allenai/gooaq; https://github.com/huggingface/text-embeddings-inference; https://github.com/afader/oqa; https://github.com/facebookresearch/PAQ
+speechbrain/spkrec-ecapa-voxceleb,1526876,https://github.com/speechbrain/speechbrain; https://github.com/speechbrain/speechbrain.git
+google-t5/t5-3b,1496056,https://github.com/google-research/text-to-text-transfer-transformer
+Qwen/Qwen3-4B-Instruct-2507,1473674,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent
+Alibaba-NLP/gte-multilingual-base,1460198,https://github.com/huggingface/text-embeddings-inference; https://github.com/michaelfeil/infinity
+apple/mobilevit-small,1444112,https://github.com/apple/ml-cvnets
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,1425156,https://github.com/cambridgeltl/sapbert
+google-t5/t5-base,1424326,https://github.com/google-research/text-to-text-transfer-transformer
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,1423501,https://github.com/zhichao-aws/opensearch-sparse-model-tuning-sample; https://github.com/opensearch-project/neural-search
+NovaSearch/stella_en_400M_v5,1417445,https://github.com/michaelfeil/infinity; https://github.com/NovaSearch-Team/RAG-Retrieval
+microsoft/deberta-large-mnli,1414455,https://github.com/microsoft/DeBERTa
+intfloat/multilingual-e5-base,1375362,https://github.com/allenai/s2orc; https://github.com/facebookresearch/DPR; https://github.com/princeton-nlp/SimCSE; https://github.com/baidu/DuReader; https://github.com/microsoft/unilm
+dslim/bert-base-NER,1371811,https://github.com/google-research/bert
+littlejohn-ai/bge-m3-spa-law-qa,1343558,https://github.com/UKPLab/sentence-transformers
+nvidia/bigvgan_v2_22khz_80band_256x,1335594,https://github.com/NVIDIA/BigVGAN
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,1311860,https://github.com/allenai/gooaq; https://github.com/facebookresearch/PAQ; https://github.com/afader/oqa
+facebook/dinov2-small,1308940,https://github.com/facebookresearch/dinov2
+Salesforce/blip-image-captioning-large,1283255,https://github.com/salesforce/BLIP
+albert/albert-base-v2,1275757,https://github.com/google-research/albert
+Qwen/Qwen3-4B,1258109,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent
+stabilityai/sd-turbo,1254670,https://github.com/Stability-AI/generative-models
+Qwen/Qwen2.5-14B-Instruct,1251772,https://github.com/QwenLM/Qwen2.5
+distilbert/distilroberta-base,1196848,https://github.com/huggingface/transformers
+distilbert/distilbert-base-multilingual-cased,1188590,https://github.com/huggingface/transformers; https://github.com/google-research/bert
+Qwen/Qwen3-30B-A3B-Instruct-2507,1185142,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent; https://github.com/sgl-project/sglang.git
+facebook/musicgen-medium,1178638,https://github.com/huggingface/transformers; https://github.com/facebookresearch/audiocraft.git; https://github.com/facebookresearch/audiocraft; https://github.com/facebookresearch/demucs
+OpenGVLab/InternVL2-2B,1176274,https://github.com/InternLM/xtuner; https://github.com/open-compass/VLMEvalKit; https://github.com/OpenGVLab/InternVL; https://github.com/modelscope/ms-swift
+Qwen/Qwen3-14B,1144537,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent
+Qwen/Qwen2.5-0.5B,1138082,https://github.com/QwenLM/Qwen2.5
+HuggingFaceTB/SmolLM2-135M,1131176,https://github.com/huggingface/lighteval; https://github.com/huggingface/nanotron; https://github.com/huggingface/alignment-handbook
+sentence-transformers/all-roberta-large-v1,1122524,https://github.com/allenai/s2orc; https://github.com/pvl/wikihow_pairs_dataset; https://github.com/afader/oqa; https://github.com/PolyAI-LDN/conversational-datasets; https://github.com/allenai/specter; https://github.com/google-research-datasets/sentence-compression; https://github.com/allenai/gooaq; https://github.com/facebookresearch/PAQ; https://github.com/chridey/altlex
+pysentimiento/robertuito-sentiment-analysis,1121577,https://github.com/finiteautomata/pysentimiento; https://github.com/pysentimiento/pysentimiento; https://github.com/pysentimiento/robertuito
+meta-llama/Llama-3.1-8B,1097805,https://github.com/meta-llama/llama-agentic-system; https://github.com/meta-llama/llama-models; https://github.com/meta-llama/llama; https://github.com/meta-llama/llama3; https://github.com/meta-llama/llama-recipes; https://github.com/meta-llama/PurpleLlama
+cross-encoder/ms-marco-MiniLM-L12-v2,1096006,https://github.com/microsoft/MSMARCO-Passage-Ranking; https://github.com/UKPLab/sentence-transformers
+tomh/toxigen_hatebert,1076353,https://github.com/microsoft/TOXIGEN
+HuggingFaceH4/zephyr-7b-beta,1073454,https://github.com/huggingface/transformers.git; https://github.com/huggingface/trl; https://github.com/huggingface/alignment-handbook
+Xuhui/ToxDect-roberta-large,1072781,https://github.com/XuhuiZhou/Toxic_Debias
+rizvandwiki/gender-classification,1066167,https://github.com/nateraw/huggingpics
+google/fnet-base,1058021,https://github.com/huggingface/transformers; https://github.com/google-research/google-research
+meta-llama/Llama-2-7b-chat-hf,1049153,https://github.com/facebookresearch/llama; http://github.com/facebookresearch/llama
+microsoft/table-transformer-structure-recognition,1043019,https://github.com/microsoft/table-transformer
+lucadiliello/BLEURT-20-D12,1038250,https://github.com/lucadiliello/bleurt-pytorch.git; https://github.com/lucadiliello/bleurt-pytorch
+yuvalkirstain/PickScore_v1,1036644,https://github.com/yuvalkirstain/PickScore
+distil-whisper/distil-large-v3,1033058,https://github.com/huggingface/candle; https://github.com/Dao-AILab/flash-attention; https://github.com/openai/whisper; http://github.com/xenova/transformers.js; https://github.com/huggingface/distil-whisper; https://github.com/SYSTRAN/faster-whisper; https://github.com/OpenNMT/CTranslate2; https://github.com/huggingface/transformers; https://github.com/ggerganov/whisper.cpp.git; https://github.com/huggingface/candle.git; https://github.com/ggerganov/whisper.cpp
+cardiffnlp/twitter-xlm-roberta-base-sentiment,1027511,https://github.com/cardiffnlp/xlm-t; https://github.com/cardiffnlp/tweetnlp
+neuralmind/bert-base-portuguese-cased,1008255,https://github.com/neuralmind-ai/portuguese-bert
+meta-llama/Meta-Llama-3-8B-Instruct,999692,https://github.com/meta-llama/llama-recipes; https://github.com/facebookresearch/PurpleLlama; https://github.com/meta-llama/PurpleLlama; https://github.com/meta-llama/llama3
+sentence-transformers/paraphrase-mpnet-base-v2,981865,https://github.com/huggingface/text-embeddings-inference
+oliverguhr/fullstop-punctuation-multilang-large,965701,https://github.com/oliverguhr/fullstop-deep-punctuation-prediction
+microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224,960242,https://github.com/microsoft/BiomedCLIP_data_pipeline
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,952721,https://github.com/LAION-AI/CLIP_benchmark; https://github.com/openai/CLIP; https://github.com/mlfoundations/open_clip
+llava-hf/llava-1.5-7b-hf,947748,https://github.com/Dao-AILab/flash-attention
+intfloat/e5-large-v2,947662,https://github.com/microsoft/unilm
+intfloat/e5-base-v2,947595,https://github.com/microsoft/unilm
+nvidia/parakeet-tdt-0.6b-v2,945181,https://github.com/NVIDIA/NeMo
+google/flan-t5-base,940348,https://github.com/google-research/t5x; https://github.com/google/jax
+amazon/chronos-bolt-base,938511,https://github.com/amazon-science/chronos-forecasting
+cross-encoder/ms-marco-MiniLM-L2-v2,923475,https://github.com/microsoft/MSMARCO-Passage-Ranking; https://github.com/UKPLab/sentence-transformers
+Qwen/Qwen3-1.7B,921391,https://github.com/QwenLM/Qwen3; https://github.com/QwenLM/Qwen-Agent
+amazon/chronos-bolt-tiny,914905,https://github.com/amazon-science/chronos-forecasting
+ZhengPeng7/BiRefNet,912406,https://github.com/ZhengPeng7/BiRefNet.git; https://github.com/ZhengPeng7/BiRefNet
+ResembleAI/chatterbox,908114,https://github.com/resemble-ai/perth; https://github.com/meta-llama/llama3; https://github.com/user-attachments/assets; https://github.com/FunAudioLLM/CosyVoice; https://github.com/yl4579/HiFTNet
+Qwen/Qwen3-Next-80B-A3B-Instruct,901498,https://github.com/vllm-project/vllm; https://github.com/huggingface/transformers.git; https://github.com/sgl-project/sglang; https://github.com/fla-org/flash-linear-attention; https://github.com/QwenLM/Qwen-Agent; https://github.com/Dao-AILab/causal-conv1d
+deepset/roberta-base-squad2,897041,https://github.com/deepset-ai/haystack
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,https://github.com/QwenLM/Qwen2.5-Coder

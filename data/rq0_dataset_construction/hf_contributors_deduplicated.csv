@@ -1,0 +1,667 @@
+model_id,downloads,contributor_name,contributor_email
+timm/mobilenetv3_small_100.lamb_in1k,131797303,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+timm/mobilenetv3_small_100.lamb_in1k,131797303,Ross Wightman,ross@huggingface.co
+sentence-transformers/all-MiniLM-L6-v2,88092801,Joao Gante,joao@huggingface.co
+sentence-transformers/all-MiniLM-L6-v2,88092801,Nils Reimers,info@nils-reimers.de
+sentence-transformers/all-MiniLM-L6-v2,88092801,Omar Espejel,espejelomar@gmail.com
+sentence-transformers/all-MiniLM-L6-v2,88092801,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/all-MiniLM-L6-v2,88092801,system,system@huggingface.co
+google-bert/bert-base-uncased,55625280,Félix Marty,fxmarty@users.noreply.huggingface.co
+google-bert/bert-base-uncased,55625280,Julien Chaumond,julien-c@users.noreply.huggingface.co
+google-bert/bert-base-uncased,55625280,Lysandre,lysandre@users.noreply.huggingface.co
+google-bert/bert-base-uncased,55625280,Patrick von Platen,patrick.v.platen@gmail.com
+google-bert/bert-base-uncased,55625280,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+google-bert/bert-base-uncased,55625280,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+google-bert/bert-base-uncased,55625280,Thomas Wolf,thomwolf@users.noreply.github.com
+google-bert/bert-base-uncased,55625280,system,system@huggingface.co
+tech4humans/yolov8s-signature-detector,42785890,Samuel Lima Braz,samuellimabraz@users.noreply.huggingface.co
+pyannote/segmentation-3.0,18590437,Hervé BREDIN,hbredin@users.noreply.github.com
+pyannote/wespeaker-voxceleb-resnet34-LM,18230083,Hervé Bredin,hbredin@users.noreply.huggingface.co
+pyannote/speaker-diarization-3.1,16740063,Hervé BREDIN,hbredin@users.noreply.github.com
+sentence-transformers/all-mpnet-base-v2,16697146,Nils Reimers,info@nils-reimers.de
+sentence-transformers/all-mpnet-base-v2,16697146,Omar Espejel,espejelomar@gmail.com
+sentence-transformers/all-mpnet-base-v2,16697146,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/all-mpnet-base-v2,16697146,system,system@huggingface.co
+Bingsu/adetailer,15344476,Dowon Hwang,Bingsu@users.noreply.huggingface.co
+openai/clip-vit-base-patch32,15136353,Lysandre,lysandre@users.noreply.huggingface.co
+openai/clip-vit-base-patch32,15136353,Mishig Davaadorj,mishig@users.noreply.huggingface.co
+openai/clip-vit-base-patch32,15136353,SaulLu,lucilesaul.com@gmail.com
+openai/clip-vit-base-patch32,15136353,Suraj Patil,surajp815@gmail.com
+openai/clip-vit-base-patch32,15136353,patil-suraj,surajp815@gmail.com
+openai/clip-vit-base-patch32,15136353,system,system@huggingface.co
+openai-community/gpt2,12439279,Félix Marty,fxmarty@users.noreply.huggingface.co
+openai-community/gpt2,12439279,Joao Gante,joaogante@users.noreply.huggingface.co
+openai-community/gpt2,12439279,Julien Chaumond,julien-c@users.noreply.huggingface.co
+openai-community/gpt2,12439279,Lysandre,lysandre@users.noreply.huggingface.co
+openai-community/gpt2,12439279,Patrick von Platen,patrick.v.platen@gmail.com
+openai-community/gpt2,12439279,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+openai-community/gpt2,12439279,system,system@huggingface.co
+FacebookAI/roberta-large,12353904,Julien Chaumond,julien-c@users.noreply.huggingface.co
+FacebookAI/roberta-large,12353904,Lysandre,lysandre@users.noreply.huggingface.co
+FacebookAI/roberta-large,12353904,Patrick von Platen,patrick.v.platen@gmail.com
+FacebookAI/roberta-large,12353904,system,system@huggingface.co
+distilbert/distilbert-base-uncased,11876865,Julien Chaumond,julien-c@users.noreply.huggingface.co
+distilbert/distilbert-base-uncased,11876865,Lysandre,lysandre@users.noreply.huggingface.co
+distilbert/distilbert-base-uncased,11876865,Patrick von Platen,patrick.v.platen@gmail.com
+distilbert/distilbert-base-uncased,11876865,Thomas Wolf,thomwolf@users.noreply.github.com
+distilbert/distilbert-base-uncased,11876865,julien-c,julien@huggingface.co
+distilbert/distilbert-base-uncased,11876865,system,system@huggingface.co
+FacebookAI/roberta-base,11218939,Julien Chaumond,julien-c@users.noreply.huggingface.co
+FacebookAI/roberta-base,11218939,Lysandre,lysandre@users.noreply.huggingface.co
+FacebookAI/roberta-base,11218939,Patrick von Platen,patrick@huggingface.co
+FacebookAI/roberta-base,11218939,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+FacebookAI/roberta-base,11218939,system,system@huggingface.co
+facebook/opt-125m,9789846,Arthur Zucker,arthur@huggingface.co
+facebook/opt-125m,9789846,ArthurZ,arthur@huggingface.co
+facebook/opt-125m,9789846,Joao Gante,joaogante@users.noreply.huggingface.co
+facebook/opt-125m,9789846,Lysandre,lysandre@huggingface.co
+facebook/opt-125m,9789846,Lysandre Debut,lysandre.debut@reseau.eseo.fr
+facebook/opt-125m,9789846,Patrick von Platen,patrick.v.platen@gmail.com
+prajjwal1/bert-tiny,9237367,Prajjwal,prajjwalgo@gmail.com
+prajjwal1/bert-tiny,9237367,system,system@huggingface.co
+context-labs/meta-llama-Llama-3.2-3B-Instruct-FP16,8465081,Kyle Pena,KylePenaKuzco@users.noreply.huggingface.co
+openai/clip-vit-large-patch14,8180330,Julien Chaumond,julien-c@users.noreply.huggingface.co
+openai/clip-vit-large-patch14,8180330,Mishig Davaadorj,mishig@users.noreply.huggingface.co
+openai/clip-vit-large-patch14,8180330,Patrick von Platen,patrickvonplaten@users.noreply.huggingface.co
+openai/clip-vit-large-patch14,8180330,SaulLu,lucilesaul.com@gmail.com
+openai/clip-vit-large-patch14,8180330,Suraj Patil,surajp815@gmail.com
+openai/clip-vit-large-patch14,8180330,lysandre,lysandre@huggingface.co
+openai/clip-vit-large-patch14,8180330,patil-suraj,surajp815@gmail.com
+openai/clip-vit-large-patch14,8180330,system,system@huggingface.co
+facebook/contriever,8053931,Gautier Izacard,gizacard@fb.com
+facebook/contriever,8053931,system,system@huggingface.co
+google/vit-base-patch16-224-in21k,8016108,Niels Rogge,niels.rogge1@gmail.com
+google/vit-base-patch16-224-in21k,8016108,patil-suraj,surajp815@gmail.com
+google/vit-base-patch16-224-in21k,8016108,system,system@huggingface.co
+FacebookAI/xlm-roberta-base,7964909,Félix Marty,fxmarty@users.noreply.huggingface.co
+FacebookAI/xlm-roberta-base,7964909,Julien Chaumond,julien@huggingface.co
+FacebookAI/xlm-roberta-base,7964909,Lysandre,lysandre@users.noreply.huggingface.co
+FacebookAI/xlm-roberta-base,7964909,Niels Rogge,niels.rogge1@gmail.com
+FacebookAI/xlm-roberta-base,7964909,joaogante,joao@huggingface.co
+FacebookAI/xlm-roberta-base,7964909,patil-suraj,surajp815@gmail.com
+FacebookAI/xlm-roberta-base,7964909,system,system@huggingface.co
+pyannote/segmentation,7758150,Hervé BREDIN,hbredin@users.noreply.github.com
+facebook/bart-base,7549691,Lysandre,lysandre@users.noreply.huggingface.co
+facebook/bart-base,7549691,Niels Rogge,niels.rogge1@gmail.com
+facebook/bart-base,7549691,Patrick von Platen,patrick.v.platen@gmail.com
+facebook/bart-base,7549691,Sylvain Gugger,sylvain.gugger@gmail.com
+facebook/bart-base,7549691,Thomas Wolf,thomwolf@users.noreply.github.com
+facebook/bart-base,7549691,patil-suraj,surajp815@gmail.com
+facebook/bart-base,7549691,system,system@huggingface.co
+BAAI/bge-base-en-v1.5,7481801,Xiao,2906698981@qq.com
+BAAI/bge-base-en-v1.5,7481801,ftgreat,ftgreat@163.com
+meta-llama/Llama-3.2-1B-Instruct,7477484,Kai Wu,wukaixingxp@users.noreply.huggingface.co
+meta-llama/Llama-3.2-1B-Instruct,7477484,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Llama-3.2-1B-Instruct,7477484,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+meta-llama/Llama-3.2-1B-Instruct,7477484,Varun Vontimitta,vontimitta@users.noreply.huggingface.co
+openai/gpt-oss-20b,7309629,Dominik Kundel,dkundel-openai@users.noreply.huggingface.co
+openai/gpt-oss-20b,7309629,Romain Huet,romainhuet@users.noreply.huggingface.co
+openai/gpt-oss-20b,7309629,Zhuohan  Li,zhuohan123@users.noreply.huggingface.co
+Qwen/Qwen2.5-3B-Instruct,7242372,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2.5-3B-Instruct,7242372,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-3B-Instruct,7242372,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen2.5-3B-Instruct,7242372,jklj077,jklj077@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Alvaro Bartolome,alvarobartt@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Hamid Shojanazeri,Hamid-Nazeri@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Joao Gante,joaogante@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Lysandre,lysandre@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Matthew Carrigan,Rocketknight1@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Matthias Reso,mreso@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Vaibhav Srivastav,reach-vb@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B-Instruct,6942353,Varun Vontimitta,vontimitta@users.noreply.huggingface.co
+Qwen/Qwen2.5-7B-Instruct,6793526,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2.5-7B-Instruct,6793526,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-7B-Instruct,6793526,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen2.5-7B-Instruct,6793526,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen2.5-7B-Instruct,6793526,jklj077,jklj077@users.noreply.huggingface.co
+amazon/chronos-t5-small,6620404,Abdul Fatir Ansari,abdulfatir@users.noreply.huggingface.co
+amazon/chronos-t5-small,6620404,Lorenzo Stella,lostella@users.noreply.huggingface.co
+amazon/chronos-t5-small,6620404,Oleksandr Shchur,shchuro@users.noreply.huggingface.co
+colbert-ir/colbertv2.0,6270311,Omar Khattab,okhattab@stanford.edu
+pyannote/voice-activity-detection,6199548,Hervé BREDIN,hbredin@users.noreply.github.com
+pyannote/voice-activity-detection,6199548,system,system@huggingface.co
+Qwen/Qwen3-0.6B,5956875,An Yang,yangapku@users.noreply.huggingface.co
+Qwen/Qwen3-0.6B,5956875,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-0.6B,5956875,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-0.6B,5956875,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen3-0.6B,5956875,jklj077,jklj077@users.noreply.huggingface.co
+Datadog/Toto-Open-Base-1.0,5870801,Afshin Rostamizadeh,afshinrostami@users.noreply.huggingface.co
+Datadog/Toto-Open-Base-1.0,5870801,Ben Cohen,ben-cohen-datadog@users.noreply.huggingface.co
+Datadog/Toto-Open-Base-1.0,5870801,Emaad Khwaja,Emaad@users.noreply.huggingface.co
+Datadog/Toto-Open-Base-1.0,5870801,Othmane Abou-Amal,othmaneabou@users.noreply.huggingface.co
+BAAI/bge-m3,5808211,Xiao,Shitao@users.noreply.huggingface.co
+nlpaueb/legal-bert-base-uncased,5595868,AUEB NLP Group,ihalk@aueb.gr
+nlpaueb/legal-bert-base-uncased,5595868,Julien Chaumond,julien@huggingface.co
+nlpaueb/legal-bert-base-uncased,5595868,Patrick von Platen,patrick.v.platen@gmail.com
+nlpaueb/legal-bert-base-uncased,5595868,system,system@huggingface.co
+thuml/sundial-base-128m,5595833,Yong Liu,Yong99@users.noreply.huggingface.co
+autogluon/chronos-bolt-base,5297387,Abdul Fatir Ansari,abdulfatir@users.noreply.huggingface.co
+autogluon/chronos-bolt-base,5297387,Oleksandr Shchur,shchuro@users.noreply.huggingface.co
+coqui/XTTS-v2,5142963,Casanova,Edresson@users.noreply.huggingface.co
+coqui/XTTS-v2,5142963,Eren G??lge,egolge@coqui.ai
+coqui/XTTS-v2,5142963,Gorkem Goknar,gorkemgoknar@users.noreply.huggingface.co
+coqui/XTTS-v2,5142963,Julian Weber,julian78w@users.noreply.huggingface.co
+coqui/XTTS-v2,5142963,erogol,egolge@coqui.ai
+Qwen/Qwen2.5-1.5B-Instruct,5035432,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2.5-1.5B-Instruct,5035432,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-1.5B-Instruct,5035432,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen2.5-1.5B-Instruct,5035432,jklj077,jklj077@users.noreply.huggingface.co
+Salesforce/moirai-2.0-R-small,4947502,Doyen,doyensahoo@users.noreply.huggingface.co
+Salesforce/moirai-2.0-R-small,4947502,Taha Aksu,Taksu@users.noreply.huggingface.co
+BAAI/bge-small-en-v1.5,4910430,Xiao,2906698981@qq.com
+BAAI/bge-small-en-v1.5,4910430,ftgreat,ftgreat@163.com
+dphn/dolphin-2.9.1-yi-1.5-34b,4700104,Dolphin,dphnAI@users.noreply.huggingface.co
+dphn/dolphin-2.9.1-yi-1.5-34b,4700104,Eric Hartford,ehartford@users.noreply.huggingface.co
+dphn/dolphin-2.9.1-yi-1.5-34b,4700104,Lucas Atkins,Crystalcareai@users.noreply.huggingface.co
+dphn/dolphin-2.9.1-yi-1.5-34b,4700104,Pablo Carrera,pabloce@users.noreply.huggingface.co
+google-t5/t5-small,4576204,Felix Marty,9808326+fxmarty@users.noreply.github.com
+google-t5/t5-small,4576204,Félix Marty,fxmarty@users.noreply.huggingface.co
+google-t5/t5-small,4576204,Guillaume B,guillaume.becquin@gmail.com
+google-t5/t5-small,4576204,Joao Gante,joaogante@users.noreply.huggingface.co
+google-t5/t5-small,4576204,Julien Chaumond,chaumond@gmail.com
+google-t5/t5-small,4576204,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+google-t5/t5-small,4576204,Patrick von Platen,patrick.v.platen@gmail.com
+google-t5/t5-small,4576204,Stas Bekman,stas@stason.org
+google-t5/t5-small,4576204,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+google-t5/t5-small,4576204,sgugger,sylvain.gugger@gmail.com
+google-t5/t5-small,4576204,system,system@huggingface.co
+google-bert/bert-base-multilingual-cased,4572167,Julien Chaumond,julien@huggingface.co
+google-bert/bert-base-multilingual-cased,4572167,Lysandre,lysandre@users.noreply.huggingface.co
+google-bert/bert-base-multilingual-cased,4572167,Patrick von Platen,patrick.v.platen@gmail.com
+google-bert/bert-base-multilingual-cased,4572167,Thomas Wolf,thomwolf@users.noreply.github.com
+google-bert/bert-base-multilingual-cased,4572167,julien-c,julien@huggingface.co
+google-bert/bert-base-multilingual-cased,4572167,system,system@huggingface.co
+openai/whisper-large-v3,4441341,Jong Wook Kim,jongwook@users.noreply.huggingface.co
+openai/whisper-large-v3,4441341,Patrick von Platen,patrick.v.platen@gmail.com
+openai/whisper-large-v3,4441341,Sanchit Gandhi,sanchit-gandhi@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-7B-Instruct,4354284,Keqin Chen,chenkq@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-7B-Instruct,4354284,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-7B-Instruct,4354284,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-7B-Instruct,4354284,jklj077,jklj077@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-7B-Instruct,4354284,shuai bai,bluelike@users.noreply.huggingface.co
+Qwen/Qwen2-VL-2B-Instruct,4284959,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2-VL-2B-Instruct,4284959,Keqin Chen,chenkq@users.noreply.huggingface.co
+Qwen/Qwen2-VL-2B-Instruct,4284959,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2-VL-2B-Instruct,4284959,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen2-VL-2B-Instruct,4284959,jklj077,jklj077@users.noreply.huggingface.co
+Qwen/Qwen2-VL-2B-Instruct,4284959,shuai bai,bluelike@users.noreply.huggingface.co
+Qwen/Qwen2-VL-2B-Instruct,4284959,yangapku,yangapku@gmail.com
+Qwen/Qwen2-VL-2B-Instruct,4284959,可亲,chenkeqin.ckq@alibaba-inc.com
+autogluon/chronos-bolt-small,4250005,Abdul Fatir Ansari,abdulfatir@users.noreply.huggingface.co
+autogluon/chronos-bolt-small,4250005,Oleksandr Shchur,shchuro@users.noreply.huggingface.co
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,4201553,Quentin Gallouédec,qgallouedec@users.noreply.huggingface.co
+Kijai/WanVideo_comfy,4065569,Jukka Seppänen,Kijai@users.noreply.huggingface.co
+hustvl/vitmatte-small-composition-1k,3989463,Niels Rogge,niels.rogge1@gmail.com
+Qwen/Qwen2.5-VL-3B-Instruct,3987798,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-3B-Instruct,3987798,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-3B-Instruct,3987798,jklj077,jklj077@users.noreply.huggingface.co
+Qwen/Qwen2.5-VL-3B-Instruct,3987798,shuai bai,bluelike@users.noreply.huggingface.co
+cross-encoder/ms-marco-MiniLM-L6-v2,3960854,Nils Reimers,info@nils-reimers.de
+cross-encoder/ms-marco-MiniLM-L6-v2,3960854,Patrick von Platen,patrick.v.platen@gmail.com
+cross-encoder/ms-marco-MiniLM-L6-v2,3960854,Tom Aarsen,Cubiegamedev@gmail.com
+cross-encoder/ms-marco-MiniLM-L6-v2,3960854,nreimers,rnils@web.de
+cross-encoder/ms-marco-MiniLM-L6-v2,3960854,system,system@huggingface.co
+cardiffnlp/twitter-roberta-base-sentiment-latest,3888691,Asahi Ushio,asahi417@users.noreply.huggingface.co
+cardiffnlp/twitter-roberta-base-sentiment-latest,3888691,Cardiff NLP,cardiffnlp.contact@gmail.com
+cardiffnlp/twitter-roberta-base-sentiment-latest,3888691,Dimosthenis Antypas,antypasd@users.noreply.huggingface.co
+cardiffnlp/twitter-roberta-base-sentiment-latest,3888691,Jose Camacho Collados,Pedrada@users.noreply.huggingface.co
+timm/resnet50.a1_in1k,3870251,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+timm/resnet50.a1_in1k,3870251,Ross Wightman,ross@huggingface.co
+FacebookAI/xlm-roberta-large,3846896,Félix Marty,fxmarty@users.noreply.huggingface.co
+FacebookAI/xlm-roberta-large,3846896,Lysandre,lysandre@users.noreply.huggingface.co
+FacebookAI/xlm-roberta-large,3846896,Niels Rogge,niels.rogge1@gmail.com
+FacebookAI/xlm-roberta-large,3846896,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+FacebookAI/xlm-roberta-large,3846896,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+FacebookAI/xlm-roberta-large,3846896,joaogante,joao@huggingface.co
+FacebookAI/xlm-roberta-large,3846896,julien-c,julien@huggingface.co
+FacebookAI/xlm-roberta-large,3846896,patil-suraj,surajp815@gmail.com
+FacebookAI/xlm-roberta-large,3846896,system,system@huggingface.co
+distilbert/distilgpt2,3782414,Joao Gante,joaogante@users.noreply.huggingface.co
+distilbert/distilgpt2,3782414,Julien Chaumond,julien@huggingface.co
+distilbert/distilgpt2,3782414,Lysandre,lysandre@users.noreply.huggingface.co
+distilbert/distilgpt2,3782414,Patrick von Platen,patrick.v.platen@gmail.com
+distilbert/distilgpt2,3782414,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+distilbert/distilgpt2,3782414,julien-c,julien@huggingface.co
+distilbert/distilgpt2,3782414,sgugger,sylvain.gugger@gmail.com
+distilbert/distilgpt2,3782414,system,system@huggingface.co
+google-bert/bert-base-cased,3713278,Julien Chaumond,julien@huggingface.co
+google-bert/bert-base-cased,3713278,Lysandre,lysandre@users.noreply.huggingface.co
+google-bert/bert-base-cased,3713278,Patrick von Platen,patrick.v.platen@gmail.com
+google-bert/bert-base-cased,3713278,Thomas Wolf,thomwolf@users.noreply.github.com
+google-bert/bert-base-cased,3713278,system,system@huggingface.co
+Gensyn/Qwen2.5-0.5B-Instruct,3712207,Ben,benfielding@users.noreply.huggingface.co
+facebook/bart-large-mnli,3633697,Julien Chaumond,julien@huggingface.co
+facebook/bart-large-mnli,3633697,Lysandre,lysandre@huggingface.co
+facebook/bart-large-mnli,3633697,Sylvain Gugger,sylvain.gugger@gmail.com
+facebook/bart-large-mnli,3633697,patil-suraj,surajp815@gmail.com
+facebook/bart-large-mnli,3633697,system,system@huggingface.co
+openai/gpt-oss-120b,3627546,Dominik Kundel,dkundel-openai@users.noreply.huggingface.co
+openai/gpt-oss-120b,3627546,Romain Huet,romainhuet@users.noreply.huggingface.co
+openai/gpt-oss-120b,3627546,Zhuohan  Li,zhuohan123@users.noreply.huggingface.co
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,3600966,Anton Lozhkov,anton@huggingface.co
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,3600966,Jonatas Grosman,jonatasgrosman@gmail.com
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,3600966,Patrick von Platen,patrick@huggingface.co
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,3600966,system,system@huggingface.co
+openai/whisper-large-v3-turbo,3575118,Julien Chaumond,julien-c@users.noreply.huggingface.co
+openai/whisper-large-v3-turbo,3575118,Yoach Lacombe,ylacombe@users.noreply.huggingface.co
+Intel/zoedepth-nyu-kitti,3497128,Niels Rogge,nielsr@users.noreply.huggingface.co
+hexgrad/Kokoro-82M,3494916,Hexgrad,hexgrad@users.noreply.huggingface.co
+BAAI/bge-large-en-v1.5,3470895,Xiao,2906698981@qq.com
+BAAI/bge-large-en-v1.5,3470895,ftgreat,ftgreat@163.com
+sentence-transformers/all-MiniLM-L12-v2,3380128,Nils Reimers,info@nils-reimers.de
+sentence-transformers/all-MiniLM-L12-v2,3380128,Omar Espejel,espejelomar@gmail.com
+sentence-transformers/all-MiniLM-L12-v2,3380128,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/all-MiniLM-L12-v2,3380128,nreimers,info@nils-reimers.de
+sentence-transformers/all-MiniLM-L12-v2,3380128,system,system@huggingface.co
+Qwen/Qwen3-Embedding-0.6B,3372030,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen3-Embedding-0.6B,3372030,cheng,littlebird13@users.noreply.huggingface.co
+answerdotai/answerai-colbert-small-v1,3317031,Benjamin Clavié,bclavie@users.noreply.huggingface.co
+answerdotai/answerai-colbert-small-v1,3317031,Jeremy Howard,jph00@users.noreply.huggingface.co
+meta-llama/Llama-3.2-1B,3306012,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Llama-3.2-1B,3306012,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+meta-llama/Llama-3.2-1B,3306012,Sanyam Bhutani,Sanyam@users.noreply.huggingface.co
+meta-llama/Llama-3.2-1B,3306012,Varun Vontimitta,vontimitta@users.noreply.huggingface.co
+MahmoudAshraf/mms-300m-1130-forced-aligner,3241114,Mahmoud Ashraf,MahmoudAshraf@users.noreply.huggingface.co
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,3239162,Joao Gante,joao@huggingface.co
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,3239162,Nils Reimers,info@nils-reimers.de
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,3239162,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,3239162,nreimers,rnils@web.de
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,3239162,system,system@huggingface.co
+emilyalsentzer/Bio_ClinicalBERT,3149356,Emily Alsentzer,emilya@mit.edu
+emilyalsentzer/Bio_ClinicalBERT,3149356,Julien Chaumond,julien@huggingface.co
+emilyalsentzer/Bio_ClinicalBERT,3149356,Patrick von Platen,patrick.v.platen@gmail.com
+emilyalsentzer/Bio_ClinicalBERT,3149356,system,system@huggingface.co
+facebook/bart-large-cnn,3049296,Joao Gante,joaogante@users.noreply.huggingface.co
+facebook/bart-large-cnn,3049296,Julien Chaumond,julien-c@users.noreply.huggingface.co
+facebook/bart-large-cnn,3049296,Lysandre,lysandre@users.noreply.huggingface.co
+facebook/bart-large-cnn,3049296,Niels Rogge,niels.rogge1@gmail.com
+facebook/bart-large-cnn,3049296,Patrick von Platen,patrickvonplaten@users.noreply.huggingface.co
+facebook/bart-large-cnn,3049296,Suraj Patil,surajp815@gmail.com
+facebook/bart-large-cnn,3049296,Sylvain Gugger,sylvain.gugger@gmail.com
+facebook/bart-large-cnn,3049296,patil-suraj,surajp815@gmail.com
+facebook/bart-large-cnn,3049296,system,system@huggingface.co
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,3013704,Anton Lozhkov,anton@huggingface.co
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,3013704,Jonatas Grosman,jonatasgrosman@gmail.com
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,3013704,Patrick von Platen,patrick@huggingface.co
+stable-diffusion-v1-5/stable-diffusion-v1-5,2997176,sd-legacy,sd-legacy@users.noreply.huggingface.co
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,2970903,Chong Ruan,Chester111@users.noreply.huggingface.co
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,2970903,Damai Dai,DeepSeekDDM@users.noreply.huggingface.co
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,2970903,Shirong Ma,msr2000@users.noreply.huggingface.co
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,2970903,msr2000,creativex@qq.com
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,2945495,Chong Ruan,Chester111@users.noreply.huggingface.co
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,2945495,Damai Dai,DeepSeekDDM@users.noreply.huggingface.co
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,2945495,Shirong Ma,msr2000@users.noreply.huggingface.co
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,2945495,msr2000,creativex@qq.com
+intfloat/multilingual-e5-large,2914042,Liang Wang,intfloat@users.noreply.huggingface.co
+google/siglip-so400m-patch14-384,2792661,Lucas Beyer,giffmana@users.noreply.huggingface.co
+google/siglip-so400m-patch14-384,2792661,Niels Rogge,niels.rogge1@gmail.com
+patrickjohncyh/fashion-clip,2755489,Patrick John Chia,patrickjohncyh@icloud.com
+patrickjohncyh/fashion-clip,2755489,patrickjohncyh,patrickjohncyh@icloud.com
+google-bert/bert-base-chinese,2751396,Julien Chaumond,julien-c@users.noreply.huggingface.co
+google-bert/bert-base-chinese,2751396,Lysandre,lysandre@users.noreply.huggingface.co
+google-bert/bert-base-chinese,2751396,Patrick von Platen,patrick.v.platen@gmail.com
+google-bert/bert-base-chinese,2751396,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+google-bert/bert-base-chinese,2751396,Thomas Wolf,thomwolf@users.noreply.github.com
+google-bert/bert-base-chinese,2751396,sgugger,sylvain.gugger@gmail.com
+google-bert/bert-base-chinese,2751396,system,system@huggingface.co
+dandelin/vilt-b32-mlm,2698787,Niels Rogge,niels.rogge1@gmail.com
+dandelin/vilt-b32-mlm,2698787,system,system@huggingface.co
+openai/clip-vit-base-patch16,2646736,Mishig Davaadorj,mishig@users.noreply.huggingface.co
+openai/clip-vit-base-patch16,2646736,SaulLu,lucilesaul.com@gmail.com
+openai/clip-vit-base-patch16,2646736,Suraj Patil,surajp815@gmail.com
+openai/clip-vit-base-patch16,2646736,patil-suraj,surajp815@gmail.com
+openai/clip-vit-base-patch16,2646736,system,system@huggingface.co
+usyd-community/vitpose-plus-base,2623163,Pavel Iakubovskii,qubvel-hf@users.noreply.huggingface.co
+sileod/deberta-v3-base-tasksource-nli,2613547,Damien Sileo,sileod@users.noreply.huggingface.co
+google/vit-base-patch16-224,2611427,Lysandre,lysandre@users.noreply.huggingface.co
+google/vit-base-patch16-224,2611427,Mishig Davaadorj,dmishig@gmail.com
+google/vit-base-patch16-224,2611427,Niels Rogge,niels.rogge1@gmail.com
+google/vit-base-patch16-224,2611427,patil-suraj,surajp815@gmail.com
+google/vit-base-patch16-224,2611427,system,system@huggingface.co
+microsoft/TRELLIS-image-large,2539228,Jianfeng Xiang,JeffreyXiang@users.noreply.huggingface.co
+lpiccinelli/unidepth-v2-vitl14,2505066,Luigi Piccinelli,lpiccinelli@users.noreply.huggingface.co
+timm/resnet18.a1_in1k,2395448,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+timm/resnet18.a1_in1k,2395448,Ross Wightman,ross@huggingface.co
+openai/whisper-small,2379579,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+openai/whisper-small,2379579,Patrick von Platen,patrickvonplaten@users.noreply.huggingface.co
+openai/whisper-small,2379579,Sanchit Gandhi,sanchit-gandhi@users.noreply.huggingface.co
+BAAI/bge-reranker-v2-m3,2368619,Xiao,Shitao@users.noreply.huggingface.co
+Qwen/Qwen3-32B,2362009,An Yang,yangapku@users.noreply.huggingface.co
+Qwen/Qwen3-32B,2362009,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-32B,2362009,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-32B,2362009,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen3-32B,2362009,jklj077,jklj077@users.noreply.huggingface.co
+facebook/wav2vec2-base-960h,2307119,Anton Lozhkov,anton@huggingface.co
+facebook/wav2vec2-base-960h,2307119,Julien Chaumond,julien@huggingface.co
+facebook/wav2vec2-base-960h,2307119,Lysandre,lysandre@users.noreply.huggingface.co
+facebook/wav2vec2-base-960h,2307119,Mishig Davaadorj,dmishig@gmail.com
+facebook/wav2vec2-base-960h,2307119,Patrick von Platen,patrick.v.platen@gmail.com
+CIDAS/clipseg-rd64-refined,2299604,Niels Rogge,niels.rogge1@gmail.com
+MahmoodLab/TITAN,2298579,Andrew Song,andrewsong90@users.noreply.huggingface.co
+MahmoodLab/TITAN,2298579,HHenryD,17082217d@connect.polyu.hk
+MahmoodLab/TITAN,2298579,Tong Ding,tongding99@users.noreply.huggingface.co
+nomic-ai/nomic-embed-text-v1.5,2269439,Andriy Mulyar,andriym@users.noreply.huggingface.co
+nomic-ai/nomic-embed-text-v1.5,2269439,Zach Nussbaum,zpn@users.noreply.huggingface.co
+intfloat/multilingual-e5-large-instruct,2221596,Liang Wang,intfloat@users.noreply.huggingface.co
+facebook/dinov2-base,2219223,Lysandre,lysandre@users.noreply.huggingface.co
+facebook/dinov2-base,2219223,Niels Rogge,niels.rogge1@gmail.com
+CompVis/stable-diffusion-safety-checker,2167483,Suraj Patil,surajp815@gmail.com
+CompVis/stable-diffusion-safety-checker,2167483,patil-suraj,surajp815@gmail.com
+stabilityai/stable-diffusion-xl-base-1.0,2149996,Apolinário from multimodal AI art,multimodalart@users.noreply.huggingface.co
+stabilityai/stable-diffusion-xl-base-1.0,2149996,Joe Penna,MysteryGuitarMan@users.noreply.huggingface.co
+stabilityai/stable-diffusion-xl-base-1.0,2149996,Patrick von Platen,patrickvonplaten@users.noreply.huggingface.co
+stabilityai/stable-diffusion-xl-base-1.0,2149996,Robin Rombach,robin.rombach@gmail.com
+microsoft/table-transformer-detection,2123478,Niels Rogge,niels.rogge1@gmail.com
+meta-llama/Meta-Llama-3-8B,2120910,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B,2120910,Lysandre,lysandre@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B,2120910,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B,2120910,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B,2120910,Varun Vontimitta,vontimitta@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-hf,2098952,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-hf,2098952,Chris Marra,chrismarra@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-hf,2098952,Joao Gante,joaogante@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-hf,2098952,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-hf,2098952,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+amazon/chronos-bolt-small,2058700,Abdul Fatir Ansari,abdulfatir@users.noreply.huggingface.co
+amazon/chronos-bolt-small,2058700,Oleksandr Shchur,shchuro@users.noreply.huggingface.co
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,2047161,Zhang Peiyuan,PY007@users.noreply.huggingface.co
+bigscience/bloomz-560m,2038144,Christopher Akiki,cakiki@users.noreply.huggingface.co
+bigscience/bloomz-560m,2038144,Muennighoff,n.muennighoff@gmail.com
+bigscience/bloomz-560m,2038144,Niklas Muennighoff,Muennighoff@users.noreply.huggingface.co
+bigscience/bloomz-560m,2038144,Younes Belkada,ybelkada@users.noreply.huggingface.co
+facebook/wav2vec2-base,2031954,Patrick von Platen,patrick.v.platen@gmail.com
+facebook/wav2vec2-base,2031954,system,system@huggingface.co
+laion/CLIP-ViT-B-32-laion2B-s34B-b79K,1991136,Ross Wightman,ross@huggingface.co
+Qwen/Qwen3-8B,1990317,An Yang,yangapku@users.noreply.huggingface.co
+Qwen/Qwen3-8B,1990317,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-8B,1990317,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-8B,1990317,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen3-8B,1990317,jklj077,jklj077@users.noreply.huggingface.co
+microsoft/deberta-v3-base,1944916,Guillaume Becquin,guillaume.becquin@gmail.com
+microsoft/deberta-v3-base,1944916,Matthew Carrigan,matt@huggingface.co
+microsoft/deberta-v3-base,1944916,Niels Rogge,nielsr@users.noreply.huggingface.co
+microsoft/deberta-v3-base,1944916,Pengcheng He,herbert.he@gmail.com
+microsoft/deberta-v3-base,1944916,system,system@huggingface.co
+intfloat/multilingual-e5-small,1924784,Liang Wang,intfloat@users.noreply.huggingface.co
+Salesforce/blip-image-captioning-base,1850524,Ran Xu,xurantju@users.noreply.huggingface.co
+Salesforce/blip-image-captioning-base,1850524,Younes Belkada,ybelkada@users.noreply.huggingface.co
+openai-community/gpt2-large,1842397,Félix Marty,fxmarty@users.noreply.huggingface.co
+openai-community/gpt2-large,1842397,Joao Gante,joaogante@users.noreply.huggingface.co
+openai-community/gpt2-large,1842397,Julien Chaumond,julien@huggingface.co
+openai-community/gpt2-large,1842397,Lysandre,lysandre@huggingface.co
+openai-community/gpt2-large,1842397,Patrick von Platen,patrick.v.platen@gmail.com
+openai-community/gpt2-large,1842397,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+openai-community/gpt2-large,1842397,sgugger,sylvain.gugger@gmail.com
+openai-community/gpt2-large,1842397,system,system@huggingface.co
+timm/ViT-B-16-SigLIP-i18n-256,1811791,Ross Wightman,ross@huggingface.co
+Qwen/Qwen2.5-0.5B-Instruct,1754490,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2.5-0.5B-Instruct,1754490,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-0.5B-Instruct,1754490,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen2.5-0.5B-Instruct,1754490,jklj077,jklj077@users.noreply.huggingface.co
+Qwen/Qwen2.5-7B,1744516,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2.5-7B,1744516,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-7B,1744516,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen2.5-7B,1744516,jklj077,jklj077@users.noreply.huggingface.co
+black-forest-labs/FLUX.1-dev,1701265,Jonas Müller,jaymueller@users.noreply.huggingface.co
+black-forest-labs/FLUX.1-dev,1701265,Sumith Kulal,sumith1896@users.noreply.huggingface.co
+black-forest-labs/FLUX.1-dev,1701265,Tim Dockhorn,timdockhorn@gmail.com
+meta-llama/Llama-3.2-3B-Instruct,1674918,Kai Wu,wukaixingxp@users.noreply.huggingface.co
+meta-llama/Llama-3.2-3B-Instruct,1674918,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Llama-3.2-3B-Instruct,1674918,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+meta-llama/Llama-3.2-3B-Instruct,1674918,Varun Vontimitta,vontimitta@users.noreply.huggingface.co
+facebook/encodec_24khz,1648946,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+facebook/encodec_24khz,1648946,Patrick von Platen,patrick.v.platen@gmail.com
+amazon/chronos-t5-base,1615167,Abdul Fatir Ansari,abdulfatir@users.noreply.huggingface.co
+amazon/chronos-t5-base,1615167,Lorenzo Stella,lostella@users.noreply.huggingface.co
+amazon/chronos-t5-base,1615167,Oleksandr Shchur,shchuro@users.noreply.huggingface.co
+google-bert/bert-base-multilingual-uncased,1582237,Julien Chaumond,julien@huggingface.co
+google-bert/bert-base-multilingual-uncased,1582237,Lysandre,lysandre@users.noreply.huggingface.co
+google-bert/bert-base-multilingual-uncased,1582237,Patrick von Platen,patrick.v.platen@gmail.com
+google-bert/bert-base-multilingual-uncased,1582237,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+google-bert/bert-base-multilingual-uncased,1582237,Thomas Wolf,thomwolf@users.noreply.github.com
+google-bert/bert-base-multilingual-uncased,1582237,system,system@huggingface.co
+google/flan-t5-large,1582214,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+google/flan-t5-large,1582214,Joao Gante,joaogante@users.noreply.huggingface.co
+google/flan-t5-large,1582214,Niels Rogge,nielsr@users.noreply.huggingface.co
+google/flan-t5-large,1582214,Younes Belkada,ybelkada@users.noreply.huggingface.co
+sentence-transformers/multi-qa-mpnet-base-dot-v1,1540231,Nils Reimers,info@nils-reimers.de
+sentence-transformers/multi-qa-mpnet-base-dot-v1,1540231,Omar Espejel,espejelomar@gmail.com
+sentence-transformers/multi-qa-mpnet-base-dot-v1,1540231,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/multi-qa-mpnet-base-dot-v1,1540231,system,system@huggingface.co
+speechbrain/spkrec-ecapa-voxceleb,1526876,Adel Moumen,Adel-Moumen@users.noreply.huggingface.co
+speechbrain/spkrec-ecapa-voxceleb,1526876,Aku Rouhe,akurouhe@hotmail.com
+speechbrain/spkrec-ecapa-voxceleb,1526876,Cem Subakan,csubakan@gmail.com
+speechbrain/spkrec-ecapa-voxceleb,1526876,Mirco Ravanelli,mirco.ravanelli@gmail.com
+speechbrain/spkrec-ecapa-voxceleb,1526876,Mishig Davaadorj,dmishig@gmail.com
+speechbrain/spkrec-ecapa-voxceleb,1526876,Omar Sanseviero,osanseviero@gmail.com
+speechbrain/spkrec-ecapa-voxceleb,1526876,SpeechBrain Team,speechbrainproject@gmail.com
+speechbrain/spkrec-ecapa-voxceleb,1526876,Titouan Parcollet,Titouan@users.noreply.huggingface.co
+speechbrain/spkrec-ecapa-voxceleb,1526876,mirco,mirco.ravabelli@gmail.com
+google-t5/t5-3b,1496056,Julien Chaumond,chaumond@gmail.com
+google-t5/t5-3b,1496056,Lysandre,lysandre@users.noreply.huggingface.co
+google-t5/t5-3b,1496056,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+google-t5/t5-3b,1496056,Patrick von Platen,patrick.v.platen@gmail.com
+google-t5/t5-3b,1496056,Stas Bekman,stas@stason.org
+google-t5/t5-3b,1496056,sgugger,sylvain.gugger@gmail.com
+google-t5/t5-3b,1496056,system,system@huggingface.co
+Qwen/Qwen3-4B-Instruct-2507,1473674,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-4B-Instruct-2507,1473674,cheng,littlebird13@users.noreply.huggingface.co
+Alibaba-NLP/gte-multilingual-base,1460198,Dingkun Long,thenlper@users.noreply.huggingface.co
+Alibaba-NLP/gte-multilingual-base,1460198,Xin Zhang,izhx@users.noreply.huggingface.co
+Alibaba-NLP/gte-multilingual-base,1460198,yanzhao,zyznull@users.noreply.huggingface.co
+apple/mobilevit-small,1444112,Alejandro Isaza,aisaza@users.noreply.huggingface.co
+apple/mobilevit-small,1444112,Mathijs Hollemans,matthijs@huggingface.co
+apple/mobilevit-small,1444112,Matthijs,matthijs@huggingface.co
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,1425156,Fangyu Liu,fl399@cam.ac.uk
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,1425156,Patrick von Platen,patrick.v.platen@gmail.com
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,1425156,system,system@huggingface.co
+google-t5/t5-base,1424326,Guillaume B,guillaume.becquin@gmail.com
+google-t5/t5-base,1424326,Joao Gante,joaogante@users.noreply.huggingface.co
+google-t5/t5-base,1424326,Julien Chaumond,chaumond@gmail.com
+google-t5/t5-base,1424326,Patrick von Platen,patrick.v.platen@gmail.com
+google-t5/t5-base,1424326,Stas Bekman,stas@stason.org
+google-t5/t5-base,1424326,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+google-t5/t5-base,1424326,sgugger,sylvain.gugger@gmail.com
+google-t5/t5-base,1424326,system,system@huggingface.co
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,1423501,Zhichao Geng,zhichao-geng@users.noreply.huggingface.co
+NovaSearch/stella_en_400M_v5,1417445,infgrad,infgrad@users.noreply.huggingface.co
+NovaSearch/stella_en_400M_v5,1417445,jcli,jcli0606@users.noreply.huggingface.co
+microsoft/deberta-large-mnli,1414455,Pengcheng He,herbert.he@gmail.com
+microsoft/deberta-large-mnli,1414455,system,system@huggingface.co
+intfloat/multilingual-e5-base,1375362,Liang Wang,intfloat@users.noreply.huggingface.co
+dslim/bert-base-NER,1371811,David S. Lim,dslim23@gmail.com
+dslim/bert-base-NER,1371811,Julien Chaumond,julien@huggingface.co
+dslim/bert-base-NER,1371811,Patrick von Platen,patrick.v.platen@gmail.com
+dslim/bert-base-NER,1371811,system,system@huggingface.co
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,1311860,Joao Gante,joao@huggingface.co
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,1311860,Nils Reimers,info@nils-reimers.de
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,1311860,Omar Espejel,espejelomar@gmail.com
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,1311860,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,1311860,nreimers,info@nils-reimers.de
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,1311860,system,system@huggingface.co
+facebook/dinov2-small,1308940,Lysandre,lysandre@users.noreply.huggingface.co
+facebook/dinov2-small,1308940,Niels Rogge,niels.rogge1@gmail.com
+Salesforce/blip-image-captioning-large,1283255,Ran Xu,xurantju@users.noreply.huggingface.co
+Salesforce/blip-image-captioning-large,1283255,Younes Belkada,ybelkada@users.noreply.huggingface.co
+albert/albert-base-v2,1275757,Guillaume B,guillaume.becquin@gmail.com
+albert/albert-base-v2,1275757,Julien Chaumond,julien@huggingface.co
+albert/albert-base-v2,1275757,Lysandre,lysandre@huggingface.co
+albert/albert-base-v2,1275757,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+albert/albert-base-v2,1275757,Patrick von Platen,patrick.v.platen@gmail.com
+albert/albert-base-v2,1275757,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+albert/albert-base-v2,1275757,system,system@huggingface.co
+Qwen/Qwen3-4B,1258109,An Yang,yangapku@users.noreply.huggingface.co
+Qwen/Qwen3-4B,1258109,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-4B,1258109,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-4B,1258109,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen3-4B,1258109,jklj077,jklj077@users.noreply.huggingface.co
+stabilityai/sd-turbo,1254670,Hassan Zayour,hassanzay@users.noreply.huggingface.co
+stabilityai/sd-turbo,1254670,Josephine Parquet,jojopp@users.noreply.huggingface.co
+stabilityai/sd-turbo,1254670,Patrick von Platen,patrickvonplaten@users.noreply.huggingface.co
+stabilityai/sd-turbo,1254670,Robin Rombach,robin.rombach@lrz.uni-muenchen.de
+Qwen/Qwen2.5-14B-Instruct,1251772,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2.5-14B-Instruct,1251772,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-14B-Instruct,1251772,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen2.5-14B-Instruct,1251772,jklj077,jklj077@users.noreply.huggingface.co
+distilbert/distilroberta-base,1196848,Guillaume B,guillaume.becquin@gmail.com
+distilbert/distilroberta-base,1196848,Julien Chaumond,julien@huggingface.co
+distilbert/distilroberta-base,1196848,Lysandre,lysandre@users.noreply.huggingface.co
+distilbert/distilroberta-base,1196848,Patrick von Platen,patrick.v.platen@gmail.com
+distilbert/distilroberta-base,1196848,sgugger,sylvain.gugger@gmail.com
+distilbert/distilroberta-base,1196848,system,system@huggingface.co
+distilbert/distilbert-base-multilingual-cased,1188590,Julien Chaumond,julien-c@users.noreply.huggingface.co
+distilbert/distilbert-base-multilingual-cased,1188590,Lysandre,lysandre@users.noreply.huggingface.co
+distilbert/distilbert-base-multilingual-cased,1188590,Sylvain Gugger,sgugger@users.noreply.huggingface.co
+distilbert/distilbert-base-multilingual-cased,1188590,Thomas Wolf,thomwolf@users.noreply.github.com
+distilbert/distilbert-base-multilingual-cased,1188590,sgugger,sylvain.gugger@gmail.com
+distilbert/distilbert-base-multilingual-cased,1188590,system,system@huggingface.co
+Qwen/Qwen3-30B-A3B-Instruct-2507,1185142,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-30B-A3B-Instruct-2507,1185142,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen3-30B-A3B-Instruct-2507,1185142,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-30B-A3B-Instruct-2507,1185142,jklj077,jklj077@users.noreply.huggingface.co
+facebook/musicgen-medium,1178638,Alexandre Défossez,adefossez@users.noreply.huggingface.co
+facebook/musicgen-medium,1178638,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+facebook/musicgen-medium,1178638,Patrick von Platen,patrick.v.platen@gmail.com
+facebook/musicgen-medium,1178638,Sanchit Gandhi,sanchit-gandhi@users.noreply.huggingface.co
+facebook/musicgen-medium,1178638,Vaibhav Srivastav,reach-vb@users.noreply.huggingface.co
+OpenGVLab/InternVL2-2B,1176274,Zhe Chen,czczup@users.noreply.huggingface.co
+OpenGVLab/InternVL2-2B,1176274,zwgao,zwgao@users.noreply.huggingface.co
+Qwen/Qwen3-14B,1144537,An Yang,yangapku@users.noreply.huggingface.co
+Qwen/Qwen3-14B,1144537,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-14B,1144537,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-14B,1144537,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen3-14B,1144537,jklj077,jklj077@users.noreply.huggingface.co
+Qwen/Qwen2.5-0.5B,1138082,Junyang Lin,JustinLin610@users.noreply.huggingface.co
+Qwen/Qwen2.5-0.5B,1138082,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-0.5B,1138082,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen2.5-0.5B,1138082,jklj077,jklj077@users.noreply.huggingface.co
+HuggingFaceTB/SmolLM2-135M,1131176,Elie Bakouch,eliebak@users.noreply.huggingface.co
+HuggingFaceTB/SmolLM2-135M,1131176,Loubna Ben Allal,loubnabnl@users.noreply.huggingface.co
+sentence-transformers/all-roberta-large-v1,1122524,Nils Reimers,info@nils-reimers.de
+sentence-transformers/all-roberta-large-v1,1122524,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/all-roberta-large-v1,1122524,system,system@huggingface.co
+pysentimiento/robertuito-sentiment-analysis,1121577,Juan Manuel Pérez,finiteautomata@users.noreply.huggingface.co
+pysentimiento/robertuito-sentiment-analysis,1121577,finiteautomata,jmperez.85@gmail.com
+pysentimiento/robertuito-sentiment-analysis,1121577,system,system@huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Alvaro Bartolome,alvarobartt@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Lucain Pouget,Wauplin@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Lysandre,lysandre@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Matthias Reso,mreso@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Vaibhav Srivastav,reach-vb@users.noreply.huggingface.co
+meta-llama/Llama-3.1-8B,1097805,Varun Vontimitta,vontimitta@users.noreply.huggingface.co
+cross-encoder/ms-marco-MiniLM-L12-v2,1096006,Nils Reimers,info@nils-reimers.de
+cross-encoder/ms-marco-MiniLM-L12-v2,1096006,Patrick von Platen,patrick.v.platen@gmail.com
+cross-encoder/ms-marco-MiniLM-L12-v2,1096006,Tom Aarsen,Cubiegamedev@gmail.com
+cross-encoder/ms-marco-MiniLM-L12-v2,1096006,nreimers,rnils@web.de
+cross-encoder/ms-marco-MiniLM-L12-v2,1096006,system,system@huggingface.co
+tomh/toxigen_hatebert,1076353,Tom Hartvigsen,tomh@mit.edu
+HuggingFaceH4/zephyr-7b-beta,1073454,Clémentine Fourrier,clefourrier@users.noreply.huggingface.co
+HuggingFaceH4/zephyr-7b-beta,1073454,Edward Beeching,edbeeching@users.noreply.huggingface.co
+HuggingFaceH4/zephyr-7b-beta,1073454,Lewis Tunstall,lewtun@users.noreply.huggingface.co
+HuggingFaceH4/zephyr-7b-beta,1073454,Simon Brandeis,sbrandeis@users.noreply.huggingface.co
+Xuhui/ToxDect-roberta-large,1072781,Xuhui Zhou,zhouxuhui2018@gmail.com
+Xuhui/ToxDect-roberta-large,1072781,system,system@huggingface.co
+rizvandwiki/gender-classification,1066167,Rizvan Dwikifirdaus,rizvand21@gmail.com
+rizvandwiki/gender-classification,1066167,rizvandwiki,rizvandwiki@users.noreply.huggingface.co
+google/fnet-base,1058021,Guillaume Becquin,guillaume.becquin@gmail.com
+google/fnet-base,1058021,Gunjan Chhablani,chhablani.gunjan@gmail.com
+google/fnet-base,1058021,Lysandre,lysandre@users.noreply.huggingface.co
+google/fnet-base,1058021,Patrick von Platen,patrick.v.platen@gmail.com
+meta-llama/Llama-2-7b-chat-hf,1049153,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-chat-hf,1049153,Chris Marra,chrismarra@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-chat-hf,1049153,Geeta Chauhan,chauhang@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-chat-hf,1049153,Joao Gante,joaogante@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-chat-hf,1049153,Lucain Pouget,Wauplin@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-chat-hf,1049153,Matthew Carrigan,Rocketknight1@users.noreply.huggingface.co
+meta-llama/Llama-2-7b-chat-hf,1049153,Omar Sanseviero,osanseviero@gmail.com
+meta-llama/Llama-2-7b-chat-hf,1049153,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+microsoft/table-transformer-structure-recognition,1043019,Niels Rogge,niels.rogge1@gmail.com
+lucadiliello/BLEURT-20-D12,1038250,Luca Di Liello,luca.diliello@unitn.it
+yuvalkirstain/PickScore_v1,1036644,Yuval Kirstain,kirstain.yuval@gmail.com
+distil-whisper/distil-large-v3,1033058,Joshua,Xenova@users.noreply.huggingface.co
+distil-whisper/distil-large-v3,1033058,Sanchit Gandhi,sanchit-gandhi@users.noreply.huggingface.co
+cardiffnlp/twitter-xlm-roberta-base-sentiment,1027511,Asahi Ushio,asahi417@users.noreply.huggingface.co
+cardiffnlp/twitter-xlm-roberta-base-sentiment,1027511,Cardiff NLP,espinosa-ankel@cardiff.ac.uk
+cardiffnlp/twitter-xlm-roberta-base-sentiment,1027511,Jose Camacho Collados,Pedrada@users.noreply.huggingface.co
+cardiffnlp/twitter-xlm-roberta-base-sentiment,1027511,system,system@huggingface.co
+neuralmind/bert-base-portuguese-cased,1008255,Julien Chaumond,julien@huggingface.co
+neuralmind/bert-base-portuguese-cased,1008255,Patrick von Platen,patrick.v.platen@gmail.com
+neuralmind/bert-base-portuguese-cased,1008255,neuralmind,fabiosouza@neuralmind.ai
+neuralmind/bert-base-portuguese-cased,1008255,system,system@huggingface.co
+meta-llama/Meta-Llama-3-8B-Instruct,999692,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B-Instruct,999692,Omar Sanseviero,osanseviero@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B-Instruct,999692,Pedro Cuenca,pcuenq@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B-Instruct,999692,Philipp Schmid,philschmid@users.noreply.huggingface.co
+meta-llama/Meta-Llama-3-8B-Instruct,999692,Varun Vontimitta,vontimitta@users.noreply.huggingface.co
+sentence-transformers/paraphrase-mpnet-base-v2,981865,Joao Gante,joao@huggingface.co
+sentence-transformers/paraphrase-mpnet-base-v2,981865,Nils Reimers,info@nils-reimers.de
+sentence-transformers/paraphrase-mpnet-base-v2,981865,Tom Aarsen,tomaarsen@users.noreply.huggingface.co
+sentence-transformers/paraphrase-mpnet-base-v2,981865,nreimers,rnils@web.de
+sentence-transformers/paraphrase-mpnet-base-v2,981865,system,system@huggingface.co
+oliverguhr/fullstop-punctuation-multilang-large,965701,Oliver Guhr,oliver.guhr@posteo.de
+oliverguhr/fullstop-punctuation-multilang-large,965701,system,system@huggingface.co
+microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224,960242,Naoto Usuyama,naotous@users.noreply.huggingface.co
+microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224,960242,Sheng Zhang,shengz@users.noreply.huggingface.co
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,952721,Ross Wightman,ross@huggingface.co
+llava-hf/llava-1.5-7b-hf,947748,Niels Rogge,nielsr@users.noreply.huggingface.co
+llava-hf/llava-1.5-7b-hf,947748,Raushan Turganbay,RaushanTurganbay@users.noreply.huggingface.co
+llava-hf/llava-1.5-7b-hf,947748,Younes Belkada,ybelkada@users.noreply.huggingface.co
+intfloat/e5-large-v2,947662,Liang Wang,intfloat@users.noreply.huggingface.co
+intfloat/e5-base-v2,947595,Liang Wang,intfloat@users.noreply.huggingface.co
+nvidia/parakeet-tdt-0.6b-v2,945181,Nithin Rao Koluguri,nithinraok
+nvidia/parakeet-tdt-0.6b-v2,945181,nithinraok,nithinrao.koluguri@gmail.com
+google/flan-t5-base,940348,Arthur Zucker,ArthurZ@users.noreply.huggingface.co
+google/flan-t5-base,940348,Joao Gante,joaogante@users.noreply.huggingface.co
+google/flan-t5-base,940348,Niels Rogge,nielsr@users.noreply.huggingface.co
+google/flan-t5-base,940348,Younes Belkada,ybelkada@users.noreply.huggingface.co
+google/flan-t5-base,940348,ybelkada,younes@huggingface.co
+amazon/chronos-bolt-base,938511,Abdul Fatir Ansari,abdulfatir@users.noreply.huggingface.co
+amazon/chronos-bolt-base,938511,Oleksandr Shchur,shchuro@users.noreply.huggingface.co
+cross-encoder/ms-marco-MiniLM-L2-v2,923475,Nils Reimers,info@nils-reimers.de
+cross-encoder/ms-marco-MiniLM-L2-v2,923475,Patrick von Platen,patrick.v.platen@gmail.com
+cross-encoder/ms-marco-MiniLM-L2-v2,923475,Tom Aarsen,Cubiegamedev@gmail.com
+cross-encoder/ms-marco-MiniLM-L2-v2,923475,nreimers,rnils@web.de
+cross-encoder/ms-marco-MiniLM-L2-v2,923475,system,system@huggingface.co
+Qwen/Qwen3-1.7B,921391,An Yang,yangapku@users.noreply.huggingface.co
+Qwen/Qwen3-1.7B,921391,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-1.7B,921391,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-1.7B,921391,feihu.hf,feihu.hf@alibaba-inc.com
+Qwen/Qwen3-1.7B,921391,jklj077,jklj077@users.noreply.huggingface.co
+amazon/chronos-bolt-tiny,914905,Abdul Fatir Ansari,abdulfatir@users.noreply.huggingface.co
+amazon/chronos-bolt-tiny,914905,Oleksandr Shchur,shchuro@users.noreply.huggingface.co
+ZhengPeng7/BiRefNet,912406,Peng Zheng,ZhengPeng7@users.noreply.huggingface.co
+ZhengPeng7/BiRefNet,912406,ZhengPeng7,zhengpeng0108@gmail.com
+ZhengPeng7/BiRefNet,912406,root,zhengpeng0108@gmail.com
+ResembleAI/chatterbox,908114,Gianni Gabriel,gianni-resemble@users.noreply.huggingface.co
+ResembleAI/chatterbox,908114,Manmay Nakhashi,Manmay@users.noreply.huggingface.co
+ResembleAI/chatterbox,908114,Ollie McCarthy,ollieollie@users.noreply.huggingface.co
+ResembleAI/chatterbox,908114,Zihan Jin,Zihan428@users.noreply.huggingface.co
+Qwen/Qwen3-Next-80B-A3B-Instruct,901498,Bo Zheng,bzheng@users.noreply.huggingface.co
+Qwen/Qwen3-Next-80B-A3B-Instruct,901498,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen3-Next-80B-A3B-Instruct,901498,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen3-Next-80B-A3B-Instruct,901498,jklj077,jklj077@users.noreply.huggingface.co
+deepset/roberta-base-squad2,897041,Branden Chan,branden.chan@deepset.ai
+deepset/roberta-base-squad2,897041,Celik,tuanacelik95@gmail.com
+deepset/roberta-base-squad2,897041,Guillaume B,guillaume.becquin@gmail.com
+deepset/roberta-base-squad2,897041,Julian Risch,julian.risch@deepset.ai
+deepset/roberta-base-squad2,897041,Julien Chaumond,julien@huggingface.co
+deepset/roberta-base-squad2,897041,Malte Pietsch,malte.pietsch@deepset.ai
+deepset/roberta-base-squad2,897041,Mayank Jobanputra,notSoNLPnerd@users.noreply.huggingface.co
+deepset/roberta-base-squad2,897041,Michel Bartels,michel.bartels@deepset.ai
+deepset/roberta-base-squad2,897041,Patrick von Platen,patrick.v.platen@gmail.com
+deepset/roberta-base-squad2,897041,Sebastian,sjrlee@users.noreply.huggingface.co
+deepset/roberta-base-squad2,897041,Sebastian Husch Lee,sjrhuschlee@users.noreply.huggingface.co
+deepset/roberta-base-squad2,897041,Tuana,tuanacelik95@gmail.com
+deepset/roberta-base-squad2,897041,Tuana Celik,Tuana@users.noreply.huggingface.co
+deepset/roberta-base-squad2,897041,timomo,timo.moeller@deepset.ai
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,Binyuan Hui,huybery@users.noreply.huggingface.co
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,Fei Huang,hzhwcmhf@users.noreply.huggingface.co
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,JustinLin610,justinlin930319@hotmail.com
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,Yang Fan,clonefy@users.noreply.huggingface.co
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,cheng,littlebird13@users.noreply.huggingface.co
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,czy yente,cyente@users.noreply.huggingface.co
+Qwen/Qwen2.5-Coder-7B-Instruct,895351,feihu.hf,feihu.hf@alibaba-inc.com

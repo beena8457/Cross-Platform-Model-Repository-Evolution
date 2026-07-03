@@ -1,0 +1,12 @@
+metadata_category,total_category_changes_after_ignoring_initial,models_where_category_appeared,models_changed_after_initial,models_only_initial_added,models_category_not_available_NA,min_value,q1,median,q3,max_value,mean_value
+tags,88.0,114,47,67,34,0.0,0.0,0.0,1.0,6.0,0.7719298245614035
+license,54.0,132,29,103,16,0.0,0.0,0.0,0.0,4.0,0.4090909090909091
+other_metadata,51.0,53,24,29,95,0.0,0.0,0.0,2.0,5.0,0.9622641509433962
+Eval Results,35.0,18,12,6,130,0.0,0.0,1.0,2.0,11.0,1.9444444444444444
+datasets,34.0,47,16,31,101,0.0,0.0,0.0,1.0,7.0,0.723404255319149
+language,23.0,83,17,66,65,0.0,0.0,0.0,0.0,3.0,0.27710843373493976
+pipeline_tag,15.0,76,12,64,72,0.0,0.0,0.0,0.0,3.0,0.19736842105263158
+library_name,12.0,59,7,52,89,0.0,0.0,0.0,0.0,4.0,0.2033898305084746
+base_model,6.0,22,5,17,126,0.0,0.0,0.0,0.0,2.0,0.2727272727272727
+metrics,3.0,10,3,7,138,0.0,0.0,0.0,0.75,1.0,0.3
+new_version,0.0,6,0,6,142,0.0,0.0,0.0,0.0,0.0,0.0

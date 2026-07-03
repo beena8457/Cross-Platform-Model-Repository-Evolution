@@ -1,0 +1,8 @@
+input_csv: results/rq1_file_inventory/hf_file_category_counts_per_model.csv
+output_csv: data/rq2_commit_change_analysis/hf_file_commit_history_until_2025_11_30.csv
+failed_csv: results/rq2_commit_change_analysis/hf_file_commit_history_failures_until_2025_11_30.csv
+audit_csv: results/rq2_commit_change_analysis/hf_commit_collection_audit_until_2025_11_30.csv
+stats_vs_total_output_csv: results/rq2_commit_change_analysis/hf_category_commit_stats_vs_total_commits.csv
+descriptive_stats_output_csv: results/rq2_commit_change_analysis/hf_category_commit_descriptive_stats.csv
+max_workers: 2
+cutoff_date: '2025-11-30 23:59:59'

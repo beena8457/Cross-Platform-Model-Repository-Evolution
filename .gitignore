@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+venv/
+.venv/
+*.log
+# Large temporary repository clones
+tmp/
+temp/
+cloned_repos/
+cache/

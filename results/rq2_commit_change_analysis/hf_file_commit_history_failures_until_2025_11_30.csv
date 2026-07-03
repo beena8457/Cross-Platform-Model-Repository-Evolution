@@ -1,0 +1,4 @@
+model_id,error
+littlejohn-ai/bge-m3-spa-law-qa,"Cloning into 'C:\Users\beena\AppData\Local\Temp\hf_repo_hist_v85r18ge\littlejohn-ai__bge-m3-spa-law-qa'...
+remote: Your request to access model littlejohn-ai/bge-m3-spa-law-qa is awaiting a review from the repo authors.
+fatal: unable to access 'https://huggingface.co/littlejohn-ai/bge-m3-spa-law-qa/': The requested URL returned error: 403"

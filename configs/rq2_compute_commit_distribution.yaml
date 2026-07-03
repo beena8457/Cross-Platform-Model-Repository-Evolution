@@ -1,0 +1,4 @@
+input_csv: data/rq0_dataset_construction/selected_models_dataset.csv
+models_output_csv: data/rq2_commit_change_analysis/models_with_commit_counts.csv
+models_input_csv: data/rq2_commit_change_analysis/models_with_commit_counts.csv
+output_csv: results/rq2_commit_change_analysis/commit_distribution_summary.csv

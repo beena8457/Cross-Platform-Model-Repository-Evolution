@@ -1,0 +1,8 @@
+Type,Count,Min,Q1,Median,Q3,Max
+Source Code,15,2.78,3.65,4.17,8.09,40.0
+Configuration & Metadata,144,1.85,14.29,25.0,38.46,64.29
+Dependencies,2,2.7,5.6,8.49,11.39,14.29
+Documentation,146,3.7,33.59,50.0,72.02,100.0
+Environment Setup,2,2.78,3.05,3.32,3.58,3.85
+Model Weights & Checkpoints,144,0.91,9.88,16.67,27.33,75.0
+Other,147,1.56,9.09,12.5,20.0,75.0

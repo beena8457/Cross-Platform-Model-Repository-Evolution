@@ -1,0 +1,14 @@
+section_category,total_changes_after_ignoring_initial,models_where_category_appeared,models_changed_after_initial,models_only_initial_added,models_category_not_available_NA,min_value,q1,median,q3,max_value,mean_value
+Artifacts_Noise,334.0,96,68,28,52,0.0,0.0,2.0,4.0,43.0,3.4791666666666665
+Evaluation_Benchmarks,126.0,64,24,40,84,0.0,0.0,0.0,1.25,24.0,1.96875
+Usage_Inference,116.0,75,46,29,73,0.0,0.0,1.0,2.0,11.0,1.5466666666666666
+Model_Overview,108.0,65,39,26,83,0.0,0.0,1.0,2.0,9.0,1.6615384615384616
+Licensing_Citation_Authorship,103.0,75,44,31,73,0.0,0.0,1.0,1.0,10.0,1.3733333333333333
+Applications_Intended_Use,92.0,69,33,36,79,0.0,0.0,0.0,2.0,14.0,1.3333333333333333
+Resources_Community,70.0,37,22,15,111,0.0,0.0,1.0,2.0,14.0,1.8918918918918919
+Architecture_Technical_Details,54.0,39,24,15,109,0.0,0.0,1.0,1.0,7.0,1.3846153846153846
+Data_Datasets,50.0,29,13,16,119,0.0,0.0,0.0,2.0,16.0,1.7241379310344827
+Installation_Setup,38.0,33,12,21,115,0.0,0.0,0.0,1.0,7.0,1.1515151515151516
+Training,36.0,39,23,16,109,0.0,0.0,1.0,1.0,6.0,0.9230769230769231
+Examples_Demos,28.0,36,13,23,112,0.0,0.0,0.0,1.0,6.0,0.7777777777777778
+Limitations_Risks_Safety,10.0,22,6,16,126,0.0,0.0,0.0,0.75,3.0,0.45454545454545453

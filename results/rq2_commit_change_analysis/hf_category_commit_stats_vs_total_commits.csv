@@ -1,0 +1,601 @@
+model_id,category,unique_category_commits,original_repo_commits,percentage_of_original_repo_commits
+BAAI/bge-base-en-v1.5,Configuration & Metadata,3,13,23.08
+BAAI/bge-base-en-v1.5,Documentation & Model Cards,11,13,84.62
+BAAI/bge-base-en-v1.5,Model Weights & Checkpoints,4,13,30.77
+BAAI/bge-base-en-v1.5,Other,1,13,7.69
+BAAI/bge-large-en-v1.5,Configuration & Metadata,2,14,14.29
+BAAI/bge-large-en-v1.5,Documentation & Model Cards,11,14,78.57
+BAAI/bge-large-en-v1.5,Model Weights & Checkpoints,3,14,21.43
+BAAI/bge-large-en-v1.5,Other,1,14,7.14
+BAAI/bge-m3,Configuration & Metadata,5,39,12.82
+BAAI/bge-m3,Documentation & Model Cards,24,39,61.54
+BAAI/bge-m3,Model Weights & Checkpoints,2,39,5.13
+BAAI/bge-m3,Other,12,39,30.77
+BAAI/bge-reranker-v2-m3,Configuration & Metadata,3,15,20.0
+BAAI/bge-reranker-v2-m3,Documentation & Model Cards,8,15,53.33
+BAAI/bge-reranker-v2-m3,Model Weights & Checkpoints,1,15,6.67
+BAAI/bge-reranker-v2-m3,Other,6,15,40.0
+BAAI/bge-small-en-v1.5,Configuration & Metadata,3,14,21.43
+BAAI/bge-small-en-v1.5,Documentation & Model Cards,11,14,78.57
+BAAI/bge-small-en-v1.5,Model Weights & Checkpoints,3,14,21.43
+BAAI/bge-small-en-v1.5,Other,1,14,7.14
+Bingsu/adetailer,Documentation & Model Cards,15,31,48.39
+Bingsu/adetailer,Model Weights & Checkpoints,13,31,41.94
+Bingsu/adetailer,Other,1,31,3.23
+CIDAS/clipseg-rd64-refined,Configuration & Metadata,5,10,50.0
+CIDAS/clipseg-rd64-refined,Documentation & Model Cards,1,10,10.0
+CIDAS/clipseg-rd64-refined,Model Weights & Checkpoints,3,10,30.0
+CIDAS/clipseg-rd64-refined,Other,1,10,10.0
+Datadog/Toto-Open-Base-1.0,Configuration & Metadata,3,54,5.56
+Datadog/Toto-Open-Base-1.0,Documentation & Model Cards,39,54,72.22
+Datadog/Toto-Open-Base-1.0,Model Weights & Checkpoints,2,54,3.7
+Datadog/Toto-Open-Base-1.0,Other,8,54,14.81
+FacebookAI/roberta-base,Configuration & Metadata,16,30,53.33
+FacebookAI/roberta-base,Documentation & Model Cards,3,30,10.0
+FacebookAI/roberta-base,Model Weights & Checkpoints,5,30,16.67
+FacebookAI/roberta-base,Other,4,30,13.33
+FacebookAI/roberta-large,Configuration & Metadata,16,27,59.26
+FacebookAI/roberta-large,Documentation & Model Cards,1,27,3.7
+FacebookAI/roberta-large,Model Weights & Checkpoints,5,27,18.52
+FacebookAI/roberta-large,Other,3,27,11.11
+FacebookAI/xlm-roberta-base,Configuration & Metadata,6,17,35.29
+FacebookAI/xlm-roberta-base,Documentation & Model Cards,3,17,17.65
+FacebookAI/xlm-roberta-base,Model Weights & Checkpoints,5,17,29.41
+FacebookAI/xlm-roberta-base,Other,4,17,23.53
+FacebookAI/xlm-roberta-large,Configuration & Metadata,7,17,41.18
+FacebookAI/xlm-roberta-large,Documentation & Model Cards,2,17,11.76
+FacebookAI/xlm-roberta-large,Model Weights & Checkpoints,6,17,35.29
+FacebookAI/xlm-roberta-large,Other,6,17,35.29
+Intel/zoedepth-nyu-kitti,Configuration & Metadata,3,7,42.86
+Intel/zoedepth-nyu-kitti,Documentation & Model Cards,3,7,42.86
+Intel/zoedepth-nyu-kitti,Model Weights & Checkpoints,2,7,28.57
+Intel/zoedepth-nyu-kitti,Other,1,7,14.29
+MahmoodLab/TITAN,Code & Headers,2,5,40.0
+MahmoodLab/TITAN,Configuration & Metadata,1,5,20.0
+MahmoodLab/TITAN,Documentation & Model Cards,3,5,60.0
+MahmoodLab/TITAN,Model Weights & Checkpoints,1,5,20.0
+MahmoodLab/TITAN,Other,1,5,20.0
+MahmoudAshraf/mms-300m-1130-forced-aligner,Configuration & Metadata,3,15,20.0
+MahmoudAshraf/mms-300m-1130-forced-aligner,Documentation & Model Cards,12,15,80.0
+MahmoudAshraf/mms-300m-1130-forced-aligner,Model Weights & Checkpoints,1,15,6.67
+MahmoudAshraf/mms-300m-1130-forced-aligner,Other,1,15,6.67
+NovaSearch/stella_en_400M_v5,Code & Headers,2,21,9.52
+NovaSearch/stella_en_400M_v5,Configuration & Metadata,5,21,23.81
+NovaSearch/stella_en_400M_v5,Documentation & Model Cards,15,21,71.43
+NovaSearch/stella_en_400M_v5,Model Weights & Checkpoints,3,21,14.29
+NovaSearch/stella_en_400M_v5,Other,1,21,4.76
+OpenGVLab/InternVL2-2B,Code & Headers,24,110,21.82
+OpenGVLab/InternVL2-2B,Configuration & Metadata,6,110,5.45
+OpenGVLab/InternVL2-2B,Documentation & Model Cards,60,110,54.55
+OpenGVLab/InternVL2-2B,Model Weights & Checkpoints,1,110,0.91
+OpenGVLab/InternVL2-2B,Other,5,110,4.55
+Qwen/Qwen2-VL-2B-Instruct,Configuration & Metadata,2,17,11.76
+Qwen/Qwen2-VL-2B-Instruct,Documentation & Model Cards,12,17,70.59
+Qwen/Qwen2-VL-2B-Instruct,Model Weights & Checkpoints,2,17,11.76
+Qwen/Qwen2-VL-2B-Instruct,Other,2,17,11.76
+Qwen/Qwen2.5-0.5B,Configuration & Metadata,4,12,33.33
+Qwen/Qwen2.5-0.5B,Documentation & Model Cards,6,12,50.0
+Qwen/Qwen2.5-0.5B,Model Weights & Checkpoints,1,12,8.33
+Qwen/Qwen2.5-0.5B,Other,2,12,16.67
+Qwen/Qwen2.5-1.5B-Instruct,Configuration & Metadata,3,8,37.5
+Qwen/Qwen2.5-1.5B-Instruct,Documentation & Model Cards,4,8,50.0
+Qwen/Qwen2.5-1.5B-Instruct,Model Weights & Checkpoints,1,8,12.5
+Qwen/Qwen2.5-1.5B-Instruct,Other,2,8,25.0
+Qwen/Qwen2.5-14B-Instruct,Configuration & Metadata,4,10,40.0
+Qwen/Qwen2.5-14B-Instruct,Documentation & Model Cards,5,10,50.0
+Qwen/Qwen2.5-14B-Instruct,Model Weights & Checkpoints,1,10,10.0
+Qwen/Qwen2.5-14B-Instruct,Other,1,10,10.0
+Qwen/Qwen2.5-3B-Instruct,Configuration & Metadata,3,10,30.0
+Qwen/Qwen2.5-3B-Instruct,Documentation & Model Cards,5,10,50.0
+Qwen/Qwen2.5-3B-Instruct,Model Weights & Checkpoints,1,10,10.0
+Qwen/Qwen2.5-3B-Instruct,Other,2,10,20.0
+Qwen/Qwen2.5-7B,Configuration & Metadata,4,11,36.36
+Qwen/Qwen2.5-7B,Documentation & Model Cards,5,11,45.45
+Qwen/Qwen2.5-7B,Model Weights & Checkpoints,1,11,9.09
+Qwen/Qwen2.5-7B,Other,2,11,18.18
+Qwen/Qwen2.5-7B-Instruct,Configuration & Metadata,5,13,38.46
+Qwen/Qwen2.5-7B-Instruct,Documentation & Model Cards,7,13,53.85
+Qwen/Qwen2.5-7B-Instruct,Model Weights & Checkpoints,1,13,7.69
+Qwen/Qwen2.5-7B-Instruct,Other,2,13,15.38
+Qwen/Qwen2.5-Coder-7B-Instruct,Configuration & Metadata,6,20,30.0
+Qwen/Qwen2.5-Coder-7B-Instruct,Documentation & Model Cards,12,20,60.0
+Qwen/Qwen2.5-Coder-7B-Instruct,Model Weights & Checkpoints,1,20,5.0
+Qwen/Qwen2.5-Coder-7B-Instruct,Other,2,20,10.0
+Qwen/Qwen2.5-VL-3B-Instruct,Configuration & Metadata,5,13,38.46
+Qwen/Qwen2.5-VL-3B-Instruct,Documentation & Model Cards,6,13,46.15
+Qwen/Qwen2.5-VL-3B-Instruct,Model Weights & Checkpoints,1,13,7.69
+Qwen/Qwen2.5-VL-3B-Instruct,Other,2,13,15.38
+Qwen/Qwen2.5-VL-7B-Instruct,Configuration & Metadata,5,12,41.67
+Qwen/Qwen2.5-VL-7B-Instruct,Documentation & Model Cards,5,12,41.67
+Qwen/Qwen2.5-VL-7B-Instruct,Model Weights & Checkpoints,1,12,8.33
+Qwen/Qwen2.5-VL-7B-Instruct,Other,1,12,8.33
+Qwen/Qwen3-0.6B,Configuration & Metadata,4,24,16.67
+Qwen/Qwen3-0.6B,Documentation & Model Cards,15,24,62.5
+Qwen/Qwen3-0.6B,Model Weights & Checkpoints,1,24,4.17
+Qwen/Qwen3-0.6B,Other,3,24,12.5
+Qwen/Qwen3-1.7B,Configuration & Metadata,2,18,11.11
+Qwen/Qwen3-1.7B,Documentation & Model Cards,14,18,77.78
+Qwen/Qwen3-1.7B,Model Weights & Checkpoints,1,18,5.56
+Qwen/Qwen3-1.7B,Other,3,18,16.67
+Qwen/Qwen3-14B,Configuration & Metadata,2,22,9.09
+Qwen/Qwen3-14B,Documentation & Model Cards,15,22,68.18
+Qwen/Qwen3-14B,Model Weights & Checkpoints,1,22,4.55
+Qwen/Qwen3-14B,Other,2,22,9.09
+Qwen/Qwen3-30B-A3B-Instruct-2507,Configuration & Metadata,7,21,33.33
+Qwen/Qwen3-30B-A3B-Instruct-2507,Model Weights & Checkpoints,1,21,4.76
+Qwen/Qwen3-30B-A3B-Instruct-2507,Other,2,21,9.52
+Qwen/Qwen3-32B,Configuration & Metadata,2,19,10.53
+Qwen/Qwen3-32B,Documentation & Model Cards,15,19,78.95
+Qwen/Qwen3-32B,Model Weights & Checkpoints,1,19,5.26
+Qwen/Qwen3-32B,Other,2,19,10.53
+Qwen/Qwen3-4B,Configuration & Metadata,2,19,10.53
+Qwen/Qwen3-4B,Documentation & Model Cards,15,19,78.95
+Qwen/Qwen3-4B,Model Weights & Checkpoints,1,19,5.26
+Qwen/Qwen3-4B,Other,3,19,15.79
+Qwen/Qwen3-4B-Instruct-2507,Configuration & Metadata,2,4,50.0
+Qwen/Qwen3-4B-Instruct-2507,Documentation & Model Cards,3,4,75.0
+Qwen/Qwen3-4B-Instruct-2507,Model Weights & Checkpoints,1,4,25.0
+Qwen/Qwen3-4B-Instruct-2507,Other,2,4,50.0
+Qwen/Qwen3-8B,Configuration & Metadata,2,18,11.11
+Qwen/Qwen3-8B,Documentation & Model Cards,14,18,77.78
+Qwen/Qwen3-8B,Model Weights & Checkpoints,1,18,5.56
+Qwen/Qwen3-8B,Other,3,18,16.67
+Qwen/Qwen3-Embedding-0.6B,Configuration & Metadata,3,13,23.08
+Qwen/Qwen3-Embedding-0.6B,Documentation & Model Cards,10,13,76.92
+Qwen/Qwen3-Embedding-0.6B,Model Weights & Checkpoints,2,13,15.38
+Qwen/Qwen3-Embedding-0.6B,Other,2,13,15.38
+ResembleAI/chatterbox,Configuration & Metadata,3,22,13.64
+ResembleAI/chatterbox,Documentation & Model Cards,7,22,31.82
+ResembleAI/chatterbox,Model Weights & Checkpoints,12,22,54.55
+ResembleAI/chatterbox,Other,1,22,4.55
+Salesforce/blip-image-captioning-base,Configuration & Metadata,8,24,33.33
+Salesforce/blip-image-captioning-base,Documentation & Model Cards,13,24,54.17
+Salesforce/blip-image-captioning-base,Model Weights & Checkpoints,3,24,12.5
+Salesforce/blip-image-captioning-base,Other,1,24,4.17
+Salesforce/blip-image-captioning-large,Configuration & Metadata,6,17,35.29
+Salesforce/blip-image-captioning-large,Documentation & Model Cards,8,17,47.06
+Salesforce/blip-image-captioning-large,Model Weights & Checkpoints,3,17,17.65
+Salesforce/blip-image-captioning-large,Other,1,17,5.88
+Salesforce/moirai-2.0-R-small,Configuration & Metadata,1,4,25.0
+Salesforce/moirai-2.0-R-small,Documentation & Model Cards,3,4,75.0
+Salesforce/moirai-2.0-R-small,Model Weights & Checkpoints,1,4,25.0
+Salesforce/moirai-2.0-R-small,Other,1,4,25.0
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,Configuration & Metadata,3,16,18.75
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,Documentation & Model Cards,7,16,43.75
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,Model Weights & Checkpoints,1,16,6.25
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,Other,2,16,12.5
+Xuhui/ToxDect-roberta-large,Configuration & Metadata,2,5,40.0
+Xuhui/ToxDect-roberta-large,Documentation & Model Cards,2,5,40.0
+Xuhui/ToxDect-roberta-large,Model Weights & Checkpoints,1,5,20.0
+Xuhui/ToxDect-roberta-large,Other,1,5,20.0
+ZhengPeng7/BiRefNet,Code & Headers,3,74,4.05
+ZhengPeng7/BiRefNet,Configuration & Metadata,13,74,17.57
+ZhengPeng7/BiRefNet,Dependencies,2,74,2.7
+ZhengPeng7/BiRefNet,Documentation & Model Cards,32,74,43.24
+ZhengPeng7/BiRefNet,Model Weights & Checkpoints,4,74,5.41
+ZhengPeng7/BiRefNet,Other,2,74,2.7
+albert/albert-base-v2,Configuration & Metadata,6,22,27.27
+albert/albert-base-v2,Documentation & Model Cards,4,22,18.18
+albert/albert-base-v2,Model Weights & Checkpoints,5,22,22.73
+albert/albert-base-v2,Other,5,22,22.73
+amazon/chronos-bolt-base,Configuration & Metadata,1,8,12.5
+amazon/chronos-bolt-base,Documentation & Model Cards,8,8,100.0
+amazon/chronos-bolt-base,Model Weights & Checkpoints,1,8,12.5
+amazon/chronos-bolt-base,Other,1,8,12.5
+amazon/chronos-bolt-small,Configuration & Metadata,1,8,12.5
+amazon/chronos-bolt-small,Documentation & Model Cards,8,8,100.0
+amazon/chronos-bolt-small,Model Weights & Checkpoints,1,8,12.5
+amazon/chronos-bolt-small,Other,1,8,12.5
+amazon/chronos-bolt-tiny,Configuration & Metadata,1,8,12.5
+amazon/chronos-bolt-tiny,Documentation & Model Cards,8,8,100.0
+amazon/chronos-bolt-tiny,Model Weights & Checkpoints,1,8,12.5
+amazon/chronos-bolt-tiny,Other,1,8,12.5
+amazon/chronos-t5-base,Configuration & Metadata,1,10,10.0
+amazon/chronos-t5-base,Documentation & Model Cards,8,10,80.0
+amazon/chronos-t5-base,Model Weights & Checkpoints,1,10,10.0
+amazon/chronos-t5-base,Other,1,10,10.0
+amazon/chronos-t5-small,Configuration & Metadata,1,10,10.0
+amazon/chronos-t5-small,Documentation & Model Cards,8,10,80.0
+amazon/chronos-t5-small,Model Weights & Checkpoints,1,10,10.0
+amazon/chronos-t5-small,Other,1,10,10.0
+answerdotai/answerai-colbert-small-v1,Configuration & Metadata,5,29,17.24
+answerdotai/answerai-colbert-small-v1,Documentation & Model Cards,7,29,24.14
+answerdotai/answerai-colbert-small-v1,Model Weights & Checkpoints,3,29,10.34
+answerdotai/answerai-colbert-small-v1,Other,3,29,10.34
+apple/mobilevit-small,Configuration & Metadata,3,8,37.5
+apple/mobilevit-small,Documentation & Model Cards,1,8,12.5
+apple/mobilevit-small,Model Weights & Checkpoints,4,8,50.0
+apple/mobilevit-small,Other,3,8,37.5
+autogluon/chronos-bolt-base,Configuration & Metadata,1,7,14.29
+autogluon/chronos-bolt-base,Documentation & Model Cards,7,7,100.0
+autogluon/chronos-bolt-base,Model Weights & Checkpoints,1,7,14.29
+autogluon/chronos-bolt-base,Other,1,7,14.29
+autogluon/chronos-bolt-small,Configuration & Metadata,1,7,14.29
+autogluon/chronos-bolt-small,Documentation & Model Cards,7,7,100.0
+autogluon/chronos-bolt-small,Model Weights & Checkpoints,1,7,14.29
+autogluon/chronos-bolt-small,Other,1,7,14.29
+bigscience/bloomz-560m,Configuration & Metadata,3,13,23.08
+bigscience/bloomz-560m,Documentation & Model Cards,1,13,7.69
+bigscience/bloomz-560m,Model Weights & Checkpoints,2,13,15.38
+bigscience/bloomz-560m,Other,3,13,23.08
+black-forest-labs/FLUX.1-dev,Configuration & Metadata,1,11,9.09
+black-forest-labs/FLUX.1-dev,Documentation & Model Cards,9,11,81.82
+black-forest-labs/FLUX.1-dev,Model Weights & Checkpoints,4,11,36.36
+black-forest-labs/FLUX.1-dev,Other,2,11,18.18
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Configuration & Metadata,4,25,16.0
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Documentation & Model Cards,11,25,44.0
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Model Weights & Checkpoints,4,25,16.0
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,Other,3,25,12.0
+cardiffnlp/twitter-roberta-base-sentiment-latest,Configuration & Metadata,3,16,18.75
+cardiffnlp/twitter-roberta-base-sentiment-latest,Documentation & Model Cards,12,16,75.0
+cardiffnlp/twitter-roberta-base-sentiment-latest,Model Weights & Checkpoints,1,16,6.25
+cardiffnlp/twitter-roberta-base-sentiment-latest,Other,1,16,6.25
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Configuration & Metadata,3,22,13.64
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Documentation & Model Cards,17,22,77.27
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Model Weights & Checkpoints,1,22,4.55
+cardiffnlp/twitter-xlm-roberta-base-sentiment,Other,2,22,9.09
+colbert-ir/colbertv2.0,Configuration & Metadata,1,6,16.67
+colbert-ir/colbertv2.0,Documentation & Model Cards,2,6,33.33
+colbert-ir/colbertv2.0,Model Weights & Checkpoints,3,6,50.0
+colbert-ir/colbertv2.0,Other,2,6,33.33
+coqui/XTTS-v2,Configuration & Metadata,7,42,16.67
+coqui/XTTS-v2,Documentation & Model Cards,18,42,42.86
+coqui/XTTS-v2,Model Weights & Checkpoints,12,42,28.57
+coqui/XTTS-v2,Other,8,42,19.05
+cross-encoder/ms-marco-MiniLM-L12-v2,Configuration & Metadata,7,25,28.0
+cross-encoder/ms-marco-MiniLM-L12-v2,Documentation & Model Cards,9,25,36.0
+cross-encoder/ms-marco-MiniLM-L12-v2,Model Weights & Checkpoints,14,25,56.0
+cross-encoder/ms-marco-MiniLM-L12-v2,Other,3,25,12.0
+cross-encoder/ms-marco-MiniLM-L2-v2,Configuration & Metadata,7,24,29.17
+cross-encoder/ms-marco-MiniLM-L2-v2,Documentation & Model Cards,8,24,33.33
+cross-encoder/ms-marco-MiniLM-L2-v2,Model Weights & Checkpoints,14,24,58.33
+cross-encoder/ms-marco-MiniLM-L2-v2,Other,3,24,12.5
+cross-encoder/ms-marco-MiniLM-L6-v2,Configuration & Metadata,7,25,28.0
+cross-encoder/ms-marco-MiniLM-L6-v2,Documentation & Model Cards,9,25,36.0
+cross-encoder/ms-marco-MiniLM-L6-v2,Model Weights & Checkpoints,14,25,56.0
+cross-encoder/ms-marco-MiniLM-L6-v2,Other,3,25,12.0
+dandelin/vilt-b32-mlm,Configuration & Metadata,4,8,50.0
+dandelin/vilt-b32-mlm,Documentation & Model Cards,3,8,37.5
+dandelin/vilt-b32-mlm,Model Weights & Checkpoints,1,8,12.5
+dandelin/vilt-b32-mlm,Other,1,8,12.5
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,Configuration & Metadata,5,12,41.67
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,Documentation & Model Cards,6,12,50.0
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,Model Weights & Checkpoints,1,12,8.33
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,Other,2,12,16.67
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,Configuration & Metadata,5,12,41.67
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,Documentation & Model Cards,6,12,50.0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,Model Weights & Checkpoints,1,12,8.33
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,Other,2,12,16.67
+emilyalsentzer/Bio_ClinicalBERT,Configuration & Metadata,5,19,26.32
+emilyalsentzer/Bio_ClinicalBERT,Documentation & Model Cards,4,19,21.05
+emilyalsentzer/Bio_ClinicalBERT,Model Weights & Checkpoints,6,19,31.58
+emilyalsentzer/Bio_ClinicalBERT,Other,4,19,21.05
+facebook/bart-base,Configuration & Metadata,10,19,52.63
+facebook/bart-base,Documentation & Model Cards,3,19,15.79
+facebook/bart-base,Model Weights & Checkpoints,5,19,26.32
+facebook/bart-base,Other,3,19,15.79
+facebook/bart-large-cnn,Configuration & Metadata,17,32,53.12
+facebook/bart-large-cnn,Documentation & Model Cards,8,32,25.0
+facebook/bart-large-cnn,Model Weights & Checkpoints,4,32,12.5
+facebook/bart-large-cnn,Other,4,32,12.5
+facebook/bart-large-mnli,Configuration & Metadata,8,15,53.33
+facebook/bart-large-mnli,Documentation & Model Cards,3,15,20.0
+facebook/bart-large-mnli,Model Weights & Checkpoints,3,15,20.0
+facebook/bart-large-mnli,Other,4,15,26.67
+facebook/contriever,Configuration & Metadata,2,5,40.0
+facebook/contriever,Documentation & Model Cards,2,5,40.0
+facebook/contriever,Model Weights & Checkpoints,1,5,20.0
+facebook/contriever,Other,1,5,20.0
+facebook/dinov2-base,Configuration & Metadata,2,12,16.67
+facebook/dinov2-base,Documentation & Model Cards,6,12,50.0
+facebook/dinov2-base,Model Weights & Checkpoints,2,12,16.67
+facebook/dinov2-base,Other,1,12,8.33
+facebook/dinov2-small,Configuration & Metadata,2,7,28.57
+facebook/dinov2-small,Documentation & Model Cards,3,7,42.86
+facebook/dinov2-small,Model Weights & Checkpoints,2,7,28.57
+facebook/dinov2-small,Other,1,7,14.29
+facebook/encodec_24khz,Configuration & Metadata,3,8,37.5
+facebook/encodec_24khz,Documentation & Model Cards,4,8,50.0
+facebook/encodec_24khz,Model Weights & Checkpoints,3,8,37.5
+facebook/encodec_24khz,Other,1,8,12.5
+facebook/musicgen-medium,Configuration & Metadata,2,17,11.76
+facebook/musicgen-medium,Documentation & Model Cards,14,17,82.35
+facebook/musicgen-medium,Model Weights & Checkpoints,2,17,11.76
+facebook/musicgen-medium,Other,2,17,11.76
+facebook/opt-125m,Configuration & Metadata,15,32,46.88
+facebook/opt-125m,Documentation & Model Cards,11,32,34.38
+facebook/opt-125m,Model Weights & Checkpoints,11,32,34.38
+facebook/opt-125m,Other,1,32,3.12
+facebook/wav2vec2-base,Configuration & Metadata,13,21,61.9
+facebook/wav2vec2-base,Documentation & Model Cards,4,21,19.05
+facebook/wav2vec2-base,Model Weights & Checkpoints,4,21,19.05
+facebook/wav2vec2-base,Other,2,21,9.52
+facebook/wav2vec2-base-960h,Configuration & Metadata,7,37,18.92
+facebook/wav2vec2-base-960h,Documentation & Model Cards,27,37,72.97
+facebook/wav2vec2-base-960h,Model Weights & Checkpoints,4,37,10.81
+facebook/wav2vec2-base-960h,Other,3,37,8.11
+google-bert/bert-base-chinese,Configuration & Metadata,7,20,35.0
+google-bert/bert-base-chinese,Documentation & Model Cards,4,20,20.0
+google-bert/bert-base-chinese,Model Weights & Checkpoints,4,20,20.0
+google-bert/bert-base-chinese,Other,3,20,15.0
+google-bert/bert-base-multilingual-cased,Configuration & Metadata,7,21,33.33
+google-bert/bert-base-multilingual-cased,Documentation & Model Cards,2,21,9.52
+google-bert/bert-base-multilingual-cased,Model Weights & Checkpoints,5,21,23.81
+google-bert/bert-base-multilingual-cased,Other,6,21,28.57
+google-bert/bert-base-multilingual-uncased,Configuration & Metadata,7,19,36.84
+google-bert/bert-base-multilingual-uncased,Documentation & Model Cards,2,19,10.53
+google-bert/bert-base-multilingual-uncased,Model Weights & Checkpoints,4,19,21.05
+google-bert/bert-base-multilingual-uncased,Other,5,19,26.32
+google-bert/bert-base-uncased,Configuration & Metadata,9,26,34.62
+google-bert/bert-base-uncased,Documentation & Model Cards,4,26,15.38
+google-bert/bert-base-uncased,Model Weights & Checkpoints,7,26,26.92
+google-bert/bert-base-uncased,Other,7,26,26.92
+google-t5/t5-3b,Configuration & Metadata,6,18,33.33
+google-t5/t5-3b,Documentation & Model Cards,5,18,27.78
+google-t5/t5-3b,Model Weights & Checkpoints,3,18,16.67
+google-t5/t5-3b,Other,3,18,16.67
+google-t5/t5-base,Configuration & Metadata,8,26,30.77
+google-t5/t5-base,Documentation & Model Cards,6,26,23.08
+google-t5/t5-base,Model Weights & Checkpoints,4,26,15.38
+google-t5/t5-base,Other,7,26,26.92
+google-t5/t5-small,Configuration & Metadata,11,32,34.38
+google-t5/t5-small,Documentation & Model Cards,5,32,15.62
+google-t5/t5-small,Model Weights & Checkpoints,5,32,15.62
+google-t5/t5-small,Other,7,32,21.88
+google/flan-t5-base,Configuration & Metadata,5,18,27.78
+google/flan-t5-base,Documentation & Model Cards,9,18,50.0
+google/flan-t5-base,Model Weights & Checkpoints,4,18,22.22
+google/flan-t5-base,Other,2,18,11.11
+google/flan-t5-large,Configuration & Metadata,6,36,16.67
+google/flan-t5-large,Documentation & Model Cards,24,36,66.67
+google/flan-t5-large,Model Weights & Checkpoints,4,36,11.11
+google/flan-t5-large,Other,2,36,5.56
+google/fnet-base,Configuration & Metadata,10,46,21.74
+google/fnet-base,Documentation & Model Cards,34,46,73.91
+google/fnet-base,Model Weights & Checkpoints,1,46,2.17
+google/fnet-base,Other,3,46,6.52
+google/siglip-so400m-patch14-384,Configuration & Metadata,3,7,42.86
+google/siglip-so400m-patch14-384,Documentation & Model Cards,3,7,42.86
+google/siglip-so400m-patch14-384,Model Weights & Checkpoints,1,7,14.29
+google/siglip-so400m-patch14-384,Other,2,7,28.57
+google/vit-base-patch16-224,Configuration & Metadata,5,20,25.0
+google/vit-base-patch16-224,Documentation & Model Cards,12,20,60.0
+google/vit-base-patch16-224,Model Weights & Checkpoints,6,20,30.0
+google/vit-base-patch16-224,Other,2,20,10.0
+google/vit-base-patch16-224-in21k,Configuration & Metadata,5,19,26.32
+google/vit-base-patch16-224-in21k,Documentation & Model Cards,12,19,63.16
+google/vit-base-patch16-224-in21k,Model Weights & Checkpoints,5,19,26.32
+google/vit-base-patch16-224-in21k,Other,2,19,10.53
+hexgrad/Kokoro-82M,Configuration & Metadata,2,108,1.85
+hexgrad/Kokoro-82M,Documentation & Model Cards,65,108,60.19
+hexgrad/Kokoro-82M,Model Weights & Checkpoints,15,108,13.89
+hexgrad/Kokoro-82M,Other,7,108,6.48
+hustvl/vitmatte-small-composition-1k,Configuration & Metadata,2,6,33.33
+hustvl/vitmatte-small-composition-1k,Documentation & Model Cards,2,6,33.33
+hustvl/vitmatte-small-composition-1k,Model Weights & Checkpoints,2,6,33.33
+hustvl/vitmatte-small-composition-1k,Other,1,6,16.67
+intfloat/e5-base-v2,Configuration & Metadata,5,14,35.71
+intfloat/e5-base-v2,Documentation & Model Cards,6,14,42.86
+intfloat/e5-base-v2,Model Weights & Checkpoints,7,14,50.0
+intfloat/e5-base-v2,Other,1,14,7.14
+intfloat/e5-large-v2,Code & Headers,1,15,6.67
+intfloat/e5-large-v2,Configuration & Metadata,4,15,26.67
+intfloat/e5-large-v2,Documentation & Model Cards,6,15,40.0
+intfloat/e5-large-v2,Model Weights & Checkpoints,7,15,46.67
+intfloat/e5-large-v2,Other,1,15,6.67
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Code & Headers,1,36,2.78
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Configuration & Metadata,6,36,16.67
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Documentation & Model Cards,32,36,88.89
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Environment Setup,1,36,2.78
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Model Weights & Checkpoints,7,36,19.44
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Other,3,36,8.33
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Code & Headers,1,26,3.85
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Configuration & Metadata,3,26,11.54
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Documentation & Model Cards,23,26,88.46
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Environment Setup,1,26,3.85
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Model Weights & Checkpoints,3,26,11.54
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,Other,3,26,11.54
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Configuration & Metadata,6,12,50.0
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Documentation & Model Cards,6,12,50.0
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Model Weights & Checkpoints,3,12,25.0
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Other,3,12,25.0
+llava-hf/llava-1.5-7b-hf,Configuration & Metadata,22,46,47.83
+llava-hf/llava-1.5-7b-hf,Documentation & Model Cards,23,46,50.0
+llava-hf/llava-1.5-7b-hf,Model Weights & Checkpoints,1,46,2.17
+llava-hf/llava-1.5-7b-hf,Other,3,46,6.52
+lpiccinelli/unidepth-v2-vitl14,Configuration & Metadata,4,7,57.14
+lpiccinelli/unidepth-v2-vitl14,Documentation & Model Cards,2,7,28.57
+lpiccinelli/unidepth-v2-vitl14,Model Weights & Checkpoints,4,7,57.14
+lpiccinelli/unidepth-v2-vitl14,Other,1,7,14.29
+lucadiliello/BLEURT-20-D12,Configuration & Metadata,3,5,60.0
+lucadiliello/BLEURT-20-D12,Documentation & Model Cards,1,5,20.0
+lucadiliello/BLEURT-20-D12,Model Weights & Checkpoints,1,5,20.0
+lucadiliello/BLEURT-20-D12,Other,2,5,40.0
+microsoft/TRELLIS-image-large,Configuration & Metadata,3,7,42.86
+microsoft/TRELLIS-image-large,Documentation & Model Cards,4,7,57.14
+microsoft/TRELLIS-image-large,Model Weights & Checkpoints,1,7,14.29
+microsoft/TRELLIS-image-large,Other,1,7,14.29
+microsoft/deberta-large-mnli,Configuration & Metadata,6,16,37.5
+microsoft/deberta-large-mnli,Documentation & Model Cards,11,16,68.75
+microsoft/deberta-large-mnli,Model Weights & Checkpoints,1,16,6.25
+microsoft/deberta-large-mnli,Other,1,16,6.25
+microsoft/deberta-v3-base,Configuration & Metadata,1,18,5.56
+microsoft/deberta-v3-base,Documentation & Model Cards,14,18,77.78
+microsoft/deberta-v3-base,Model Weights & Checkpoints,4,18,22.22
+microsoft/deberta-v3-base,Other,3,18,16.67
+microsoft/table-transformer-detection,Configuration & Metadata,2,10,20.0
+microsoft/table-transformer-detection,Documentation & Model Cards,6,10,60.0
+microsoft/table-transformer-detection,Model Weights & Checkpoints,2,10,20.0
+microsoft/table-transformer-detection,Other,2,10,20.0
+microsoft/table-transformer-structure-recognition,Configuration & Metadata,2,8,25.0
+microsoft/table-transformer-structure-recognition,Documentation & Model Cards,4,8,50.0
+microsoft/table-transformer-structure-recognition,Model Weights & Checkpoints,2,8,25.0
+microsoft/table-transformer-structure-recognition,Other,2,8,25.0
+neuralmind/bert-base-portuguese-cased,Configuration & Metadata,7,13,53.85
+neuralmind/bert-base-portuguese-cased,Documentation & Model Cards,1,13,7.69
+neuralmind/bert-base-portuguese-cased,Model Weights & Checkpoints,3,13,23.08
+neuralmind/bert-base-portuguese-cased,Other,2,13,15.38
+nvidia/bigvgan_v2_22khz_80band_256x,Code & Headers,4,13,30.77
+nvidia/bigvgan_v2_22khz_80band_256x,Configuration & Metadata,1,13,7.69
+nvidia/bigvgan_v2_22khz_80band_256x,Documentation & Model Cards,9,13,69.23
+nvidia/bigvgan_v2_22khz_80band_256x,Model Weights & Checkpoints,2,13,15.38
+nvidia/bigvgan_v2_22khz_80band_256x,Other,3,13,23.08
+nvidia/parakeet-tdt-0.6b-v2,Documentation & Model Cards,12,15,80.0
+nvidia/parakeet-tdt-0.6b-v2,Other,2,15,13.33
+oliverguhr/fullstop-punctuation-multilang-large,Configuration & Metadata,3,26,11.54
+oliverguhr/fullstop-punctuation-multilang-large,Documentation & Model Cards,19,26,73.08
+oliverguhr/fullstop-punctuation-multilang-large,Model Weights & Checkpoints,4,26,15.38
+oliverguhr/fullstop-punctuation-multilang-large,Other,5,26,19.23
+omni-research/Tarsier2-Recap-7b,Configuration & Metadata,1,7,14.29
+omni-research/Tarsier2-Recap-7b,Documentation & Model Cards,5,7,71.43
+omni-research/Tarsier2-Recap-7b,Model Weights & Checkpoints,1,7,14.29
+omni-research/Tarsier2-Recap-7b,Other,2,7,28.57
+openai-community/gpt2,Configuration & Metadata,11,26,42.31
+openai-community/gpt2,Documentation & Model Cards,2,26,7.69
+openai-community/gpt2,Model Weights & Checkpoints,9,26,34.62
+openai-community/gpt2,Other,4,26,15.38
+openai/clip-vit-base-patch16,Configuration & Metadata,5,11,45.45
+openai/clip-vit-base-patch16,Documentation & Model Cards,4,11,36.36
+openai/clip-vit-base-patch16,Model Weights & Checkpoints,2,11,18.18
+openai/clip-vit-base-patch16,Other,1,11,9.09
+openai/clip-vit-base-patch32,Configuration & Metadata,6,15,40.0
+openai/clip-vit-base-patch32,Documentation & Model Cards,8,15,53.33
+openai/clip-vit-base-patch32,Model Weights & Checkpoints,3,15,20.0
+openai/clip-vit-base-patch32,Other,1,15,6.67
+openai/clip-vit-large-patch14,Configuration & Metadata,6,12,50.0
+openai/clip-vit-large-patch14,Documentation & Model Cards,4,12,33.33
+openai/clip-vit-large-patch14,Model Weights & Checkpoints,2,12,16.67
+openai/clip-vit-large-patch14,Other,2,12,16.67
+openai/gpt-oss-120b,Configuration & Metadata,2,17,11.76
+openai/gpt-oss-120b,Documentation & Model Cards,9,17,52.94
+openai/gpt-oss-120b,Model Weights & Checkpoints,1,17,5.88
+openai/gpt-oss-120b,Other,5,17,29.41
+openai/gpt-oss-20b,Configuration & Metadata,2,16,12.5
+openai/gpt-oss-20b,Documentation & Model Cards,7,16,43.75
+openai/gpt-oss-20b,Model Weights & Checkpoints,1,16,6.25
+openai/gpt-oss-20b,Other,5,16,31.25
+openai/whisper-large-v3,Configuration & Metadata,13,21,61.9
+openai/whisper-large-v3,Documentation & Model Cards,7,21,33.33
+openai/whisper-large-v3,Model Weights & Checkpoints,2,21,9.52
+openai/whisper-large-v3,Other,1,21,4.76
+openai/whisper-large-v3-turbo,Configuration & Metadata,6,14,42.86
+openai/whisper-large-v3-turbo,Documentation & Model Cards,9,14,64.29
+openai/whisper-large-v3-turbo,Model Weights & Checkpoints,2,14,14.29
+openai/whisper-large-v3-turbo,Other,1,14,7.14
+openai/whisper-small,Configuration & Metadata,42,67,62.69
+openai/whisper-small,Documentation & Model Cards,11,67,16.42
+openai/whisper-small,Model Weights & Checkpoints,5,67,7.46
+openai/whisper-small,Other,2,67,2.99
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Configuration & Metadata,3,17,17.65
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Documentation & Model Cards,15,17,88.24
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Model Weights & Checkpoints,3,17,17.65
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,Other,1,17,5.88
+patrickjohncyh/fashion-clip,Configuration & Metadata,4,30,13.33
+patrickjohncyh/fashion-clip,Documentation & Model Cards,21,30,70.0
+patrickjohncyh/fashion-clip,Model Weights & Checkpoints,5,30,16.67
+patrickjohncyh/fashion-clip,Other,1,30,3.33
+prajjwal1/bert-tiny,Configuration & Metadata,2,8,25.0
+prajjwal1/bert-tiny,Documentation & Model Cards,4,8,50.0
+prajjwal1/bert-tiny,Model Weights & Checkpoints,1,8,12.5
+prajjwal1/bert-tiny,Other,1,8,12.5
+pyannote/segmentation,Documentation & Model Cards,29,34,85.29
+pyannote/segmentation,Model Weights & Checkpoints,2,34,5.88
+pyannote/segmentation,Other,4,34,11.76
+pyannote/segmentation-3.0,Configuration & Metadata,1,12,8.33
+pyannote/segmentation-3.0,Documentation & Model Cards,10,12,83.33
+pyannote/segmentation-3.0,Model Weights & Checkpoints,1,12,8.33
+pyannote/segmentation-3.0,Other,3,12,25.0
+pyannote/speaker-diarization-3.1,Configuration & Metadata,1,7,14.29
+pyannote/speaker-diarization-3.1,Dependencies,1,7,14.29
+pyannote/speaker-diarization-3.1,Documentation & Model Cards,5,7,71.43
+pyannote/speaker-diarization-3.1,Other,2,7,28.57
+pyannote/voice-activity-detection,Configuration & Metadata,2,13,15.38
+pyannote/voice-activity-detection,Documentation & Model Cards,11,13,84.62
+pyannote/voice-activity-detection,Other,1,13,7.69
+pyannote/wespeaker-voxceleb-resnet34-LM,Configuration & Metadata,1,8,12.5
+pyannote/wespeaker-voxceleb-resnet34-LM,Documentation & Model Cards,4,8,50.0
+pyannote/wespeaker-voxceleb-resnet34-LM,Model Weights & Checkpoints,2,8,25.0
+pyannote/wespeaker-voxceleb-resnet34-LM,Other,1,8,12.5
+pysentimiento/robertuito-sentiment-analysis,Configuration & Metadata,3,15,20.0
+pysentimiento/robertuito-sentiment-analysis,Documentation & Model Cards,10,15,66.67
+pysentimiento/robertuito-sentiment-analysis,Model Weights & Checkpoints,4,15,26.67
+pysentimiento/robertuito-sentiment-analysis,Other,2,15,13.33
+rizvandwiki/gender-classification,Configuration & Metadata,1,4,25.0
+rizvandwiki/gender-classification,Documentation & Model Cards,2,4,50.0
+rizvandwiki/gender-classification,Model Weights & Checkpoints,3,4,75.0
+rizvandwiki/gender-classification,Other,3,4,75.0
+sentence-transformers/all-MiniLM-L12-v2,Code & Headers,1,24,4.17
+sentence-transformers/all-MiniLM-L12-v2,Configuration & Metadata,4,24,16.67
+sentence-transformers/all-MiniLM-L12-v2,Documentation & Model Cards,8,24,33.33
+sentence-transformers/all-MiniLM-L12-v2,Model Weights & Checkpoints,13,24,54.17
+sentence-transformers/all-MiniLM-L12-v2,Other,3,24,12.5
+sentence-transformers/all-MiniLM-L6-v2,Code & Headers,1,30,3.33
+sentence-transformers/all-MiniLM-L6-v2,Configuration & Metadata,5,30,16.67
+sentence-transformers/all-MiniLM-L6-v2,Documentation & Model Cards,9,30,30.0
+sentence-transformers/all-MiniLM-L6-v2,Model Weights & Checkpoints,17,30,56.67
+sentence-transformers/all-MiniLM-L6-v2,Other,3,30,10.0
+sentence-transformers/all-mpnet-base-v2,Code & Headers,1,29,3.45
+sentence-transformers/all-mpnet-base-v2,Configuration & Metadata,4,29,13.79
+sentence-transformers/all-mpnet-base-v2,Documentation & Model Cards,14,29,48.28
+sentence-transformers/all-mpnet-base-v2,Model Weights & Checkpoints,13,29,44.83
+sentence-transformers/all-mpnet-base-v2,Other,2,29,6.9
+sentence-transformers/all-roberta-large-v1,Code & Headers,1,18,5.56
+sentence-transformers/all-roberta-large-v1,Configuration & Metadata,4,18,22.22
+sentence-transformers/all-roberta-large-v1,Documentation & Model Cards,3,18,16.67
+sentence-transformers/all-roberta-large-v1,Model Weights & Checkpoints,13,18,72.22
+sentence-transformers/all-roberta-large-v1,Other,2,18,11.11
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Code & Headers,1,25,4.0
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Configuration & Metadata,4,25,16.0
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Documentation & Model Cards,9,25,36.0
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Model Weights & Checkpoints,14,25,56.0
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,Other,2,25,8.0
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Code & Headers,1,23,4.35
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Configuration & Metadata,4,23,17.39
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Documentation & Model Cards,8,23,34.78
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Model Weights & Checkpoints,13,23,56.52
+sentence-transformers/multi-qa-mpnet-base-dot-v1,Other,2,23,8.7
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,Configuration & Metadata,4,23,17.39
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,Documentation & Model Cards,7,23,30.43
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,Model Weights & Checkpoints,15,23,65.22
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,Other,3,23,13.04
+speechbrain/spkrec-ecapa-voxceleb,Configuration & Metadata,8,45,17.78
+speechbrain/spkrec-ecapa-voxceleb,Documentation & Model Cards,34,45,75.56
+speechbrain/spkrec-ecapa-voxceleb,Model Weights & Checkpoints,2,45,4.44
+speechbrain/spkrec-ecapa-voxceleb,Other,3,45,6.67
+stabilityai/sd-turbo,Configuration & Metadata,1,13,7.69
+stabilityai/sd-turbo,Documentation & Model Cards,7,13,53.85
+stabilityai/sd-turbo,Model Weights & Checkpoints,2,13,15.38
+stabilityai/sd-turbo,Other,3,13,23.08
+stabilityai/stable-diffusion-xl-base-1.0,Configuration & Metadata,7,26,26.92
+stabilityai/stable-diffusion-xl-base-1.0,Documentation & Model Cards,14,26,53.85
+stabilityai/stable-diffusion-xl-base-1.0,Model Weights & Checkpoints,6,26,23.08
+stabilityai/stable-diffusion-xl-base-1.0,Other,3,26,11.54
+stable-diffusion-v1-5/stable-diffusion-v1-5,Configuration & Metadata,1,2,50.0
+stable-diffusion-v1-5/stable-diffusion-v1-5,Documentation & Model Cards,2,2,100.0
+stable-diffusion-v1-5/stable-diffusion-v1-5,Model Weights & Checkpoints,1,2,50.0
+stable-diffusion-v1-5/stable-diffusion-v1-5,Other,1,2,50.0
+tech4humans/yolov8s-signature-detector,Configuration & Metadata,3,67,4.48
+tech4humans/yolov8s-signature-detector,Documentation & Model Cards,45,67,67.16
+tech4humans/yolov8s-signature-detector,Model Weights & Checkpoints,4,67,5.97
+tech4humans/yolov8s-signature-detector,Other,7,67,10.45
+thuml/sundial-base-128m,Code & Headers,2,64,3.12
+thuml/sundial-base-128m,Configuration & Metadata,2,64,3.12
+thuml/sundial-base-128m,Documentation & Model Cards,61,64,95.31
+thuml/sundial-base-128m,Model Weights & Checkpoints,1,64,1.56
+thuml/sundial-base-128m,Other,1,64,1.56
+timm/ViT-B-16-SigLIP-i18n-256,Configuration & Metadata,1,3,33.33
+timm/ViT-B-16-SigLIP-i18n-256,Documentation & Model Cards,2,3,66.67
+timm/ViT-B-16-SigLIP-i18n-256,Model Weights & Checkpoints,1,3,33.33
+timm/ViT-B-16-SigLIP-i18n-256,Other,2,3,66.67
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,Configuration & Metadata,9,14,64.29
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,Documentation & Model Cards,2,14,14.29
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,Model Weights & Checkpoints,7,14,50.0
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,Other,6,14,42.86
+usyd-community/vitpose-plus-base,Configuration & Metadata,1,2,50.0
+usyd-community/vitpose-plus-base,Documentation & Model Cards,1,2,50.0
+usyd-community/vitpose-plus-base,Model Weights & Checkpoints,1,2,50.0
+usyd-community/vitpose-plus-base,Other,1,2,50.0
+yuvalkirstain/PickScore_v1,Configuration & Metadata,2,10,20.0
+yuvalkirstain/PickScore_v1,Documentation & Model Cards,6,10,60.0
+yuvalkirstain/PickScore_v1,Model Weights & Checkpoints,2,10,20.0
+yuvalkirstain/PickScore_v1,Other,1,10,10.0

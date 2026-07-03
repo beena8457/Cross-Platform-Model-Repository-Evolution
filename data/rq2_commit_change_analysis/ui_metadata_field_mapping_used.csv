@@ -1,0 +1,33 @@
+original_metadata_field,metadata_category
+leaderboards,Eval Results
+model-index,Eval Results
+base_model,base_model
+base_model_relation,base_model
+datasets,datasets
+language,language
+language_bcp47,language
+languages,language
+programming_language,language
+library_name,library_name
+library_version,library_name
+license,license
+license_link,license
+license_name,license
+metrics,metrics
+new_version,new_version
+<yaml_parse_error>,other_metadata
+arxiv,other_metadata
+commercial,other_metadata
+duplicated_from,other_metadata
+extra_gated_fields,other_metadata
+extra_gated_prompt,other_metadata
+inference,other_metadata
+model_id,other_metadata
+paper,other_metadata
+pinned,other_metadata
+repo_url,other_metadata
+thumbnail,other_metadata
+widget,other_metadata
+pipeline_tag,pipeline_tag
+tasks,pipeline_tag
+tags,tags
