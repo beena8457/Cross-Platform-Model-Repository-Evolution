@@ -1,0 +1,14 @@
+{
+  "unique_commits": 53792,
+  "counts": {
+    "core": 53003,
+    "unresolved": 613,
+    "Unclear": 169,
+    "supplementary_only": 7
+  },
+  "core_codebook_categories": 13,
+  "original_predictions_preserved": true,
+  "biRefNet_human_labels_changed": false,
+  "forty_reassignments_origin": "Assistant saved-patch review, not independent human annotations",
+  "supplementary_categories_systematically_applied": false
+}

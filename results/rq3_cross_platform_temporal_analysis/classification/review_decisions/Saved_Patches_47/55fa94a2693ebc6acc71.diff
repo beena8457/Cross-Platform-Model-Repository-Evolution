@@ -1,0 +1,375 @@
+diff --git a/eeg_modelling/eeg_viewer/static/js/main.js b/eeg_modelling/eeg_viewer/static/js/main.js
+index a0b1f1208..9f30d17ab 100644
+--- a/eeg_modelling/eeg_viewer/static/js/main.js
++++ b/eeg_modelling/eeg_viewer/static/js/main.js
+@@ -101,6 +101,9 @@ goog.exportSymbol(
+ goog.exportSymbol(
+     'waveEventForm.toggleAllChannels',
+     goog.bind(waveEventForm.toggleAllChannels, waveEventForm));
++goog.exportSymbol(
++    'waveEventForm.clickInput',
++    goog.bind(waveEventForm.clickInput, waveEventForm));
+ 
+ /** @const {!WaveEvents} */
+ const waveEvents = WaveEvents.getInstance();
+diff --git a/eeg_modelling/eeg_viewer/static/js/wave_event_form.js b/eeg_modelling/eeg_viewer/static/js/wave_event_form.js
+index bbbaec203..4df839be8 100644
+--- a/eeg_modelling/eeg_viewer/static/js/wave_event_form.js
++++ b/eeg_modelling/eeg_viewer/static/js/wave_event_form.js
+@@ -30,6 +30,17 @@ const defaultFormWidth = 330;
+ /** @const {number} default height of the form. */
+ const defaultFormHeight = 487;
+ 
++/**
++ * Possible inputs in the form.
++ * This enum is used to define what the form is expecting in the next click.
++ * @enum {string}
++ */
++const InputType = {
++  START_TIME: 'startTime',
++  END_TIME: 'endTime',
++  CHANNEL: 'channel',
++};
++
+ class WaveEventForm {
+ 
+   constructor() {
+@@ -40,12 +51,16 @@ class WaveEventForm {
+     /** @private @const {string} */
+     this.endTimeId_ = 'wave-event-end-time';
+     /** @private @const {string} */
++    this.channelsContainerId_ = 'wave-event-channels';
++    /** @private @const {string} */
+     this.checkboxesContainerId_ = 'wave-event-channels-checkboxes';
+ 
+     /** @private {?number} */
+     this.startTime_ = null;
+     /** @private {?number} */
+     this.endTime_ = null;
++    /** @private {!InputType} */
++    this.waitingFor_ = InputType.START_TIME;
+ 
+     /** @private {!Set<string>} set of channel names selected */
+     this.selectedChannels_ = new Set();
+@@ -94,17 +109,18 @@ class WaveEventForm {
+     const formHeight = waveEventForm.offsetHeight || defaultFormHeight;
+     let left = xPos - formWidth - 20;
+     let top = yPos;
+-    let movedLeft = false;
++    let movedLeft = true;
+     if (left < 0) {
+       left = xPos + 10;
+       top = yPos + 80;
+-      movedLeft = true;
++      movedLeft = false;
+     }
+ 
+     const verticalLimit = window.innerHeight - formHeight - 100;
+     if (top > verticalLimit) {
+-      const verticalMovement = movedLeft ? 200 : 20;
++      const verticalMovement = movedLeft ? 20 : 200;
+       top = yPos - formHeight - verticalMovement;
++      top = Math.max(0, top);
+     }
+ 
+     waveEventForm.style.left = `${left}px`;
+@@ -125,8 +141,10 @@ class WaveEventForm {
+ 
+     const prettyTime = formatter.formatTime(store.absStart + timeValue, true);
+ 
+-    const isFirstClick = this.startTime_ == null;
+-    const isSecondClick = !isFirstClick && this.endTime_ == null;
++    if (this.waitingFor_ === InputType.END_TIME &&
++        this.startTime_ != null && timeValue < this.startTime_) {
++      this.waitingFor_ = InputType.START_TIME;
++    }
+ 
+     const channelLabelElement = /** @type {!Element} */ (document.querySelector(
+         `label[for="${this.getChannelCheckboxId_(channelName)}"]`));
+@@ -141,22 +159,29 @@ class WaveEventForm {
+       utils.toggleMDLCheckbox(channelLabelElement, false);
+     };
+ 
+-    if (isFirstClick) {
++    if (this.waitingFor_ === InputType.START_TIME) {
+       startTimeInput.value = prettyTime;
+-      endTimeInput.value = '';
++
++      if (this.endTime_ != null && this.endTime_ < timeValue) {
++        endTimeInput.value = '';
++        this.endTime_ = null;
++      }
+ 
+       this.setWaveEventFormPosition_(waveEventForm, xPos, yPos);
+       waveEventForm.classList.remove('hidden');
+ 
+       this.startTime_ = timeValue;
+       markChannelSelected();
+-    } else if (
+-        isSecondClick && timeValue > /** @type {number} */ (this.startTime_)) {
++
++      this.waitFor_(InputType.END_TIME);
++    } else if (this.waitingFor_ === InputType.END_TIME) {
+       endTimeInput.value = prettyTime;
+ 
+       this.endTime_ = timeValue;
+       markChannelSelected();
+-    } else {
++
++      this.waitFor_(InputType.CHANNEL);
++    } else if (this.waitingFor_ === InputType.CHANNEL) {
+       if (this.selectedChannels_.has(channelName)) {
+         markChannelUnselected();
+       } else {
+@@ -192,6 +217,7 @@ class WaveEventForm {
+ 
+     this.startTime_ = null;
+     this.endTime_ = null;
++    this.waitingFor_ = InputType.START_TIME;
+ 
+     this.selectedChannels_.clear();
+ 
+@@ -285,9 +311,10 @@ class WaveEventForm {
+    * @private
+    */
+   toggleAllChannelCheckboxes_(checked) {
+-    document.querySelectorAll('#wave-event-channels label').forEach((label) => {
+-      utils.toggleMDLCheckbox(label, checked);
+-    });
++    document.querySelectorAll(`#${this.channelsContainerId_} label`)
++        .forEach((label) => {
++          utils.toggleMDLCheckbox(label, checked);
++        });
+   }
+ 
+   /**
+@@ -320,7 +347,8 @@ class WaveEventForm {
+     this.allChannels_ =
+         montages.channelIndexesToNames(store.channelIds, store.indexChannelMap);
+ 
+-    const waveEventChannels = document.getElementById('wave-event-channels');
++    const channelsContainer =
++        document.getElementById(this.channelsContainerId_);
+ 
+     let checkboxesContainer = /** @type {!Element} */ (
+         document.getElementById(this.checkboxesContainerId_));
+@@ -330,7 +358,10 @@ class WaveEventForm {
+ 
+     checkboxesContainer = document.createElement('div');
+     checkboxesContainer.id = this.checkboxesContainerId_;
+-    waveEventChannels.appendChild(checkboxesContainer);
++    checkboxesContainer.onclick = () => {
++      this.waitFor_(InputType.CHANNEL);
++    };
++    channelsContainer.appendChild(checkboxesContainer);
+ 
+     this.allChannels_.forEach((channelName) => {
+       const checkboxId = this.getChannelCheckboxId_(channelName);
+@@ -346,6 +377,52 @@ class WaveEventForm {
+           });
+     });
+   }
++
++  /**
++   * Sets the visual focus in the selected input, and sets the waitingFor_
++   * field, which will make the form wait for that type of input.
++   * The focus state is not set using HTML focus(), but a different class named
++   * force-focus. This is to allow the user clicking anywhere else in the UI,
++   * without losing focus from the input selected here.
++   * @param {!InputType} inputType Type to select.
++   * @private
++   */
++  waitFor_(inputType) {
++    const startTimeInput = this.getInputElement_(this.startTimeId_);
++    const endTimeInput = this.getInputElement_(this.endTimeId_);
++    const channelsContainer =
++        document.getElementById(this.channelsContainerId_);
++
++    switch(inputType) {
++      case InputType.START_TIME:
++        startTimeInput.classList.add('force-focus');
++        endTimeInput.classList.remove('force-focus');
++        channelsContainer.classList.remove('force-focus');
++        break;
++      case InputType.END_TIME:
++        startTimeInput.classList.remove('force-focus');
++        endTimeInput.classList.add('force-focus');
++        channelsContainer.classList.remove('force-focus');
++        break;
++      case InputType.CHANNEL:
++        startTimeInput.classList.remove('force-focus');
++        endTimeInput.classList.remove('force-focus');
++        channelsContainer.classList.add('force-focus');
++        break;
++      default:
++        return;
++    }
++    this.waitingFor_ = inputType;
++  }
++
++  /**
++   * Handles a click in an input, which will make the form wait for a click in
++   * that input.
++   * @param {!InputType} inputType Type to select.
++   */
++  clickInput(inputType) {
++    this.waitFor_(inputType);
++  }
+ }
+ 
+ goog.addSingletonGetter(WaveEventForm);
+diff --git a/eeg_modelling/eeg_viewer/static/js/wave_events.js b/eeg_modelling/eeg_viewer/static/js/wave_events.js
+index 615708d06..3c06d95f5 100644
+--- a/eeg_modelling/eeg_viewer/static/js/wave_events.js
++++ b/eeg_modelling/eeg_viewer/static/js/wave_events.js
+@@ -83,12 +83,13 @@ class WaveEvents {
+ 
+     utils.showElement(this.tableId_);
+     utils.hideElement(this.emptyTextId_);
++    const table = document.getElementById(this.tableId_);
+     let tableBody = document.querySelector(`#${this.tableId_} tbody`);
+     if (tableBody) {
+       tableBody.remove();
+     }
+     tableBody = document.createElement('tbody');
+-    document.getElementById(this.tableId_).appendChild(tableBody);
++    table.appendChild(tableBody);
+ 
+     store.waveEvents.forEach((waveEvent, index) => {
+       const row = /** @type {!HTMLElement} */ (document.createElement('tr'));
+@@ -118,6 +119,9 @@ class WaveEvents {
+         this.handleWaveEventClick(waveEvent, top);
+       };
+     });
++
++    const scrollableTable = table.parentElement;
++    scrollableTable.scrollTop = scrollableTable.scrollHeight;
+   }
+ 
+   /**
+diff --git a/eeg_modelling/eeg_viewer/static/styles/styles.css b/eeg_modelling/eeg_viewer/static/styles/styles.css
+index 8b3de72ff..f87daf068 100644
+--- a/eeg_modelling/eeg_viewer/static/styles/styles.css
++++ b/eeg_modelling/eeg_viewer/static/styles/styles.css
+@@ -110,6 +110,7 @@
+ .right-side-panel .scrollable-table-div {
+   max-height: 70vh;
+   overflow-y: auto;
++  overflow-x: hidden;
+ }
+ 
+ td, .prediction th {
+@@ -218,11 +219,13 @@ th i.sorted, th i.sorted-reverse {
+   width: inherit;
+ }
+ 
+-.textfield > input:focus {
++.textfield > input:focus,
++.textfield > input.force-focus {
+   border-color: rgb(83,109,254);
+ }
+ 
+-.textfield > input:focus ~ label {
++.textfield > input:focus ~ label,
++.textfield > input.force-focus ~ label {
+   color: rgb(83,109,254);
+ }
+ 
+@@ -303,6 +306,14 @@ th i.sorted, th i.sorted-reverse {
+   min-height: auto;
+ }
+ 
++#wave-events-panel .scrollable-table-div {
++  min-height: 15vh;
++}
++
++#wave-events-panel td {
++  padding-right: 18px;
++}
++
+ #wave-event-form {
+   position: absolute;
+   z-index: 10;
+@@ -317,6 +328,10 @@ th i.sorted, th i.sorted-reverse {
+   padding-bottom: 0px;
+ }
+ 
++#wave-event-form .textfield input.force-focus {
++  border-width: 2px;
++}
++
+ #wave-event-form .dropdown {
+   margin-top: 0;
+   margin-bottom: 10px;
+@@ -354,3 +369,29 @@ th i.sorted, th i.sorted-reverse {
+   top: 7px;
+   width: 50px;
+ }
++
++#wave-event-channels h4 {
++  font-size: 17px;
++}
++
++#wave-event-channels.force-focus h4 {
++  color: rgb(83, 109, 254);
++}
++
++#wave-event-channels-checkboxes {
++  border: rgb(140, 140, 140) 2px solid;
++  border-radius: 5px;
++  padding: 5px 10px;
++}
++
++#wave-event-channels-checkboxes .mdl-checkbox__label {
++  font-size: 12px;
++}
++
++.force-focus #wave-event-channels-checkboxes {
++  border-color: rgb(83, 109, 254);
++}
++
++.clickable {
++  cursor: pointer;
++}
+diff --git a/eeg_modelling/eeg_viewer/templates/index.html b/eeg_modelling/eeg_viewer/templates/index.html
+index 70442356b..4f37cef46 100644
+--- a/eeg_modelling/eeg_viewer/templates/index.html
++++ b/eeg_modelling/eeg_viewer/templates/index.html
+@@ -116,16 +116,16 @@
+             <li class="mdl-menu__item" onclick="waveEventForm.selectType('SZ')">SZ</li>
+             <li class="mdl-menu__item" onclick="waveEventForm.selectType('ED')">ED</li>
+           </ul>
+-          <div class="textfield">
+-            <input class="mdl-textfield__input" type="text" id="wave-event-start-time">
+-            <label>Start Time</label>
++          <div class="textfield clickable" onclick="waveEventForm.clickInput('startTime')">
++            <input class="mdl-textfield__input clickable" type="text" id="wave-event-start-time" readonly>
++            <label class="clickable">Start Time</label>
+           </div>
+-          <div class="textfield">
+-            <input class="mdl-textfield__input" type="text" id="wave-event-end-time">
+-            <label>End Time</label>
++          <div class="textfield clickable" onclick="waveEventForm.clickInput('endTime')">
++            <input class="mdl-textfield__input clickable" type="text" id="wave-event-end-time" readonly>
++            <label class="clickable">End Time</label>
+           </div>
+           <div id="wave-event-channels" class="mdl-card">
+-            <h4 class="mdl-card__subtitle-text">Select channels</h4>
++            <h4 class="mdl-card__subtitle-text clickable" onclick="waveEventForm.clickInput('channel')">Select channels</h4>
+             <div class="mdl-card__menu">
+               <label class="mdl-checkbox mdl-js-checkbox mdl-js-ripple-effect" for="all-checkbox">
+                 <input type="checkbox" id="all-checkbox" class="mdl-checkbox__input" onchange="waveEventForm.toggleAllChannels(event)">
+@@ -373,9 +373,12 @@
+           <h2 class="mdl-card__title-text">Events</h2>
+         </div>
+         <div class="mdl-card__menu">
+-          <button class="mdl-button mdl-button--icon mdl-js-button mdl-js-ripple-effect" onclick="toolBar.toggleMenu('wave-events')">
++          <button id="close-wave-events-panel" class="mdl-button mdl-button--icon mdl-js-button mdl-js-ripple-effect" onclick="toolBar.toggleMenu('wave-events')">
+             <i class="material-icons">close</i>
+           </button>
++          <div class="mdl-tooltip mdl-tooltip--large" for="close-wave-events-panel">
++            Close
++          </div>
+         </div>
+         <div id="no-events-text" class="panel-info">
+           Click the chart to add events

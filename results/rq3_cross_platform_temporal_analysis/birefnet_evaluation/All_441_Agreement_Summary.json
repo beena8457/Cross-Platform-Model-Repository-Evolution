@@ -1,0 +1,25 @@
+{
+  "commits": 441,
+  "status_counts": {
+    "MODEL_PROPOSAL": 439,
+    "NO_SAVED_EVIDENCE": 1,
+    "NEW_CATEGORY_PROPOSAL": 1
+  },
+  "model_generated_responses": 440,
+  "no_evidence_policy_outputs": 1,
+  "exact_label_set_matches": 212,
+  "exact_label_set_agreement": 0.48072562358276644,
+  "mean_13_core_category_kappa": 0.5791028877233402,
+  "defined_substantive_category_kappas": 13,
+  "micro_precision": 0.8375838926174497,
+  "micro_recall": 0.6233766233766234,
+  "micro_f1": 0.7147766323024055,
+  "out_of_codebook_predictions": [
+    "no_op"
+  ],
+  "metric_definition": "Mean of 13 category-wise binary kappas, not one conventional overall multiclass kappa. Micro metrics use union of human and predicted labels, including OOV false positives.",
+  "interpretation": "All-441 automated-pipeline agreement on the BiRefNet development project; one policy-assigned output, not 441 model-generated predictions. Human-human IRR and independent validation are not established.",
+  "model_proposal_only_439_mean_core_category_kappa": 0.5791872534554777,
+  "human_source_sha256": "aac682f5ae9358b4df31675601b6d319505d44979eef0750e6f614a88fc487ec",
+  "automated_source_sha256": "609d67f24fa40ba80dabad497e77c05c41ca4d9e9a82a66504509cfae19fc2ac"
+}

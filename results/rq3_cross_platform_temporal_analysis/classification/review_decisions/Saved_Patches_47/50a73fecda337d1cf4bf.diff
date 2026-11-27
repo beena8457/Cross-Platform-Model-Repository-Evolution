@@ -1,0 +1,207 @@
+diff --git a/eeg_modelling/eeg_viewer/static/js/dispatcher.js b/eeg_modelling/eeg_viewer/static/js/dispatcher.js
+index 3eb6fc2a2..3216235c1 100644
+--- a/eeg_modelling/eeg_viewer/static/js/dispatcher.js
++++ b/eeg_modelling/eeg_viewer/static/js/dispatcher.js
+@@ -22,6 +22,7 @@ const log = goog.require('goog.log');
+  */
+ const ActionType = {
+   ANNOTATION_SELECTION: 'annotationSelection',
++  CHANGE_TYPING_STATUS: 'changeTypingStatus',
+   ERROR: 'error',
+   GRAPH_TIME_CLICK: 'graphTimeClick',
+   MAPLE_DISABLE_ANNOTATIONS: 'mapleDisableAnnotations',
+diff --git a/eeg_modelling/eeg_viewer/static/js/main.js b/eeg_modelling/eeg_viewer/static/js/main.js
+index ff33bc29d..bc592dbef 100644
+--- a/eeg_modelling/eeg_viewer/static/js/main.js
++++ b/eeg_modelling/eeg_viewer/static/js/main.js
+@@ -68,13 +68,6 @@ goog.exportSymbol('toolBar.nextChunk', goog.bind(toolBar.nextChunk, toolBar));
+ goog.exportSymbol('toolBar.nextSec', goog.bind(toolBar.nextSec, toolBar));
+ goog.exportSymbol('toolBar.prevChunk', goog.bind(toolBar.prevChunk, toolBar));
+ goog.exportSymbol('toolBar.prevSec', goog.bind(toolBar.prevSec, toolBar));
+-/**
+- * Attaching handler to key event listener.
+- * @param {!Object} keyEvent Keyboard event object.
+- */
+-window.onkeydown = /** @type {function((?Event)):?|null} */ ((keyEvent) => {
+-  goog.bind(toolBar.handleKeyPress, toolBar)(keyEvent);
+-});
+ 
+ /** @const {!WindowLocation} */
+ const windowLocation = WindowLocation.getInstance();
+diff --git a/eeg_modelling/eeg_viewer/static/js/menus.js b/eeg_modelling/eeg_viewer/static/js/menus.js
+index dda02de57..aecf40f24 100644
+--- a/eeg_modelling/eeg_viewer/static/js/menus.js
++++ b/eeg_modelling/eeg_viewer/static/js/menus.js
+@@ -277,7 +277,9 @@ class Menus {
+    */
+   handleMenuToggle() {
+     const fileMenu = document.querySelector('#file-menu-modal');
+-    fileMenu.classList.toggle('hidden');
++    const hidden = fileMenu.classList.toggle('hidden');
++    const isTyping = !hidden;
++    this.changeTypingStatus(isTyping);
+   }
+ 
+   /**
+@@ -330,6 +332,7 @@ class Menus {
+         hideSpinner(this.loadingSpinnerId);
+         showElement(this.submitButtonId);
+         hideElement(this.fileMenuModalId);
++        this.changeTypingStatus(false);
+         break;
+       case Store.LoadingStatus.RELOADING:
+         showSpinner(this.reloadingSpinnerId);
+@@ -339,6 +342,19 @@ class Menus {
+         break;
+     }
+   }
++
++  /**
++   * Send a CHANGE_TYPING_STATUS action.
++   * @param {boolean} isTyping New typing status.
++   */
++  changeTypingStatus(isTyping) {
++    Dispatcher.getInstance().sendAction({
++      actionType: Dispatcher.ActionType.CHANGE_TYPING_STATUS,
++      data: {
++        isTyping,
++      },
++    });
++  }
+ }
+ 
+ goog.addSingletonGetter(Menus);
+diff --git a/eeg_modelling/eeg_viewer/static/js/store.js b/eeg_modelling/eeg_viewer/static/js/store.js
+index 254e584bd..342abb8fb 100644
+--- a/eeg_modelling/eeg_viewer/static/js/store.js
++++ b/eeg_modelling/eeg_viewer/static/js/store.js
+@@ -51,6 +51,7 @@ const Property = {
+   FILE_TYPE: 'fileType',
+   HIGH_CUT: 'highCut',
+   INDEX_CHANNEL_MAP: 'indexChannelMap',
++  IS_TYPING: 'isTyping',
+   LABEL: 'label',
+   LOADING_STATUS: 'loadingStatus',
+   LOW_CUT: 'lowCut',
+@@ -149,6 +150,7 @@ const LoadingStatus = {
+  *   fileType: ?string,
+  *   highCut: number,
+  *   indexChannelMap: ?JspbMap<string, string>,
++ *   isTyping: boolean,
+  *   label: string,
+  *   loadingStatus: !LoadingStatus,
+  *   lowCut: number,
+@@ -194,6 +196,7 @@ class Store {
+       fileType: null,
+       highCut: 70,
+       indexChannelMap: null,
++      isTyping: true,
+       label: 'SZ',
+       loadingStatus: LoadingStatus.NO_DATA,
+       lowCut: 1.6,
+@@ -232,6 +235,8 @@ class Store {
+ 
+     registerCallback(Dispatcher.ActionType.ANNOTATION_SELECTION,
+                      this.handleAnnotationSelection);
++    registerCallback(Dispatcher.ActionType.CHANGE_TYPING_STATUS,
++                     this.handleChangeTypingStatus);
+     registerCallback(Dispatcher.ActionType.ERROR,
+                      this.handleError);
+     registerCallback(Dispatcher.ActionType.GRAPH_TIME_CLICK,
+@@ -488,6 +493,14 @@ class Store {
+         LoadingStatus.RELOADING;
+   }
+ 
++  /**
++   * Handles data from a CHANGE_TYPING_STATUS action, that will update the
++   * typing status in the store.
++   */
++  handleChangeTypingStatus(data) {
++    this.storeData.isTyping = data.isTyping;
++  }
++
+   /**
+    * Handles data from a TOOL_BAR_GRIDLINES action that will modify the time
+    * scale.
+diff --git a/eeg_modelling/eeg_viewer/static/js/tool_bar.js b/eeg_modelling/eeg_viewer/static/js/tool_bar.js
+index 32efb7412..c04b663c3 100644
+--- a/eeg_modelling/eeg_viewer/static/js/tool_bar.js
++++ b/eeg_modelling/eeg_viewer/static/js/tool_bar.js
+@@ -15,6 +15,8 @@
+ goog.module('eeg_modelling.eeg_viewer.ToolBar');
+ 
+ const Dispatcher = goog.require('eeg_modelling.eeg_viewer.Dispatcher');
++const EventType = goog.require('goog.events.EventType');
++const Keys = goog.require('goog.events.Keys');
+ const Store = goog.require('eeg_modelling.eeg_viewer.Store');
+ const dom = goog.require('goog.dom');
+ const log = goog.require('goog.log');
+@@ -109,29 +111,23 @@ class ToolBar {
+     store.registerListener(
+         [Store.Property.INDEX_CHANNEL_MAP], 'ToolBar',
+         (store) => this.handleIndexChannelMap(store));
+-
++    // This listener callback will subscribe a handler for the
++    // window.onkeydown event, only when the user is not typing
++    store.registerListener(
++        [Store.Property.IS_TYPING], 'ToolBar',
++        (store) => this.handleChangeTypingStatus(store));
+ 
+     /** @private {?string} */
+     this.openedMenuPrefix_ = null;
++
++    /** @private {?function(!Event):*} */
++    this.keyPressHandler_ = null;
+   }
+ 
+   getMontages() {
+     return MONTAGES;
+   }
+ 
+-  /**
+-   * Allows file navigation by arrow key.
+-   * @param {!KeyboardEvent} e Keyboard event.
+-   */
+-  handleKeyPress(e) {
+-    if (e.key == 'ArrowLeft' || e.key == 'h') {
+-      this.prevChunk();
+-    }
+-    if (e.key == 'ArrowRight' || e.key == 'l') {
+-      this.nextChunk();
+-    }
+-  }
+-
+   /**
+    * @private
+    * Opens or closes a menu, by changing the button color and toggling the menu
+@@ -161,6 +157,30 @@ class ToolBar {
+     }
+   }
+ 
++  /**
++   * Subscribes or unsubscribes a onkeydown Event handler.
++   * @param {!Store.StoreData} store Store object.
++   */
++  handleChangeTypingStatus(store) {
++    if (this.keyPressHandler_) {
++      window.removeEventListener(EventType.KEYDOWN, this.keyPressHandler_);
++      this.keyPressHandler_ = null;
++    }
++
++    const isDataPresent = store.loadingStatus !== Store.LoadingStatus.NO_DATA;
++    if (!store.isTyping && isDataPresent) {
++      this.keyPressHandler_ = (event) => {
++        if (event.key === Keys.LEFT || event.key === 'h') {
++          this.prevChunk();
++        } else if (event.key === Keys.RIGHT || event.key === 'l') {
++          this.nextChunk();
++        }
++      };
++
++      window.addEventListener(EventType.KEYDOWN, this.keyPressHandler_);
++    }
++  }
++
+   /**
+    * Select a dropdown element.
+    * @param {string} id HTML ID for the dropdown value location.

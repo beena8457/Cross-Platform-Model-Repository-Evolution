@@ -1,0 +1,14 @@
+{
+  "commits": 441,
+  "human_category_assignments": 1001,
+  "testing_human_positive_commits": 34,
+  "model_evidence_statuses": {
+    "BOUNDED_EVIDENCE": 155,
+    "SAVED_EVIDENCE": 285,
+    "MESSAGE_ONLY": 1
+  },
+  "human_label_assignments_whose_cited_file_is_missing_from_model_packet": 108,
+  "comment_only_cases": 8,
+  "semantic_label_corrections_applied": 0,
+  "scope": "Complete structural audit; targeted semantic recheck recorded separately, not fresh independent human ratings."
+}

@@ -1,0 +1,19 @@
+{
+  "models": 148,
+  "selected_windows": 113,
+  "planned_tests": 4144,
+  "estimable_tests": 769,
+  "BH_signals": 29,
+  "models_with_BH_signals": 18,
+  "signals_passing_combined_screen": 0,
+  "nonestimable_reasons": {
+    "At least one platform series is constant": 2338,
+    "InfeasibleTestError: The Granger causality test statistic cannot be computed because the VAR has a perfect fit of the data.": 43,
+    "No previously selected window: NO_WINDOW_WITH_BOTH_PLATFORMS_ACTIVE": 224,
+    "No previously selected window: ACTIVITY_TOO_CONCENTRATED_FOR_MINIMAL_FILTER": 560,
+    "No previously selected window: SHARED_HISTORY_SHORTER_THAN_WINDOW": 168,
+    "InfeasibleTestError: The x values include a column with constant values and so the test statistic cannot be computed.": 12,
+    "Rank-deficient unrestricted design": 2,
+    "No previously selected window: MISSING_SAVED_PLATFORM_HISTORY": 28
+  }
+}

@@ -1,0 +1,109 @@
+Original patch line numbers; excerpts may omit intermediate lines.
+1: diff --git a/README.md b/README.md
+3: --- a/README.md
+4: +++ b/README.md
+55: diff --git a/model_index.json b/model_index.json
+58: --- /dev/null
+59: +++ b/model_index.json
+99: diff --git a/scheduler/scheduler_config.json b/scheduler/scheduler_config.json
+102: --- /dev/null
+103: +++ b/scheduler/scheduler_config.json
+126: diff --git a/text_encoder/config.json b/text_encoder/config.json
+129: --- /dev/null
+130: +++ b/text_encoder/config.json
+157: diff --git a/text_encoder/model.fp16.safetensors b/text_encoder/model.fp16.safetensors
+160: --- /dev/null
+161: +++ b/text_encoder/model.fp16.safetensors
+166: diff --git a/text_encoder/model.safetensors b/text_encoder/model.safetensors
+169: --- /dev/null
+170: +++ b/text_encoder/model.safetensors
+175: diff --git a/tokenizer/merges.txt b/tokenizer/merges.txt
+178: --- /dev/null
+179: +++ b/tokenizer/merges.txt
+49076: diff --git a/tokenizer/special_tokens_map.json b/tokenizer/special_tokens_map.json
+49079: --- /dev/null
+49080: +++ b/tokenizer/special_tokens_map.json
+49112: diff --git a/tokenizer/tokenizer_config.json b/tokenizer/tokenizer_config.json
+49115: --- /dev/null
+49116: +++ b/tokenizer/tokenizer_config.json
+49156: diff --git a/tokenizer/vocab.json b/tokenizer/vocab.json
+49159: --- /dev/null
+49160: +++ b/tokenizer/vocab.json
+52907: +  "atour</w>": 42967,
+52908: +  "atown</w>": 24000,
+52909: +  "atp": 38105,
+53239: +  "avo": 4496,
+53240: +  "avo</w>": 32400,
+53241: +  "avoc": 12291,
+59745: +  "cuddle</w>": 19568,
+59746: +  "cuddles</w>": 24001,
+59747: +  "cuddling</w>": 29696,
+59943: +  "cymb": 36677,
+59944: +  "cymru</w>": 24005,
+59945: +  "cyn": 14324,
+60084: +  "dancehall</w>": 33300,
+60085: +  "dancer</w>": 11400,
+60086: +  "dancers</w>": 13153,
+67577: +  "guay</w>": 24247,
+67578: +  "gubernat": 41400,
+67579: +  "gubernatorial</w>": 41618,
+67671: +  "gunn</w>": 27473,
+67672: +  "gunna</w>": 24002,
+67673: +  "gunnar</w>": 45301,
+68663: +  "high": 1487,
+68664: +  "high</w>": 1400,
+68665: +  "higher</w>": 5321,
+72376: +  "kiba": 37207,
+72377: +  "kic": 24003,
+72378: +  "kic</w>": 27633,
+73514: +  "lentils</w>": 44269,
+73515: +  "leo": 24008,
+73516: +  "leo</w>": 8312,
+74061: +  "lloyd": 33339,
+74062: +  "lloyd</w>": 12400,
+74063: +  "llp</w>": 28042,
+74853: +  "makers</w>": 6577,
+74854: +  "makerspace</w>": 42400,
+74855: +  "makes</w>": 2088,
+77559: +  "narrator</w>": 46529,
+77560: +  "narrow": 24006,
+77561: +  "narrow</w>": 16652,
+82173: +  "prob": 17706,
+82174: +  "prob</w>": 24007,
+82175: +  "probab": 3907,
+83633: +  "reference</w>": 10214,
+83634: +  "references</w>": 24009,
+83635: +  "referendum</w>": 16732,
+83837: +  "relev": 9349,
+83838: +  "relevance</w>": 31400,
+83839: +  "relevant</w>": 10568,
+86153: +  "secretary</w>": 6552,
+86154: +  "secretly</w>": 21400,
+86155: +  "secrets</w>": 9735,
+92509: +  "turers</w>": 16956,
+92510: +  "tures</w>": 2400,
+92511: +  "turf": 36762,
+94090: +  "vive": 18980,
+94091: +  "vive</w>": 24004,
+94092: +  "vivek</w>": 36243,
+98367: +  "ðŁļ¶": 46060,
+98368: +  "ðŁļĢ": 22400,
+98369: +  "ðŁļĢ</w>": 13542,
+98572: diff --git a/unet/config.json b/unet/config.json
+98575: --- /dev/null
+98576: +++ b/unet/config.json
+98651: diff --git a/unet/diffusion_pytorch_model.fp16.safetensors b/unet/diffusion_pytorch_model.fp16.safetensors
+98654: --- /dev/null
+98655: +++ b/unet/diffusion_pytorch_model.fp16.safetensors
+98660: diff --git a/unet/diffusion_pytorch_model.safetensors b/unet/diffusion_pytorch_model.safetensors
+98663: --- /dev/null
+98664: +++ b/unet/diffusion_pytorch_model.safetensors
+98669: diff --git a/vae/config.json b/vae/config.json
+98672: --- /dev/null
+98673: +++ b/vae/config.json
+98707: diff --git a/vae/diffusion_pytorch_model.fp16.safetensors b/vae/diffusion_pytorch_model.fp16.safetensors
+98710: --- /dev/null
+98711: +++ b/vae/diffusion_pytorch_model.fp16.safetensors
+98716: diff --git a/vae/diffusion_pytorch_model.safetensors b/vae/diffusion_pytorch_model.safetensors
+98719: --- /dev/null
+98720: +++ b/vae/diffusion_pytorch_model.safetensors

@@ -1,0 +1,12 @@
+{
+  "commits": 441,
+  "human_platform_counts": {
+    "github": 367,
+    "hf": 74
+  },
+  "human_labels_hidden_from_prediction": true,
+  "labeled_examples_removed": true,
+  "independent_validation": false,
+  "scope_note": "BiRefNet informed codebook/rule development; report as development-set human-classifier agreement.",
+  "human_source_sha256": "aac682f5ae9358b4df31675601b6d319505d44979eef0750e6f614a88fc487ec"
+}

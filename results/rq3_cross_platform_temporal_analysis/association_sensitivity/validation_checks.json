@@ -1,0 +1,15 @@
+{
+  "key_tables_reproduced": [
+    "threshold_sensitivity_grid.csv",
+    "baseline_rules.csv",
+    "analysis_24h_baskets.csv",
+    "baseline_supporting_windows.csv",
+    "project_ranking_by_rule_support.csv"
+  ],
+  "all_336_threshold_grid_counts_monotonic": true,
+  "baseline_metrics_match_prior_independent_recalculation": true,
+  "all_selected_pairs_positive_author_time_gap": true,
+  "report_pages": 10,
+  "figures": 4,
+  "case_assessment": "AI-assisted source inspection; human verification pending"
+}

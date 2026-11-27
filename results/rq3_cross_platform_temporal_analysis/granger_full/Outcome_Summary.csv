@@ -1,0 +1,15 @@
+﻿outcome,planned_tests,computed_tests,primary_BH_signals,models_with_primary_BH_signals,activity_and_diagnostic_supported_signals,signals_repeated_in_both_halves_nominal,signals_repeated_in_both_halves_BH
+Total,296,268,36,33,0,1,0
+Configuration,296,145,12,11,0,0,0
+Data,296,15,2,2,0,0,0
+Dependencies and packaging,296,9,0,0,0,0,0
+Documentation and model cards,296,249,20,18,0,0,0
+Evaluation,296,6,0,0,0,0,0
+Inference and deployment,296,21,1,1,0,0,0
+Licensing and governance,296,11,1,1,0,0,0
+Model architecture,296,15,0,0,0,0,0
+Repository maintenance,296,87,8,8,0,0,0
+Testing and automation,296,5,0,0,0,0,0
+Tokenization and preprocessing,296,85,6,6,0,0,0
+Training and fine-tuning,296,1,0,0,0,0,0
+Weights and checkpoints,296,87,10,9,0,3,3

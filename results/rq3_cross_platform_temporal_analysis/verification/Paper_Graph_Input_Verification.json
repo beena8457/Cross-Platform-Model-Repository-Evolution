@@ -1,0 +1,22 @@
+[
+  {
+    "model_id": "hexgrad/Kokoro-82M",
+    "plotted_input_columns_unchanged": [
+      "github__Total",
+      "hf__Total",
+      "github__Documentation and model cards",
+      "hf__Documentation and model cards"
+    ],
+    "all_complete_shared_weeks_verified": true
+  },
+  {
+    "model_id": "coqui/XTTS-v2",
+    "plotted_input_columns_unchanged": [
+      "github__Total",
+      "hf__Total",
+      "github__Configuration",
+      "hf__Weights and checkpoints"
+    ],
+    "all_complete_shared_weeks_verified": true
+  }
+]

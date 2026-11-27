@@ -1,0 +1,33 @@
+github_repository,supporting_windows,model_count,models,all_eligible_windows,ranking_basis
+https://github.com/UKPLab/sentence-transformers,18,9,cross-encoder/ms-marco-MiniLM-L12-v2; cross-encoder/ms-marco-MiniLM-L6-v2; sentence-transformers/all-MiniLM-L12-v2; sentence-transformers/all-MiniLM-L6-v2; sentence-transformers/all-mpnet-base-v2; sentence-transformers/all-roberta-large-v1; sentence-transformers/multi-qa-MiniLM-L6-cos-v1; sentence-transformers/multi-qa-mpnet-base-dot-v1; sentence-transformers/paraphrase-multilingual-mpnet-base-v2,115,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/QwenLM/Qwen2.5,16,6,Qwen/Qwen2.5-0.5B; Qwen/Qwen2.5-1.5B-Instruct; Qwen/Qwen2.5-14B-Instruct; Qwen/Qwen2.5-3B-Instruct; Qwen/Qwen2.5-7B; Qwen/Qwen2.5-7B-Instruct,37,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/facebookresearch/fairseq,14,5,FacebookAI/roberta-base; FacebookAI/roberta-large; FacebookAI/xlm-roberta-base; FacebookAI/xlm-roberta-large; facebook/wav2vec2-base,171,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/QwenLM/Qwen3,10,7,Qwen/Qwen3-0.6B; Qwen/Qwen3-1.7B; Qwen/Qwen3-14B; Qwen/Qwen3-30B-A3B-Instruct-2507; Qwen/Qwen3-32B; Qwen/Qwen3-4B; Qwen/Qwen3-8B,38,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/FlagOpen/FlagEmbedding,8,4,BAAI/bge-base-en-v1.5; BAAI/bge-large-en-v1.5; BAAI/bge-reranker-v2-m3; BAAI/bge-small-en-v1.5,61,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/coqui-ai/TTS,8,1,coqui/XTTS-v2,28,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/facebookresearch/metaseq,8,1,facebook/opt-125m,14,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/openai/whisper,7,1,openai/whisper-small,18,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/jonatasgrosman/wav2vec2-sprint,6,2,jonatasgrosman/wav2vec2-large-xlsr-53-portuguese; jonatasgrosman/wav2vec2-large-xlsr-53-russian,18,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/google-research/t5x,5,2,google/flan-t5-base; google/flan-t5-large,24,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/huggingface/trl,5,1,trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,12,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/Stability-AI/generative-models,4,2,stabilityai/sd-turbo; stabilityai/stable-diffusion-xl-base-1.0,6,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/QwenLM/Qwen2.5-Coder,3,1,Qwen/Qwen2.5-Coder-7B-Instruct,9,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/microsoft/unilm,3,2,intfloat/e5-base-v2; intfloat/e5-large-v2,14,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/pyannote/pyannote-audio,3,2,pyannote/speaker-diarization-3.1; pyannote/voice-activity-detection,42,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/QwenLM/Qwen2.5-VL,2,2,Qwen/Qwen2.5-VL-3B-Instruct; Qwen/Qwen2.5-VL-7B-Instruct,7,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/QwenLM/Qwen3-Embedding,2,1,Qwen/Qwen3-Embedding-0.6B,2,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/ZhengPeng7/BiRefNet,2,1,ZhengPeng7/BiRefNet,17,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/bytedance/tarsier,2,1,omni-research/Tarsier2-Recap-7b,3,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/hexgrad/kokoro,2,1,hexgrad/Kokoro-82M,17,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/openai/gpt-2,2,1,openai-community/gpt2,2,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/openai/gpt-oss,2,1,openai/gpt-oss-20b,15,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/LAION-AI/CLIP_benchmark,1,1,laion/CLIP-ViT-H-14-laion2B-s32B-b79K,2,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/NVIDIA/BigVGAN,1,1,nvidia/bigvgan_v2_22khz_80band_256x,4,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/QwenLM/Qwen2-VL,1,1,Qwen/Qwen2-VL-2B-Instruct,17,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/cardiffnlp/xlm-t,1,1,cardiffnlp/twitter-xlm-roberta-base-sentiment,6,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/haotian-liu/LLaVA,1,1,llava-hf/llava-1.5-7b-hf,1,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/lpiccinelli-eth/UniDepth,1,1,lpiccinelli/unidepth-v2-vitl14,2,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/openai/CLIP,1,1,openai/clip-vit-large-patch14,1,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/patrickjohncyh/fashion-clip,1,1,patrickjohncyh/fashion-clip,7,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/stanford-futuredata/ColBERT,1,1,colbert-ir/colbertv2.0,4,Baseline-supporting windows; not semantic validity or model importance
+https://github.com/thuml/Sundial,1,1,thuml/sundial-base-128m,17,Baseline-supporting windows; not semantic validity or model importance

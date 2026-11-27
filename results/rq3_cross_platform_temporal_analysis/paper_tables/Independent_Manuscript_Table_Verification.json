@@ -1,0 +1,44 @@
+[
+  {
+    "project": "Kokoro",
+    "period": "Full shared period",
+    "F": 63.422171565089634,
+    "p": 6.286693438710522e-10,
+    "independent_reconstruction": "PASSED"
+  },
+  {
+    "project": "Kokoro",
+    "period": "Selected 26 weeks",
+    "F": 33.57058915631314,
+    "p": 7.895803384283801e-06,
+    "independent_reconstruction": "PASSED"
+  },
+  {
+    "project": "XTTS T2",
+    "period": "Full shared period",
+    "F": 15.888003526299343,
+    "p": 0.000125027024780115,
+    "independent_reconstruction": "PASSED"
+  },
+  {
+    "project": "XTTS T2",
+    "period": "Previously selected 26 weeks",
+    "F": 3.5905780292581895,
+    "p": 0.07132604530094189,
+    "independent_reconstruction": "PASSED"
+  },
+  {
+    "project": "XTTS T1",
+    "period": "Full shared period",
+    "F": 0.5753632087564762,
+    "p": 0.44985114685545985,
+    "independent_reconstruction": "PASSED"
+  },
+  {
+    "project": "XTTS T1",
+    "period": "Previously selected 26 weeks",
+    "F": 0.24102002542510162,
+    "p": 0.6283318987152441,
+    "independent_reconstruction": "PASSED"
+  }
+]

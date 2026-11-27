@@ -1,0 +1,16 @@
+# Exploratory weekly Granger analysis
+
+We tested total commits and each of 13 substantive categories for all 148 model-linked platform pairs. Unclear and Unresolved are excluded as category outcomes; Total includes every recorded commit. Categories can overlap. Each pair uses its shared observed period through 30 November 2025, complete Friday–Thursday weeks, raw counts, an intercept and one weekly lag. Zeros after first observed platform activity are retained. No search for the best lag or favorable window was performed.
+
+The primary family comprises 4,144 planned tests (148 models × 14 outcomes × two directions). First- and second-half checks split at the middle complete week, giving 12,432 tests across all windows. BH is reported separately for the primary family and for all windows. An additional BY all-window adjustment addresses arbitrary dependence more conservatively. Undefined tests have blank reported p/q values and enter the adjustment as 1 to retain the planned family size. Shared GitHub histories, overlapping windows and overlapping categories create dependence; ordinary BH's assumptions are not guaranteed here.
+
+The SSR F test checks whether the source's lagged count improves a target equation already containing the target's own lag. Every computed F/p was independently recomputed from restricted and unrestricted regression residual sums of squares and checked against the corresponding VAR equation. The lag coefficient can be positive or negative. In-sample change in R-squared is descriptive and is not out-of-sample forecasting validation.
+
+Diagnostics include ADF with intercept/AIC lag selection, KPSS with intercept/automatic lags, VAR stability, adjusted residual whiteness at eight lags, residual normality and ARCH checks. A supplementary descriptive screen requires both ADF/KPSS screens to pass, stable VAR and whiteness p≥0.05, at least 26 weeks and at least eight active weeks on each platform. Passing this screen does not certify model validity; normality and ARCH results remain separately visible. It does not alter any multiple-testing family.
+
+Half-period tests assess whether a full-period signal repeats. A nonsignificant half is not proof of absence, especially with fewer observations. All results remain exploratory. Sparse and bursty counts, initialization imports, nonstationarity, residual dependence, incomplete histories and proposed rather than fully validated category labels limit inference. A shared GitHub codebase may serve several HF models. Predictive association does not establish causal influence, semantic correspondence, copying, or update propagation.
+
+Source numeric tables are the shared weekly CSVs in RQ3_All_148_Classified_Timelines/Numbers. Mapping is the original RQ3 148-model mapping used by those graphs, not the separate RQ0 77-repository mapping. Full-history plots are context; time before a platform's observed history is not imputed as zero. Per-series input fingerprints and test settings are retained in Cache and Analysis_Plan.json.
+
+Documentation: https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.grangercausalitytests.html
+Multiple testing: https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html

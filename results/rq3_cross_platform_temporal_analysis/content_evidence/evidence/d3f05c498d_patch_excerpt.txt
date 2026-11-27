@@ -1,0 +1,14 @@
+Original patch line numbers; excerpts may omit intermediate lines.
+1: diff --git a/README.md b/README.md
+3: --- a/README.md
+4: +++ b/README.md
+41: -# 🇬🇧 'b' => British English
+42: -pipeline = KPipeline(lang_code='a') # make sure lang_code matches voice
+43: +# 🇺🇸 'a' => American English, 🇬🇧 'b' => British English
+45: +# 🇨🇳 'z' => Mandarin Chinese: pip install misaki[zh]
+46: +pipeline = KPipeline(lang_code='a') # <= make sure lang_code matches voice
+47:  
+74: @@ -45,3 +58,16 @@ for i, (gs, ps, audio) in enumerate(generator):
+75:      display(Audio(data=audio, rate=24000, autoplay=i==0))
+76:      sf.write(f'{i}.wav', audio, 24000) # save each audio file
+77:  ```

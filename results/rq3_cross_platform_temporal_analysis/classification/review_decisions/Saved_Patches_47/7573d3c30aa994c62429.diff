@@ -1,0 +1,90 @@
+diff --git a/mol_dqn/chemgraph/dqn/deep_q_networks.py b/mol_dqn/chemgraph/dqn/deep_q_networks.py
+index d6c0f4146..0cdd2f948 100644
+--- a/mol_dqn/chemgraph/dqn/deep_q_networks.py
++++ b/mol_dqn/chemgraph/dqn/deep_q_networks.py
+@@ -366,12 +366,12 @@ class DeepQNetwork(object):
+     Returns:
+       Integer. which action to be performed.
+     """
+-    return np.asscalar(tf.get_default_session().run(
++    return tf.get_default_session().run(
+         self.action,
+         feed_dict={
+             self.observations: observations,
+             self.head: head
+-        }))
++        }).item()
+ 
+   def get_action(self,
+                  observations,
+@@ -593,8 +593,7 @@ class MultiObjectiveDeepQNetwork(DeepQNetwork):
+     for i, reward_value in enumerate(reward):
+       feed_dict[self.rewards[i]] = reward_value
+     # calculated the weighted sum of the rewards.
+-    feed_dict[self.weighted_reward] = np.asscalar(
+-        np.array([reward]).dot(self.objective_weight))
++    feed_dict[self.weighted_reward] = np.array([reward]).dot(self.objective_weight).item()
+     return tf.get_default_session().run(
+         self.episode_summary, feed_dict=feed_dict)
+ 
+@@ -609,13 +608,13 @@ class MultiObjectiveDeepQNetwork(DeepQNetwork):
+     Returns:
+       Integer. which action to be performed.
+     """
+-    return np.asscalar(tf.get_default_session().run(
++    return tf.get_default_session().run(
+         self.action,
+         feed_dict={
+             self.observations: observations,
+             self.objective_weight_input: self.objective_weight,
+             self.head: head
+-        }))
++        }).item()
+ 
+ 
+ def multi_layer_model(inputs, hparams, reuse=None):
+diff --git a/mol_dqn/experimental/deep_q_networks_noise.py b/mol_dqn/experimental/deep_q_networks_noise.py
+index 5714e1371..7f658937d 100644
+--- a/mol_dqn/experimental/deep_q_networks_noise.py
++++ b/mol_dqn/experimental/deep_q_networks_noise.py
+@@ -355,12 +355,12 @@ class DeepQNetwork(object):
+     Returns:
+       Integer. which action to be performed.
+     """
+-    return np.asscalar(tf.get_default_session().run(
++    return tf.get_default_session().run(
+         self.action,
+         feed_dict={
+             self.observations: observations,
+             self.head: head
+-        }))
++        }).item()
+ 
+   def get_action(self,
+                  observations,
+@@ -689,8 +689,7 @@ class MultiObjectiveDeepQNetwork(DeepQNetwork):
+     for i, reward_value in enumerate(reward):
+       feed_dict[self.rewards[i]] = reward_value
+     # calculated the weighted sum of the rewards.
+-    feed_dict[self.weighted_reward] = np.asscalar(
+-        np.array([reward]).dot(self.objective_weight))
++    feed_dict[self.weighted_reward] = np.array([reward]).dot(self.objective_weight).item()
+     return tf.get_default_session().run(
+         self.episode_summary, feed_dict=feed_dict)
+ 
+@@ -705,13 +704,13 @@ class MultiObjectiveDeepQNetwork(DeepQNetwork):
+     Returns:
+       Integer. which action to be performed.
+     """
+-    return np.asscalar(tf.get_default_session().run(
++    return tf.get_default_session().run(
+         self.action,
+         feed_dict={
+             self.observations: observations,
+             self.objective_weight_input: self.objective_weight,
+             self.head: head
+-        }))
++        }).item()
+ 
+ 
+ def multi_layer_model(inputs, hparams, reuse=None):

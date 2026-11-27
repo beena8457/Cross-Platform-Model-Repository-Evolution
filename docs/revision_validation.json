@@ -1,0 +1,70 @@
+[
+  {
+    "check": "granger_full_summary_reproduction",
+    "passed": true,
+    "summary": {
+      "models": 148,
+      "outcomes": 14,
+      "planned_primary_tests": 4144,
+      "planned_all_window_tests": 12432,
+      "computed_all_window_tests": 2177,
+      "computed_primary_tests": 1004,
+      "primary_BH_signals": 96,
+      "models_with_primary_BH_signals": 54,
+      "activity_and_diagnostic_supported_primary_signals": 0,
+      "primary_signals_repeated_in_both_halves_BH": 3,
+      "nonestimable_reasons": {
+        "At least one platform series is constant": 10002,
+        "InfeasibleTestError: The Granger causality test statistic cannot be computed because the VAR has a perfect fit of the data.": 159,
+        "Missing saved platform history": 84,
+        "InfeasibleTestError: The x values include a column with constant values and so the test statistic cannot be computed.": 6,
+        "Rank-deficient unrestricted design": 4
+      }
+    }
+  },
+  {
+    "check": "granger_full_statistics_reproduction",
+    "passed": true,
+    "rows": 4144,
+    "numeric_values_checked": 3012
+  },
+  {
+    "check": "granger_six_months_summary_reproduction",
+    "passed": true,
+    "summary": {
+      "models": 148,
+      "selected_windows": 113,
+      "planned_tests": 4144,
+      "estimable_tests": 769,
+      "BH_signals": 29,
+      "models_with_BH_signals": 18,
+      "signals_passing_combined_screen": 0,
+      "nonestimable_reasons": {
+        "At least one platform series is constant": 2338,
+        "InfeasibleTestError: The Granger causality test statistic cannot be computed because the VAR has a perfect fit of the data.": 43,
+        "No previously selected window: NO_WINDOW_WITH_BOTH_PLATFORMS_ACTIVE": 224,
+        "No previously selected window: ACTIVITY_TOO_CONCENTRATED_FOR_MINIMAL_FILTER": 560,
+        "No previously selected window: SHARED_HISTORY_SHORTER_THAN_WINDOW": 168,
+        "InfeasibleTestError: The x values include a column with constant values and so the test statistic cannot be computed.": 12,
+        "Rank-deficient unrestricted design": 2,
+        "No previously selected window: MISSING_SAVED_PLATFORM_HISTORY": 28
+      }
+    }
+  },
+  {
+    "check": "granger_six_months_statistics_reproduction",
+    "passed": true,
+    "rows": 4144,
+    "numeric_values_checked": 2307
+  },
+  {
+    "check": "birefnet_kappa_reproduction",
+    "passed": true,
+    "kappa": 0.5791028877233402
+  },
+  {
+    "check": "final_commit_identity_uniqueness",
+    "passed": true,
+    "commits": 53792
+  }
+]

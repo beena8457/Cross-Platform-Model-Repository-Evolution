@@ -1,0 +1,11 @@
+﻿model_id,period,planned_tests,estimable_tests,BH_significant_tests,significant_category_directions,signals_passing_activity_and_diagnostics
+coqui/XTTS-v2,Full shared period,28,14,3,Data: GitHub -> Hugging Face; Repository maintenance: Hugging Face -> GitHub; Tokenization and preprocessing: Hugging Face -> GitHub,0
+coqui/XTTS-v2,Selected 26 weeks,28,14,2,Data: GitHub -> Hugging Face; Tokenization and preprocessing: Hugging Face -> GitHub,0
+hexgrad/Kokoro-82M,Full shared period,28,14,3,Configuration: Hugging Face -> GitHub; Documentation and model cards: Hugging Face -> GitHub; Total: Hugging Face -> GitHub,0
+hexgrad/Kokoro-82M,Selected 26 weeks,28,14,2,Configuration: Hugging Face -> GitHub; Documentation and model cards: Hugging Face -> GitHub,0
+stabilityai/sd-turbo,Full shared period,28,8,0,,0
+stabilityai/sd-turbo,Selected 26 weeks,28,4,0,,0
+lpiccinelli/unidepth-v2-vitl14,Full shared period,28,6,0,,0
+lpiccinelli/unidepth-v2-vitl14,Selected 26 weeks,28,0,0,,0
+nvidia/bigvgan_v2_22khz_80band_256x,Full shared period,28,6,1,Repository maintenance: Hugging Face -> GitHub,0
+nvidia/bigvgan_v2_22khz_80band_256x,Selected 26 weeks,28,6,0,,0

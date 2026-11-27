@@ -1,0 +1,37 @@
+{
+  "models": 148,
+  "outcomes": [
+    "Total",
+    "Configuration",
+    "Data",
+    "Dependencies and packaging",
+    "Documentation and model cards",
+    "Evaluation",
+    "Inference and deployment",
+    "Licensing and governance",
+    "Model architecture",
+    "Repository maintenance",
+    "Testing and automation",
+    "Tokenization and preprocessing",
+    "Training and fine-tuning",
+    "Weights and checkpoints"
+  ],
+  "frequency": "weekly",
+  "lag": 1,
+  "windows": [
+    "Full common period",
+    "First half",
+    "Second half"
+  ],
+  "directions": [
+    "GitHub -> Hugging Face",
+    "Hugging Face -> GitHub"
+  ],
+  "cutoff": "2025-11-30",
+  "weeks": "Complete Friday-Thursday weeks",
+  "method": "Raw-count intercept SSR F test; shared period only",
+  "primary_family": 4144,
+  "all_windows_family": 12432,
+  "adjustment": "BH primary family, BH all windows, BY all windows sensitivity",
+  "worker_sha256": "43361131eb50aa75840e2885088d1782b39db6f6981ad65f19118ccd14fc6867"
+}

@@ -1,0 +1,303 @@
+diff --git a/eeg_modelling/eeg_viewer/static/js/dispatcher.js b/eeg_modelling/eeg_viewer/static/js/dispatcher.js
+index 89465c4e6..d9794fcc1 100644
+--- a/eeg_modelling/eeg_viewer/static/js/dispatcher.js
++++ b/eeg_modelling/eeg_viewer/static/js/dispatcher.js
+@@ -24,9 +24,11 @@ const ActionType = {
+   ADD_WAVE_EVENT: 'addWaveEvent',
+   ANNOTATION_SELECTION: 'annotationSelection',
+   CHANGE_TYPING_STATUS: 'changeTypingStatus',
++  DELETE_WAVE_EVENT: 'deleteWaveEvent',
+   ERROR: 'error',
+   MENU_FILE_LOAD: 'menuFileLoad',
+   NAV_BAR_CHUNK_REQUEST: 'navBarChunkRequest',
++  NAVIGATE_TO_SPAN: 'navigateToSpan',
+   PREDICTION_CHUNK_REQUEST: 'predictionChunkRequest',
+   PREDICTION_MODE_SELECTION: 'predictionModeSelection',
+   PREDICTION_LABEL_SELECTION: 'predictionLabelSelection',
+@@ -63,6 +65,14 @@ let ActionEvent;
+  */
+ let TimeData;
+ 
++/**
++ * @typedef {{
++ *   startTime: number,
++ *   duration: number,
++ * }}
++ */
++let TimeSpanData;
++
+ /**
+  * @typedef {{
+  *   tfExSSTablePath: ?string,
+@@ -123,6 +133,13 @@ let RequestStartData;
+  */
+ let IsTypingData;
+ 
++/**
++ * @typedef {{
++ *   id: number,
++ * }}
++ */
++let IdData;
++
+ 
+ class Dispatcher {
+ 
+@@ -164,8 +181,10 @@ exports = Dispatcher;
+ exports.ActionType = ActionType;
+ exports.FragmentData = FragmentData;
+ exports.TimeData = TimeData;
++exports.TimeSpanData = TimeSpanData;
+ exports.FileParamData = FileParamData;
+ exports.ErrorData = ErrorData;
+ exports.SelectionData = SelectionData;
+ exports.RequestStartData = RequestStartData;
+ exports.IsTypingData = IsTypingData;
++exports.IdData = IdData;
+diff --git a/eeg_modelling/eeg_viewer/static/js/main.js b/eeg_modelling/eeg_viewer/static/js/main.js
+index fdc97d9cd..db1351ced 100644
+--- a/eeg_modelling/eeg_viewer/static/js/main.js
++++ b/eeg_modelling/eeg_viewer/static/js/main.js
+@@ -95,7 +95,18 @@ goog.exportSymbol('toolBar.prevSec', goog.bind(toolBar.prevSec, toolBar));
+ /** @const {!WindowLocation} */
+ const windowLocation = WindowLocation.getInstance();
+ 
+-WaveEvents.getInstance();
++/** @const {!WaveEvents} */
++const waveEvents = WaveEvents.getInstance();
++goog.exportSymbol(
++    'waveEvents.closeWaveEventMenu',
++    goog.bind(waveEvents.closeWaveEventMenu, waveEvents));
++goog.exportSymbol(
++    'waveEvents.deleteWaveEvent',
++    goog.bind(waveEvents.deleteWaveEvent, waveEvents));
++goog.exportSymbol(
++    'waveEvents.navigateToWaveEvent',
++    goog.bind(waveEvents.navigateToWaveEvent, waveEvents));
++
+ 
+ /**
+  * Make a request to the server when the URL changes.
+diff --git a/eeg_modelling/eeg_viewer/static/js/store.js b/eeg_modelling/eeg_viewer/static/js/store.js
+index c350e6764..3023b14fc 100644
+--- a/eeg_modelling/eeg_viewer/static/js/store.js
++++ b/eeg_modelling/eeg_viewer/static/js/store.js
+@@ -294,10 +294,14 @@ class Store {
+                      this.handleAnnotationSelection);
+     registerCallback(Dispatcher.ActionType.CHANGE_TYPING_STATUS,
+                      this.handleChangeTypingStatus);
++    registerCallback(Dispatcher.ActionType.DELETE_WAVE_EVENT,
++                     this.handleDeleteWaveEvent);
+     registerCallback(Dispatcher.ActionType.ERROR,
+                      this.handleError);
+     registerCallback(Dispatcher.ActionType.MENU_FILE_LOAD,
+                      this.handleMenuFileLoad);
++    registerCallback(Dispatcher.ActionType.NAVIGATE_TO_SPAN,
++                     this.handleNavigateToSpan);
+     registerCallback(Dispatcher.ActionType.NAV_BAR_CHUNK_REQUEST,
+                      this.handleNavBarRequest);
+     registerCallback(Dispatcher.ActionType.REQUEST_RESPONSE_ERROR,
+@@ -443,6 +447,17 @@ class Store {
+     };
+   }
+ 
++  /**
++   * Handles data from an DELETE_WAVE_EVENT action, which will delete an event.
++   * @param {!Dispatcher.IdData} data The wave event to delete.
++   * @return {!PartialStoreData} store data with changed properties.
++   */
++  handleDeleteWaveEvent(data) {
++    return {
++      waveEvents: this.storeData.waveEvents.filter(wave => wave.id !== data.id),
++    };
++  }
++
+   /**
+    * Handles data from a REQUEST_RESPONSE_OK action.
+    * @param {!DataResponse} data The data payload from the action.
+@@ -824,6 +839,20 @@ class Store {
+     };
+   }
+ 
++  /**
++   * Handles data from a NAVIGATE_TO_SPAN action which will update the
++   * chunk start trying to leave the span of interest in the middle of the view.
++   * @param {!Dispatcher.TimeSpanData} data The data payload from the action.
++   * @return {?PartialStoreData} store data with changed properties.
++   */
++  handleNavigateToSpan(data) {
++    const spanCenter = data.startTime + data.duration / 2;
++    const chunkStart = spanCenter - this.storeData.chunkDuration / 2;
++    return {
++      chunkStart: Math.round(chunkStart),
++    };
++  }
++
+   /**
+    * Converts a ChannelDataId instance to a string format where multiple
+    * channels are separated by a '-' character.
+@@ -881,6 +910,7 @@ goog.addSingletonGetter(Store);
+ 
+ exports = Store;
+ exports.StoreData = StoreData;
++exports.Annotation = Annotation;
+ exports.ErrorInfo = ErrorInfo;
+ exports.Property = Property;
+ exports.PredictionMode = PredictionMode;
+diff --git a/eeg_modelling/eeg_viewer/static/js/wave_events.js b/eeg_modelling/eeg_viewer/static/js/wave_events.js
+index 267d12b03..2b1eae354 100644
+--- a/eeg_modelling/eeg_viewer/static/js/wave_events.js
++++ b/eeg_modelling/eeg_viewer/static/js/wave_events.js
+@@ -21,6 +21,7 @@
+ 
+ goog.module('eeg_modelling.eeg_viewer.WaveEvents');
+ 
++const Dispatcher = goog.require('eeg_modelling.eeg_viewer.Dispatcher');
+ const Store = goog.require('eeg_modelling.eeg_viewer.Store');
+ const dom = goog.require('goog.dom');
+ const formatter = goog.require('eeg_modelling.eeg_viewer.formatter');
+@@ -38,6 +39,12 @@ class WaveEvents {
+     this.tableId_ = 'wave-events-table';
+     /** @private {string} */
+     this.emptyTextId_ = 'no-events-text';
++
++    /** @private @const {string} */
++    this.actionMenuContainer_ = 'event-actions-container';
++
++    /** @private {?Store.Annotation} */
++    this.clickedWaveEvent_ = null;
+   }
+ 
+   /**
+@@ -61,7 +68,7 @@ class WaveEvents {
+     document.getElementById(this.tableId_).appendChild(tableBody);
+ 
+     store.waveEvents.forEach((waveEvent) => {
+-      const row = document.createElement('tr');
++      const row = /** @type {!HTMLElement} */ (document.createElement('tr'));
+       const addTextElementToRow = (text) => {
+         const element = document.createElement('td');
+         element.classList.add('mdl-data-table__cell--non-numeric');
+@@ -75,9 +82,72 @@ class WaveEvents {
+       addTextElementToRow(formatter.formatTime(absStartTime, true));
+       addTextElementToRow(formatter.formatDuration(waveEvent.duration));
+ 
++      row.onclick = (event) => {
++        const top = event.y - event.offsetY + row.offsetHeight;
++        this.handleWaveEventClick(waveEvent, top);
++      };
++
+       tableBody.appendChild(row);
+     });
+   }
++
++  /**
++   * Handles a click in a wave event in the list, which will open the actions
++   * menu.
++   * @param {!Store.Annotation} waveEvent Wave event clicked.
++   * @param {number} top Top coordinate to position the wave event actions card.
++   */
++  handleWaveEventClick(waveEvent, top) {
++    if (this.clickedWaveEvent_ && this.clickedWaveEvent_.id === waveEvent.id) {
++      this.closeWaveEventMenu();
++      return;
++    }
++
++    this.clickedWaveEvent_ = waveEvent;
++
++    const menuContainer = document.getElementById(this.actionMenuContainer_);
++    menuContainer.style.top = `${top}px`;
++    menuContainer.classList.remove('hidden');
++  }
++
++  /**
++   * Navigates to the previously clicked Wave Event,
++   * and closes the wave event actions menu.
++   */
++  navigateToWaveEvent() {
++    const { startTime, duration } = this.clickedWaveEvent_;
++    this.closeWaveEventMenu();
++    Dispatcher.getInstance().sendAction({
++      actionType: Dispatcher.ActionType.NAVIGATE_TO_SPAN,
++      data: {
++        startTime,
++        duration,
++      },
++    });
++  }
++
++  /**
++   * Deletes the previously clicked wave event, and closes the wave event
++   * actions menu.
++   */
++  deleteWaveEvent() {
++    const waveEventId = this.clickedWaveEvent_.id;
++    this.closeWaveEventMenu();
++    Dispatcher.getInstance().sendAction({
++      actionType: Dispatcher.ActionType.DELETE_WAVE_EVENT,
++      data: {
++        id: waveEventId,
++      },
++    });
++  }
++
++  /**
++   * Closes the wave event actions menu and clears the selection.
++   */
++  closeWaveEventMenu() {
++    utils.hideElement(this.actionMenuContainer_);
++    this.clickedWaveEvent_ = null;
++  }
+ }
+ 
+ goog.addSingletonGetter(WaveEvents);
+diff --git a/eeg_modelling/eeg_viewer/static/styles/styles.css b/eeg_modelling/eeg_viewer/static/styles/styles.css
+index 8d6f41300..42336f1da 100644
+--- a/eeg_modelling/eeg_viewer/static/styles/styles.css
++++ b/eeg_modelling/eeg_viewer/static/styles/styles.css
+@@ -300,3 +300,19 @@ th i.sorted, th i.sorted-reverse {
+ #save-wave-event-button {
+   float: right;
+ }
++
++.event-actions-container {
++  position: fixed;
++  min-height: auto;
++  width: 280px;
++  right: 0px;
++  background-color: white;
++}
++
++.event-actions-container .mdl-card__menu {
++  margin-top: 0;
++}
++
++.mdl-button.block {
++  display: block;
++}
+diff --git a/eeg_modelling/eeg_viewer/templates/index.html b/eeg_modelling/eeg_viewer/templates/index.html
+index 97903d17f..2fec129d5 100644
+--- a/eeg_modelling/eeg_viewer/templates/index.html
++++ b/eeg_modelling/eeg_viewer/templates/index.html
+@@ -379,6 +379,21 @@
+            </thead>
+           </table>
+         </div>
++        <div id="event-actions-container" class="event-actions-container hidden mdl-shadow--2dp">
++          <div class="mdl-card__menu">
++            <button class="mdl-button mdl-button--icon mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.closeWaveEventMenu()">
++              <i class="material-icons">close</i>
++            </button>
++          </div>
++          <div class="mdl-card__actions mdl-card--border">
++            <button class="block mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.navigateToWaveEvent()">
++              Navigate to
++            </button>
++            <button class="block mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.deleteWaveEvent()">
++              Delete
++            </button>
++          </div>
++        </div>
+       </div>
+       <div id="file-menu-modal">
+         <div id="file-menu" class="mdl-card mdl-shadow--2dp">

@@ -1,0 +1,7 @@
+﻿project,period,source_category,target_category,observations,F,raw_p,BH_q,correction_family,source_active_weeks,target_active_weeks,stationarity_passed,residual_whiteness_p,activity_screen_passed,combined_supported
+Kokoro,Full shared period,HF documentation,GH documentation,46,63.42217156508961,6.28669343871054e-10,1.1326981569572381e-07,"Original 4144 tests, separately per period",8,10,False,0.3030983414259096,True,False
+Kokoro,Selected 26 weeks,HF documentation,GH documentation,26,33.570589156313126,7.895803384283825e-06,0.0016360104612236086,"Original 4144 tests, separately per period",8,10,False,0.89526345385091,True,False
+XTTS T2,Full shared period,HF weights,GH configuration,108,15.888003526299343,0.000125027024780115,0.00100021619824092,Additional post-hoc family of 24 tests across both periods,5,6,False,2.137541760771997e-15,False,False
+XTTS T2,Previously selected 26 weeks,HF weights,GH configuration,26,3.590578029258193,0.07132604530094176,0.24454644103180032,Additional post-hoc family of 24 tests across both periods,5,6,False,0.22710563077484927,False,False
+XTTS T1,Full shared period,GH architecture,HF configuration,108,0.5753632087564761,0.44985114685545985,1.0,Additional post-hoc family of 24 tests across both periods,4,3,False,3.761062203420172e-17,False,False
+XTTS T1,Previously selected 26 weeks,GH architecture,HF configuration,26,0.24102002542510595,0.6283318987152409,1.0,Additional post-hoc family of 24 tests across both periods,4,3,False,0.16229761520993827,False,False

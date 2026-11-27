@@ -1,0 +1,32 @@
+diff --git a/fairseq/pdb.py b/fairseq/pdb.py
+index d43234014d..2ba9982a80 100644
+--- a/fairseq/pdb.py
++++ b/fairseq/pdb.py
+@@ -14,9 +14,12 @@
+ __all__ = ['set_trace']
+ 
+ 
+-_stdin_fd = sys.stdin.fileno()
+ _stdin = [None]
+ _stdin_lock = multiprocessing.Lock()
++try:
++    _stdin_fd = sys.stdin.fileno()
++except Exception:
++    _stdin_fd = None
+ 
+ 
+ class MultiprocessingPdb(pdb.Pdb):
+@@ -32,9 +35,10 @@ def _cmdloop(self):
+         stdin_bak = sys.stdin
+         with _stdin_lock:
+             try:
+-                if not _stdin[0]:
+-                    _stdin[0] = os.fdopen(_stdin_fd)
+-                sys.stdin = _stdin[0]
++                if _stdin_fd is not None:
++                    if not _stdin[0]:
++                        _stdin[0] = os.fdopen(_stdin_fd)
++                    sys.stdin = _stdin[0]
+                 self.cmdloop()
+             finally:
+                 sys.stdin = stdin_bak

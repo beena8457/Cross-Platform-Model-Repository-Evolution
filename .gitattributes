@@ -1,0 +1,3 @@
+# Saved patches are research evidence: retain original bytes and whitespace.
+*.diff -text -whitespace
+results/rq3_cross_platform_temporal_analysis/content_evidence/evidence/** -text -whitespace

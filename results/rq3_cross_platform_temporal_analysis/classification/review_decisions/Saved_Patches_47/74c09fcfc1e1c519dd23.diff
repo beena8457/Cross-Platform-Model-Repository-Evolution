@@ -1,0 +1,176 @@
+diff --git a/recipes/minimal_examples/neural_networks/ASR_CTC/experiment.py b/recipes/minimal_examples/neural_networks/ASR_CTC/experiment.py
+index 68c802b58f..d3a117fef4 100755
+--- a/recipes/minimal_examples/neural_networks/ASR_CTC/experiment.py
++++ b/recipes/minimal_examples/neural_networks/ASR_CTC/experiment.py
+@@ -3,8 +3,9 @@
+ import speechbrain as sb
+ from speechbrain.decoders.ctc import ctc_greedy_decode
+ from speechbrain.decoders.decoders import undo_padding
+-from speechbrain.utils.edit_distance import wer_summary
+ from speechbrain.utils.edit_distance import wer_details_for_batch
++from speechbrain.utils.train_logger import summarize_average
++from speechbrain.utils.train_logger import summarize_error_rate
+ 
+ current_dir = os.path.dirname(os.path.abspath(__file__))
+ params_file = os.path.join(current_dir, "params.yaml")
+@@ -41,20 +42,11 @@ def compute_objectives(self, predictions, targets, train=True):
+ 
+         return loss
+ 
+-    def summarize(self, stats, test=False):
+-        summary = {"loss": float(sum(stats["loss"]) / len(stats["loss"]))}
+-
+-        if "PER" in stats:
+-            per_summary = wer_summary(stats["PER"])
+-            summary["PER"] = per_summary["WER"]
+-
+-        return summary
+-
+     def on_epoch_end(self, epoch, train_stats, valid_stats):
+         print("Epoch %d complete" % epoch)
+-        print("Train loss: %.2f" % train_stats["loss"])
+-        print("Valid loss: %.2f" % valid_stats["loss"])
+-        print("Valid PER: %.2f" % valid_stats["PER"])
++        print("Train loss: %.2f" % summarize_average(train_stats["loss"]))
++        print("Valid loss: %.2f" % summarize_average(valid_stats["loss"]))
++        print("Valid PER: %.2f" % summarize_error_rate(valid_stats["PER"]))
+ 
+ 
+ train_set = params.train_loader()
+@@ -65,4 +57,4 @@ def on_epoch_end(self, epoch, train_stats, valid_stats):
+ )
+ ctc_brain.fit(range(params.N_epochs), train_set, params.valid_loader())
+ test_stats = ctc_brain.evaluate(params.test_loader())
+-print("Test PER: %.2f" % test_stats["PER"])
++print("Test PER: %.2f" % summarize_error_rate(test_stats["PER"]))
+diff --git a/recipes/minimal_examples/neural_networks/ASR_DNN_HMM/experiment.py b/recipes/minimal_examples/neural_networks/ASR_DNN_HMM/experiment.py
+index 708967ed89..710561f537 100755
+--- a/recipes/minimal_examples/neural_networks/ASR_DNN_HMM/experiment.py
++++ b/recipes/minimal_examples/neural_networks/ASR_DNN_HMM/experiment.py
+@@ -1,6 +1,7 @@
+ #!/usr/bin/python
+ import os
+ import speechbrain as sb
++from speechbrain.utils.train_logger import summarize_average
+ 
+ current_dir = os.path.dirname(os.path.abspath(__file__))
+ params_file = os.path.join(current_dir, "params.yaml")
+@@ -47,9 +48,9 @@ def summarize(self, stats, test=False):
+ 
+     def on_epoch_end(self, epoch, train_stats, valid_stats):
+         print("Epoch %d complete" % epoch)
+-        print("Train loss: %.2f" % train_stats["loss"])
+-        print("Valid loss: %.2f" % valid_stats["loss"])
+-        print("Valid error: %.2f" % valid_stats["error"])
++        print("Train loss: %.2f" % summarize_average(train_stats["loss"]))
++        print("Valid loss: %.2f" % summarize_average(valid_stats["loss"]))
++        print("Valid error: %.2f" % summarize_average(valid_stats["error"]))
+ 
+ 
+ train_set = params.train_loader()
+@@ -60,4 +61,4 @@ def on_epoch_end(self, epoch, train_stats, valid_stats):
+ )
+ asr_brain.fit(range(params.N_epochs), train_set, params.valid_loader())
+ test_stats = asr_brain.evaluate(params.test_loader())
+-print("Test error: %.2f" % test_stats["error"])
++print("Test error: %.2f" % summarize_average(test_stats["error"]))
+diff --git a/recipes/minimal_examples/neural_networks/autoencoder/experiment.py b/recipes/minimal_examples/neural_networks/autoencoder/experiment.py
+index 099c4a58ac..44d0aa152d 100755
+--- a/recipes/minimal_examples/neural_networks/autoencoder/experiment.py
++++ b/recipes/minimal_examples/neural_networks/autoencoder/experiment.py
+@@ -1,6 +1,7 @@
+ #!/usr/bin/python
+ import os
+ import speechbrain as sb
++from speechbrain.utils.train_logger import summarize_average
+ 
+ current_dir = os.path.dirname(os.path.abspath(__file__))
+ params_file = os.path.join(current_dir, "params.yaml")
+@@ -46,8 +47,8 @@ def evaluate_batch(self, batch):
+ 
+     def on_epoch_end(self, epoch, train_stats, valid_stats):
+         print("Completed epoch %d" % epoch)
+-        print("Train loss: %.3f" % train_stats["loss"])
+-        print("Valid loss: %.3f" % valid_stats["loss"])
++        print("Train loss: %.3f" % summarize_average(train_stats["loss"]))
++        print("Valid loss: %.3f" % summarize_average(valid_stats["loss"]))
+ 
+ 
+ train_set = params.train_loader()
+@@ -58,4 +59,4 @@ def on_epoch_end(self, epoch, train_stats, valid_stats):
+ )
+ auto_brain.fit(range(params.N_epochs), train_set, params.valid_loader())
+ test_stats = auto_brain.evaluate(params.test_loader())
+-print("Test loss: %.3f" % test_stats["loss"])
++print("Test loss: %.3f" % summarize_average(test_stats["loss"]))
+diff --git a/recipes/minimal_examples/neural_networks/autoencoder_tensorboard/experiment.py b/recipes/minimal_examples/neural_networks/autoencoder_tensorboard/experiment.py
+index 7cb8223d75..20a4db4c43 100755
+--- a/recipes/minimal_examples/neural_networks/autoencoder_tensorboard/experiment.py
++++ b/recipes/minimal_examples/neural_networks/autoencoder_tensorboard/experiment.py
+@@ -1,7 +1,7 @@
+ #!/usr/bin/python
+ import os
+-import torch
+ import speechbrain as sb
++from speechbrain.utils.train_logger import summarize_average
+ from speechbrain.utils.train_logger import TensorboardLogger
+ 
+ current_dir = os.path.dirname(os.path.abspath(__file__))
+@@ -50,8 +50,8 @@ def evaluate_batch(self, batch):
+ 
+     def on_epoch_end(self, epoch, train_stats, valid_stats):
+         train_logger.log_stats({"Epoch": epoch}, train_stats, valid_stats)
+-        print("Train loss: %.3f" % torch.Tensor(train_stats["loss"]).mean())
+-        print("Valid loss: %.3f" % torch.Tensor(valid_stats["loss"]).mean())
++        print("Train loss: %.3f" % summarize_average(train_stats["loss"]))
++        print("Valid loss: %.3f" % summarize_average(valid_stats["loss"]))
+ 
+ 
+ train_set = params.train_loader()
+@@ -62,4 +62,4 @@ def on_epoch_end(self, epoch, train_stats, valid_stats):
+ )
+ auto_brain.fit(range(params.N_epochs), train_set, params.valid_loader())
+ test_stats = auto_brain.evaluate(params.test_loader())
+-print("Test loss: %.3f" % torch.Tensor(test_stats["loss"]).mean())
++print("Test loss: %.3f" % summarize_average(test_stats["loss"]))
+diff --git a/recipes/minimal_examples/neural_networks/speaker_identification/experiment.py b/recipes/minimal_examples/neural_networks/speaker_identification/experiment.py
+index d74af124e8..91c31eb79c 100755
+--- a/recipes/minimal_examples/neural_networks/speaker_identification/experiment.py
++++ b/recipes/minimal_examples/neural_networks/speaker_identification/experiment.py
+@@ -2,6 +2,7 @@
+ import os
+ import torch
+ import speechbrain as sb
++from speechbrain.utils.train_logger import summarize_average
+ 
+ current_dir = os.path.dirname(os.path.abspath(__file__))
+ params_file = os.path.join(current_dir, "params.yaml")
+@@ -38,19 +39,11 @@ def compute_objectives(self, predictions, targets, train=True):
+ 
+         return loss
+ 
+-    def summarize(self, stats, test=False):
+-        summary = {"loss": float(sum(stats["loss"]) / len(stats["loss"]))}
+-
+-        if "error" in stats:
+-            summary["error"] = float(sum(stats["error"]) / len(stats["error"]))
+-
+-        return summary
+-
+     def on_epoch_end(self, epoch, train_stats, valid_stats):
+         print("Epoch %d complete" % epoch)
+-        print("Train loss: %.2f" % train_stats["loss"])
+-        print("Valid loss: %.2f" % valid_stats["loss"])
+-        print("Valid error: %.2f" % valid_stats["error"])
++        print("Train loss: %.2f" % summarize_average(train_stats["loss"]))
++        print("Valid loss: %.2f" % summarize_average(valid_stats["loss"]))
++        print("Valid error: %.2f" % summarize_average(valid_stats["error"]))
+ 
+ 
+ train_set = params.train_loader()
+@@ -61,4 +54,4 @@ def on_epoch_end(self, epoch, train_stats, valid_stats):
+ )
+ spk_id_brain.fit(range(params.N_epochs), train_set, params.valid_loader())
+ test_stats = spk_id_brain.evaluate(params.test_loader())
+-print("Test error: %.2f" % test_stats["error"])
++print("Test error: %.2f" % summarize_average(test_stats["error"]))

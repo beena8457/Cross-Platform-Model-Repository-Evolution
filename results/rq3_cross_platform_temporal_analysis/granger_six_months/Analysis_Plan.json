@@ -1,0 +1,30 @@
+{
+  "models": 148,
+  "models_with_selected_windows": 113,
+  "outcomes": [
+    "Total",
+    "Configuration",
+    "Data",
+    "Dependencies and packaging",
+    "Documentation and model cards",
+    "Evaluation",
+    "Inference and deployment",
+    "Licensing and governance",
+    "Model architecture",
+    "Repository maintenance",
+    "Testing and automation",
+    "Tokenization and preprocessing",
+    "Training and fine-tuning",
+    "Weights and checkpoints"
+  ],
+  "frequency": "weekly",
+  "lag": 1,
+  "window_weeks": 26,
+  "window_days": 182,
+  "planned_primary_family": 4144,
+  "selection_file": "Project_Window_Summary_148.csv",
+  "selection_sha256": "afb5383427644102a690a9185a77d39cece6cfb89be61bf0d29955bff3c4486b",
+  "window_selection": "Reuse previously selected dates without changing or optimizing them. Dates differ by model. No fallback to best-available windows.",
+  "selection_limit": "Windows were selected for favorable total-activity patterns, not by p-values. All tests are conditional exploratory analyses. BH does not remove selection bias.",
+  "worker_sha256": "a7045c69f284dbb1229e435b758daf14f923be0d2a75ff3ab5eae381ef75abce"
+}

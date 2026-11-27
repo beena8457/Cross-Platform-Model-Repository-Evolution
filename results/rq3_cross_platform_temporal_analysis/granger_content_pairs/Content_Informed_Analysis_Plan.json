@@ -1,0 +1,58 @@
+{
+  "design": "Post-hoc content-informed category pairs; selected using inspected content, not confirmatory or independently preregistered",
+  "specifications": [
+    {
+      "case_id": "T1",
+      "model_id": "coqui/XTTS-v2",
+      "github_category": "Model architecture",
+      "hf_category": "Configuration",
+      "content_author_time_order": "GitHub -> Hugging Face"
+    },
+    {
+      "case_id": "T2",
+      "model_id": "coqui/XTTS-v2",
+      "github_category": "Configuration",
+      "hf_category": "Weights and checkpoints",
+      "content_author_time_order": "Hugging Face -> GitHub"
+    },
+    {
+      "case_id": "R1",
+      "model_id": "stabilityai/sd-turbo",
+      "github_category": "Inference and deployment",
+      "hf_category": "Weights and checkpoints",
+      "content_author_time_order": "GitHub -> Hugging Face"
+    },
+    {
+      "case_id": "D1",
+      "model_id": "hexgrad/Kokoro-82M",
+      "github_category": "Documentation and model cards",
+      "hf_category": "Documentation and model cards",
+      "content_author_time_order": "Hugging Face -> GitHub"
+    },
+    {
+      "case_id": "C1",
+      "model_id": "lpiccinelli/unidepth-v2-vitl14",
+      "github_category": "Configuration",
+      "hf_category": "Configuration",
+      "content_author_time_order": "Hugging Face -> GitHub"
+    },
+    {
+      "case_id": "C2",
+      "model_id": "nvidia/bigvgan_v2_22khz_80band_256x",
+      "github_category": "Model architecture",
+      "hf_category": "Model architecture",
+      "content_author_time_order": "Hugging Face -> GitHub"
+    }
+  ],
+  "periods": [
+    "Full shared period",
+    "Previously selected 26 weeks"
+  ],
+  "lag_weeks": 1,
+  "directions_per_pair": 2,
+  "planned_tests": 24,
+  "multiple_testing": "BH and BY across all 24 planned tests, nonestimable tests retain p=1 for adjustment; adjusted values blank for nonestimable rows",
+  "activity_screen": "At least 26 observations and at least 8 active weeks on each side",
+  "diagnostic_screen": "Both series ADF p<.05 and KPSS p>=.05; stable VAR(1); adjusted residual whiteness at 8 lags p>=.05",
+  "limits": "Category-count correspondence is not a test of whether an individual commit caused another. Selected windows and semantic cases are data-dependent. No lag/window search."
+}

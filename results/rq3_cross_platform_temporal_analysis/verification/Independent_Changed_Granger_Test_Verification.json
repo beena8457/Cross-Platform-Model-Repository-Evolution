@@ -1,0 +1,362 @@
+[
+  {
+    "period": "full",
+    "model_id": "BAAI/bge-m3",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.01944810897147533,
+    "independent_p": 0.88939762741775,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "BAAI/bge-m3",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 1.0927084857512481,
+    "independent_p": 0.2986406697985858,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "BAAI/bge-reranker-v2-m3",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 5.674375423912301,
+    "independent_p": 0.01944597410270594,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "Bingsu/adetailer",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.3395484520651949,
+    "independent_p": 0.5610916558829903,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "Bingsu/adetailer",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.25140878822199497,
+    "independent_p": 0.6169264152752155,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "cross-encoder/ms-marco-MiniLM-L12-v2",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.8188123534021815,
+    "independent_p": 0.3664465651301053,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "cross-encoder/ms-marco-MiniLM-L12-v2",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.022573628048724703,
+    "independent_p": 0.8806989336934754,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "cross-encoder/ms-marco-MiniLM-L2-v2",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.6675139005335728,
+    "independent_p": 0.4147402403491004,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "cross-encoder/ms-marco-MiniLM-L2-v2",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.08175051530089081,
+    "independent_p": 0.7751887859439618,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.8188123534021815,
+    "independent_p": 0.3664465651301053,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.022573628048724703,
+    "independent_p": 0.8806989336934754,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google-t5/t5-3b",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.12676408489834365,
+    "independent_p": 0.7220555669256031,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google-t5/t5-3b",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 30.297988096127007,
+    "independent_p": 7.829114123186205e-08,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google-t5/t5-base",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.10332735372991375,
+    "independent_p": 0.7480913749796056,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google-t5/t5-base",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 4.752065085633963,
+    "independent_p": 0.030022604837288885,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google-t5/t5-small",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.1954350133091766,
+    "independent_p": 0.6587423405826074,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google-t5/t5-small",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 3.493377579722777,
+    "independent_p": 0.06256676851315583,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google/flan-t5-base",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.07961183818644024,
+    "independent_p": 0.7781933793694297,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "google/flan-t5-large",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.07961183818644024,
+    "independent_p": 0.7781933793694297,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Documentation and model cards",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.10405459110528936,
+    "independent_p": 0.7494135843620539,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Documentation and model cards",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.9754157215242301,
+    "independent_p": 0.33179146203990345,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 9.845746759012586,
+    "independent_p": 0.003983586406622141,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.19843982781631372,
+    "independent_p": 0.659408394986994,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.14166389971588678,
+    "independent_p": 0.7070001851242583,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.05135753259913676,
+    "independent_p": 0.8209310145697766,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+    "outcome": "Dependencies and packaging",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.1819638490841627,
+    "independent_p": 0.6701118799732462,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+    "outcome": "Dependencies and packaging",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.8378070252211903,
+    "independent_p": 0.361036064007979,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.14093093649735158,
+    "independent_p": 0.7077222923432371,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.030719353331488994,
+    "independent_p": 0.8610306590312871,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "speechbrain/spkrec-ecapa-voxceleb",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.11440296769295746,
+    "independent_p": 0.7354792929618947,
+    "check": "PASSED"
+  },
+  {
+    "period": "full",
+    "model_id": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.026552719732167968,
+    "independent_p": 0.8712418713851909,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "google-t5/t5-base",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.3807692307692402,
+    "independent_p": 0.5435259752175802,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "google-t5/t5-base",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 10.139572583419325,
+    "independent_p": 0.004287991419445913,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "google/flan-t5-base",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.49712292106584055,
+    "independent_p": 0.4881653500817997,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "google/flan-t5-large",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.49712292106584055,
+    "independent_p": 0.4881653500817997,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Documentation and model cards",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 0.04862627835772772,
+    "independent_p": 0.8275046868553587,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Documentation and model cards",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.9062866589553763,
+    "independent_p": 0.35144451269726706,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Repository maintenance",
+    "direction": "GitHub -> Hugging Face",
+    "independent_F": 8.832684081882086,
+    "independent_p": 0.007036414139451612,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "nvidia/parakeet-tdt-0.6b-v2",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.007250974231635441,
+    "independent_p": 0.9329102142573692,
+    "check": "PASSED"
+  },
+  {
+    "period": "selected",
+    "model_id": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+    "outcome": "Repository maintenance",
+    "direction": "Hugging Face -> GitHub",
+    "independent_F": 0.0682802624152053,
+    "independent_p": 0.7962880456801087,
+    "check": "PASSED"
+  }
+]

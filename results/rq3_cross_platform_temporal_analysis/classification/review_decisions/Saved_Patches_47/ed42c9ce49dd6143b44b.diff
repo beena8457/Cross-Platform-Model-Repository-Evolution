@@ -1,0 +1,770 @@
+diff --git a/sentence_transformers/SentenceTransformer.py b/sentence_transformers/SentenceTransformer.py
+index b011ed707..94618ecd8 100644
+--- a/sentence_transformers/SentenceTransformer.py
++++ b/sentence_transformers/SentenceTransformer.py
+@@ -1256,7 +1256,7 @@ def similarity_pairwise(
+         return self._similarity_pairwise
+ 
+     def start_multi_process_pool(
+-        self, target_devices: list[str] = None
++        self, target_devices: list[str] | None = None
+     ) -> dict[Literal["input", "output", "processes"], Any]:
+         """
+         Starts a multi-process pool to process the encoding with several independent processes
+@@ -1336,7 +1336,7 @@ def encode_multi_process(
+         prompt_name: str | None = None,
+         prompt: str | None = None,
+         batch_size: int = 32,
+-        chunk_size: int = None,
++        chunk_size: int | None = None,
+         show_progress_bar: bool | None = None,
+         precision: Literal["float32", "int8", "uint8", "binary", "ubinary"] = "float32",
+         normalize_embeddings: bool = False,
+@@ -1994,7 +1994,7 @@ def _text_length(self, text: list[int] | list[list[int]]) -> int:
+         else:
+             return sum([len(t) for t in text])  # Sum of length of individual strings
+ 
+-    def evaluate(self, evaluator: SentenceEvaluator, output_path: str = None) -> dict[str, float] | float:
++    def evaluate(self, evaluator: SentenceEvaluator, output_path: str | None = None) -> dict[str, float] | float:
+         """
+         Evaluate the model based on an evaluator
+ 
+diff --git a/sentence_transformers/cross_encoder/CrossEncoder.py b/sentence_transformers/cross_encoder/CrossEncoder.py
+index 52e0b6740..4256fd674 100644
+--- a/sentence_transformers/cross_encoder/CrossEncoder.py
++++ b/sentence_transformers/cross_encoder/CrossEncoder.py
+@@ -121,18 +121,18 @@ class CrossEncoder(nn.Module, PushToHubMixin, FitMixin):
+     def __init__(
+         self,
+         model_name_or_path: str,
+-        num_labels: int = None,
+-        max_length: int = None,
++        num_labels: int | None = None,
++        max_length: int | None = None,
+         activation_fn: Callable | None = None,
+         device: str | None = None,
+-        cache_folder: str = None,
++        cache_folder: str | None = None,
+         trust_remote_code: bool = False,
+         revision: str | None = None,
+         local_files_only: bool = False,
+         token: bool | str | None = None,
+-        model_kwargs: dict = None,
+-        tokenizer_kwargs: dict = None,
+-        config_kwargs: dict = None,
++        model_kwargs: dict | None = None,
++        tokenizer_kwargs: dict | None = None,
++        config_kwargs: dict | None = None,
+         model_card_data: CrossEncoderModelCardData | None = None,
+         backend: Literal["torch", "onnx", "openvino"] = "torch",
+     ) -> None:
+@@ -676,7 +676,7 @@ def rank(
+         top_k: int | None = None,
+         return_documents: bool = False,
+         batch_size: int = 32,
+-        show_progress_bar: bool = None,
++        show_progress_bar: bool | None = None,
+         activation_fn: Callable | None = None,
+         apply_softmax=False,
+         convert_to_numpy: bool = True,
+diff --git a/sentence_transformers/cross_encoder/evaluation/classification.py b/sentence_transformers/cross_encoder/evaluation/classification.py
+index 9144acbfb..ea4c3b0ec 100644
+--- a/sentence_transformers/cross_encoder/evaluation/classification.py
++++ b/sentence_transformers/cross_encoder/evaluation/classification.py
+@@ -96,7 +96,7 @@ def __init__(
+         self.write_csv = write_csv
+ 
+     def __call__(
+-        self, model: CrossEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: CrossEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/cross_encoder/evaluation/correlation.py b/sentence_transformers/cross_encoder/evaluation/correlation.py
+index 34ab5fd5a..69ec55eeb 100644
+--- a/sentence_transformers/cross_encoder/evaluation/correlation.py
++++ b/sentence_transformers/cross_encoder/evaluation/correlation.py
+@@ -94,7 +94,7 @@ def from_input_examples(cls, examples: list[InputExample], **kwargs):
+         return cls(sentence_pairs, scores, **kwargs)
+ 
+     def __call__(
+-        self, model: CrossEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: CrossEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/cross_encoder/evaluation/nano_beir.py b/sentence_transformers/cross_encoder/evaluation/nano_beir.py
+index 9be9d3ba5..1d6809677 100644
+--- a/sentence_transformers/cross_encoder/evaluation/nano_beir.py
++++ b/sentence_transformers/cross_encoder/evaluation/nano_beir.py
+@@ -211,7 +211,7 @@ def __init__(
+         self.primary_metric = f"ndcg@{self.at_k}"
+ 
+     def __call__(
+-        self, model: CrossEncoder, output_path: str = None, epoch: int = -1, steps: int = -1, *args, **kwargs
++        self, model: CrossEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1, *args, **kwargs
+     ) -> dict[str, float]:
+         per_metric_results = {}
+         per_dataset_results = {}
+diff --git a/sentence_transformers/cross_encoder/evaluation/reranking.py b/sentence_transformers/cross_encoder/evaluation/reranking.py
+index fd561eecd..8a851f5b2 100644
+--- a/sentence_transformers/cross_encoder/evaluation/reranking.py
++++ b/sentence_transformers/cross_encoder/evaluation/reranking.py
+@@ -133,7 +133,7 @@ def __init__(
+         self.primary_metric = f"ndcg@{self.at_k}"
+ 
+     def __call__(
+-        self, model: CrossEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: CrossEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/cross_encoder/fit_mixin.py b/sentence_transformers/cross_encoder/fit_mixin.py
+index c7e7a5b65..0ae167acd 100644
+--- a/sentence_transformers/cross_encoder/fit_mixin.py
++++ b/sentence_transformers/cross_encoder/fit_mixin.py
+@@ -181,7 +181,7 @@ class FitMixin:
+     def fit(
+         self: CrossEncoder,
+         train_dataloader: DataLoader,
+-        evaluator: SentenceEvaluator = None,
++        evaluator: SentenceEvaluator | None = None,
+         epochs: int = 1,
+         loss_fct=None,
+         activation_fct=nn.Identity(),
+@@ -191,7 +191,7 @@ def fit(
+         optimizer_params: dict[str, object] = {"lr": 2e-5},
+         weight_decay: float = 0.01,
+         evaluation_steps: int = 0,
+-        output_path: str = None,
++        output_path: str | None = None,
+         save_best_model: bool = True,
+         max_grad_norm: float = 1,
+         use_amp: bool = False,
+@@ -416,7 +416,7 @@ def smart_batching_collate_text_only(self, batch: list[InputExample]) -> BatchEn
+     def old_fit(
+         self,
+         train_dataloader: DataLoader,
+-        evaluator: SentenceEvaluator = None,
++        evaluator: SentenceEvaluator | None = None,
+         epochs: int = 1,
+         loss_fct=None,
+         activation_fct=nn.Identity(),
+@@ -426,7 +426,7 @@ def old_fit(
+         optimizer_params: dict[str, object] = {"lr": 2e-5},
+         weight_decay: float = 0.01,
+         evaluation_steps: int = 0,
+-        output_path: str = None,
++        output_path: str | None = None,
+         save_best_model: bool = True,
+         max_grad_norm: float = 1,
+         use_amp: bool = False,
+diff --git a/sentence_transformers/cross_encoder/trainer.py b/sentence_transformers/cross_encoder/trainer.py
+index 71dce9c7d..6ef7a9655 100644
+--- a/sentence_transformers/cross_encoder/trainer.py
++++ b/sentence_transformers/cross_encoder/trainer.py
+@@ -101,7 +101,7 @@ class CrossEncoderTrainer(SentenceTransformerTrainer):
+     def __init__(
+         self,
+         model: CrossEncoder | None = None,
+-        args: CrossEncoderTrainingArguments = None,
++        args: CrossEncoderTrainingArguments | None = None,
+         train_dataset: Dataset | DatasetDict | dict[str, Dataset] | None = None,
+         eval_dataset: Dataset | DatasetDict | dict[str, Dataset] | None = None,
+         loss: nn.Module
+diff --git a/sentence_transformers/evaluation/BinaryClassificationEvaluator.py b/sentence_transformers/evaluation/BinaryClassificationEvaluator.py
+index 3a0245568..6feb31c9f 100644
+--- a/sentence_transformers/evaluation/BinaryClassificationEvaluator.py
++++ b/sentence_transformers/evaluation/BinaryClassificationEvaluator.py
+@@ -149,7 +149,7 @@ def from_input_examples(cls, examples: list[InputExample], **kwargs):
+         return cls(sentences1, sentences2, scores, **kwargs)
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         """
+         Compute the evaluation metrics for the given model.
+diff --git a/sentence_transformers/evaluation/EmbeddingSimilarityEvaluator.py b/sentence_transformers/evaluation/EmbeddingSimilarityEvaluator.py
+index b1b8ef618..231e161d0 100644
+--- a/sentence_transformers/evaluation/EmbeddingSimilarityEvaluator.py
++++ b/sentence_transformers/evaluation/EmbeddingSimilarityEvaluator.py
+@@ -151,7 +151,7 @@ def from_input_examples(cls, examples: list[InputExample], **kwargs):
+         return cls(sentences1, sentences2, scores, **kwargs)
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/evaluation/InformationRetrievalEvaluator.py b/sentence_transformers/evaluation/InformationRetrievalEvaluator.py
+index 770a9e9c9..6ae673b86 100644
+--- a/sentence_transformers/evaluation/InformationRetrievalEvaluator.py
++++ b/sentence_transformers/evaluation/InformationRetrievalEvaluator.py
+@@ -209,7 +209,13 @@ def _append_csv_headers(self, score_function_names):
+                 self.csv_headers.append(f"{score_name}-MAP@{k}")
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1, *args, **kwargs
++        self,
++        model: SentenceTransformer,
++        output_path: str | None = None,
++        epoch: int = -1,
++        steps: int = -1,
++        *args,
++        **kwargs,
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/evaluation/LabelAccuracyEvaluator.py b/sentence_transformers/evaluation/LabelAccuracyEvaluator.py
+index 77a28195a..f0f2fd291 100644
+--- a/sentence_transformers/evaluation/LabelAccuracyEvaluator.py
++++ b/sentence_transformers/evaluation/LabelAccuracyEvaluator.py
+@@ -47,7 +47,7 @@ def __init__(self, dataloader: DataLoader, name: str = "", softmax_model=None, w
+         self.primary_metric = "accuracy"
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         model.eval()
+         total = 0
+diff --git a/sentence_transformers/evaluation/MSEEvaluator.py b/sentence_transformers/evaluation/MSEEvaluator.py
+index 1749a3f05..f445a5a72 100644
+--- a/sentence_transformers/evaluation/MSEEvaluator.py
++++ b/sentence_transformers/evaluation/MSEEvaluator.py
+@@ -94,7 +94,9 @@ def __init__(
+ 
+         self.source_embeddings = self.embed_inputs(teacher_model, source_sentences)
+ 
+-    def __call__(self, model: SentenceTransformer, output_path: str = None, epoch=-1, steps=-1) -> dict[str, float]:
++    def __call__(
++        self, model: SentenceTransformer, output_path: str | None = None, epoch=-1, steps=-1
++    ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+                 out_txt = f" after epoch {epoch}"
+diff --git a/sentence_transformers/evaluation/MSEEvaluatorFromDataFrame.py b/sentence_transformers/evaluation/MSEEvaluatorFromDataFrame.py
+index 9e07d0103..cea084810 100644
+--- a/sentence_transformers/evaluation/MSEEvaluatorFromDataFrame.py
++++ b/sentence_transformers/evaluation/MSEEvaluatorFromDataFrame.py
+@@ -85,7 +85,7 @@ def __init__(
+         self.teacher_embeddings = {sent: emb for sent, emb in zip(all_source_sentences, all_src_embeddings)}
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         model.eval()
+ 
+diff --git a/sentence_transformers/evaluation/NanoBEIREvaluator.py b/sentence_transformers/evaluation/NanoBEIREvaluator.py
+index 3c59129cd..3c277760c 100644
+--- a/sentence_transformers/evaluation/NanoBEIREvaluator.py
++++ b/sentence_transformers/evaluation/NanoBEIREvaluator.py
+@@ -202,7 +202,7 @@ def __init__(
+         batch_size: int = 32,
+         write_csv: bool = True,
+         truncate_dim: int | None = None,
+-        score_functions: dict[str, Callable[[Tensor, Tensor], Tensor]] = None,
++        score_functions: dict[str, Callable[[Tensor, Tensor], Tensor]] | None = None,
+         main_score_function: str | SimilarityFunction | None = None,
+         aggregate_fn: Callable[[list[float]], float] = np.mean,
+         aggregate_key: str = "mean",
+@@ -281,7 +281,13 @@ def _append_csv_headers(self, score_function_names):
+                 self.csv_headers.append(f"{score_name}-MAP@{k}")
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1, *args, **kwargs
++        self,
++        model: SentenceTransformer,
++        output_path: str | None = None,
++        epoch: int = -1,
++        steps: int = -1,
++        *args,
++        **kwargs,
+     ) -> dict[str, float]:
+         per_metric_results = {}
+         per_dataset_results = {}
+diff --git a/sentence_transformers/evaluation/ParaphraseMiningEvaluator.py b/sentence_transformers/evaluation/ParaphraseMiningEvaluator.py
+index 241581117..8588a6b85 100644
+--- a/sentence_transformers/evaluation/ParaphraseMiningEvaluator.py
++++ b/sentence_transformers/evaluation/ParaphraseMiningEvaluator.py
+@@ -92,8 +92,8 @@ class ParaphraseMiningEvaluator(SentenceEvaluator):
+     def __init__(
+         self,
+         sentences_map: dict[str, str],
+-        duplicates_list: list[tuple[str, str]] = None,
+-        duplicates_dict: dict[str, dict[str, bool]] = None,
++        duplicates_list: list[tuple[str, str]] | None = None,
++        duplicates_dict: dict[str, dict[str, bool]] | None = None,
+         add_transitive_closure: bool = False,
+         query_chunk_size: int = 5000,
+         corpus_chunk_size: int = 100000,
+@@ -154,7 +154,7 @@ def __init__(
+         self.primary_metric = "average_precision"
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/evaluation/RerankingEvaluator.py b/sentence_transformers/evaluation/RerankingEvaluator.py
+index d2b27bf6b..cc6ae8def 100644
+--- a/sentence_transformers/evaluation/RerankingEvaluator.py
++++ b/sentence_transformers/evaluation/RerankingEvaluator.py
+@@ -135,7 +135,7 @@ def __init__(
+         self.primary_metric = f"ndcg@{self.at_k}"
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         """
+         Evaluates the model on the dataset and returns the evaluation metrics.
+diff --git a/sentence_transformers/evaluation/SentenceEvaluator.py b/sentence_transformers/evaluation/SentenceEvaluator.py
+index d8527974f..64d08e179 100644
+--- a/sentence_transformers/evaluation/SentenceEvaluator.py
++++ b/sentence_transformers/evaluation/SentenceEvaluator.py
+@@ -28,7 +28,7 @@ def __init__(self):
+         self.primary_metric = None
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> float | dict[str, float]:
+         """
+         This is called during training to evaluate the model.
+diff --git a/sentence_transformers/evaluation/SequentialEvaluator.py b/sentence_transformers/evaluation/SequentialEvaluator.py
+index 6e97c6759..fb80ad76f 100644
+--- a/sentence_transformers/evaluation/SequentialEvaluator.py
++++ b/sentence_transformers/evaluation/SequentialEvaluator.py
+@@ -36,7 +36,7 @@ def __init__(self, evaluators: Iterable[SentenceEvaluator], main_score_function=
+         self.main_score_function = main_score_function
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         evaluations = []
+         scores = []
+diff --git a/sentence_transformers/evaluation/TranslationEvaluator.py b/sentence_transformers/evaluation/TranslationEvaluator.py
+index 3d46e48f8..2e8d7d673 100644
+--- a/sentence_transformers/evaluation/TranslationEvaluator.py
++++ b/sentence_transformers/evaluation/TranslationEvaluator.py
+@@ -100,7 +100,7 @@ def __init__(
+         self.primary_metric = "mean_accuracy"
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/evaluation/TripletEvaluator.py b/sentence_transformers/evaluation/TripletEvaluator.py
+index 9ee0ed02c..1321162fc 100644
+--- a/sentence_transformers/evaluation/TripletEvaluator.py
++++ b/sentence_transformers/evaluation/TripletEvaluator.py
+@@ -162,7 +162,7 @@ def from_input_examples(cls, examples: list[InputExample], **kwargs):
+         return cls(anchors, positives, negatives, **kwargs)
+ 
+     def __call__(
+-        self, model: SentenceTransformer, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SentenceTransformer, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+diff --git a/sentence_transformers/fit_mixin.py b/sentence_transformers/fit_mixin.py
+index b524ad21e..e0b9e7873 100644
+--- a/sentence_transformers/fit_mixin.py
++++ b/sentence_transformers/fit_mixin.py
+@@ -165,7 +165,7 @@ class FitMixin:
+     def fit(
+         self,
+         train_objectives: Iterable[tuple[DataLoader, nn.Module]],
+-        evaluator: SentenceEvaluator = None,
++        evaluator: SentenceEvaluator | None = None,
+         epochs: int = 1,
+         steps_per_epoch=None,
+         scheduler: str = "WarmupLinear",
+@@ -174,13 +174,13 @@ def fit(
+         optimizer_params: dict[str, object] = {"lr": 2e-5},
+         weight_decay: float = 0.01,
+         evaluation_steps: int = 0,
+-        output_path: str = None,
++        output_path: str | None = None,
+         save_best_model: bool = True,
+         max_grad_norm: float = 1,
+         use_amp: bool = False,
+         callback: Callable[[float, int, int], None] = None,
+         show_progress_bar: bool = True,
+-        checkpoint_path: str = None,
++        checkpoint_path: str | None = None,
+         checkpoint_save_steps: int = 500,
+         checkpoint_save_total_limit: int = 0,
+         resume_from_checkpoint: bool = False,
+@@ -469,7 +469,7 @@ def smart_batching_collate(self, batch: list[InputExample]) -> tuple[list[dict[s
+     def old_fit(
+         self,
+         train_objectives: Iterable[tuple[DataLoader, nn.Module]],
+-        evaluator: SentenceEvaluator = None,
++        evaluator: SentenceEvaluator | None = None,
+         epochs: int = 1,
+         steps_per_epoch=None,
+         scheduler: str = "WarmupLinear",
+@@ -478,13 +478,13 @@ def old_fit(
+         optimizer_params: dict[str, object] = {"lr": 2e-5},
+         weight_decay: float = 0.01,
+         evaluation_steps: int = 0,
+-        output_path: str = None,
++        output_path: str | None = None,
+         save_best_model: bool = True,
+         max_grad_norm: float = 1,
+         use_amp: bool = False,
+         callback: Callable[[float, int, int], None] = None,
+         show_progress_bar: bool = True,
+-        checkpoint_path: str = None,
++        checkpoint_path: str | None = None,
+         checkpoint_save_steps: int = 500,
+         checkpoint_save_total_limit: int = 0,
+     ) -> None:
+diff --git a/sentence_transformers/models/Pooling.py b/sentence_transformers/models/Pooling.py
+index ba285f90e..9ce5e2632 100644
+--- a/sentence_transformers/models/Pooling.py
++++ b/sentence_transformers/models/Pooling.py
+@@ -63,7 +63,7 @@ class Pooling(Module):
+     def __init__(
+         self,
+         word_embedding_dimension: int,
+-        pooling_mode: str = None,
++        pooling_mode: str | None = None,
+         pooling_mode_cls_token: bool = False,
+         pooling_mode_max_tokens: bool = False,
+         pooling_mode_mean_tokens: bool = True,
+diff --git a/sentence_transformers/models/Transformer.py b/sentence_transformers/models/Transformer.py
+index 5bb245e1e..77ccb4089 100644
+--- a/sentence_transformers/models/Transformer.py
++++ b/sentence_transformers/models/Transformer.py
+@@ -71,7 +71,7 @@ def __init__(
+         config_args: dict[str, Any] | None = None,
+         cache_dir: str | None = None,
+         do_lower_case: bool = False,
+-        tokenizer_name_or_path: str = None,
++        tokenizer_name_or_path: str | None = None,
+         backend: str = "torch",
+     ) -> None:
+         super().__init__()
+diff --git a/sentence_transformers/models/WordEmbeddings.py b/sentence_transformers/models/WordEmbeddings.py
+index 88070a870..68572431f 100644
+--- a/sentence_transformers/models/WordEmbeddings.py
++++ b/sentence_transformers/models/WordEmbeddings.py
+@@ -136,7 +136,7 @@ def from_text_file(
+         update_embeddings: bool = False,
+         item_separator: str = " ",
+         tokenizer=WhitespaceTokenizer(),
+-        max_vocab_size: int = None,
++        max_vocab_size: int | None = None,
+     ):
+         logger.info(f"Read in embeddings file {embeddings_file_path}")
+ 
+diff --git a/sentence_transformers/readers/InputExample.py b/sentence_transformers/readers/InputExample.py
+index 820201abc..997c5513e 100644
+--- a/sentence_transformers/readers/InputExample.py
++++ b/sentence_transformers/readers/InputExample.py
+@@ -14,7 +14,7 @@
+ class InputExample:
+     """Structure for one input example with texts, the label and a unique id"""
+ 
+-    def __init__(self, guid: str = "", texts: list[str] = None, label: int | float = 0):
++    def __init__(self, guid: str = "", texts: list[str] | None = None, label: int | float = 0):
+         """
+         Creates one InputExample with the given texts, guid and label
+ 
+diff --git a/sentence_transformers/sparse_encoder/SparseEncoder.py b/sentence_transformers/sparse_encoder/SparseEncoder.py
+index 1e7a8a2f0..0d01ec492 100644
+--- a/sentence_transformers/sparse_encoder/SparseEncoder.py
++++ b/sentence_transformers/sparse_encoder/SparseEncoder.py
+@@ -726,7 +726,7 @@ def encode_multi_process(
+         prompt_name: str | None = None,
+         prompt: str | None = None,
+         batch_size: int = 32,
+-        chunk_size: int = None,
++        chunk_size: int | None = None,
+         show_progress_bar: bool | None = None,
+         max_active_dims: int | None = None,
+     ) -> Tensor:
+@@ -1269,7 +1269,7 @@ def intersection(
+         return intersection
+ 
+     def decode(
+-        self, embeddings: torch.Tensor, top_k: int = None
++        self, embeddings: torch.Tensor, top_k: int | None = None
+     ) -> list[tuple[str, float]] | list[list[tuple[str, float]]]:
+         """
+         Decode top K tokens and weights from a sparse embedding.
+diff --git a/sentence_transformers/sparse_encoder/evaluation/ReciprocalRankFusionEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/ReciprocalRankFusionEvaluator.py
+index f205eab73..1ffb95b94 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/ReciprocalRankFusionEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/ReciprocalRankFusionEvaluator.py
+@@ -102,7 +102,7 @@ def __init__(
+                 "ReciprocalRankFusion_evaluation" + ("_" + name if name else "") + "_predictions.jsonl"
+             )
+ 
+-    def __call__(self, output_path: str = None, epoch: int = -1, steps: int = -1) -> dict[str, float]:
++    def __call__(self, output_path: str | None = None, epoch: int = -1, steps: int = -1) -> dict[str, float]:
+         if epoch != -1:
+             if steps == -1:
+                 out_txt = f" after epoch {epoch}"
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseBinaryClassificationEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseBinaryClassificationEvaluator.py
+index 969339640..f15e78a47 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseBinaryClassificationEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseBinaryClassificationEvaluator.py
+@@ -138,7 +138,7 @@ def _append_csv_headers(self, similarity_fn_names: list[str]) -> None:
+         self.csv_headers.extend(["active_dims", "sparsity_ratio"])
+ 
+     def __call__(
+-        self, model: SparseEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SparseEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         self.sparsity_stats = defaultdict(list)
+         metrics = super().__call__(model=model, output_path=output_path, epoch=epoch, steps=steps)
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseEmbeddingSimilarityEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseEmbeddingSimilarityEvaluator.py
+index d3a94db78..d62585a6a 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseEmbeddingSimilarityEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseEmbeddingSimilarityEvaluator.py
+@@ -116,7 +116,7 @@ def _append_csv_headers(self, similarity_fn_names: list[str]) -> None:
+         self.csv_headers.extend(["active_dims", "sparsity_ratio"])
+ 
+     def __call__(
+-        self, model: SparseEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SparseEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         self.sparsity_stats = defaultdict(list)
+         metrics = super().__call__(model=model, output_path=output_path, epoch=epoch, steps=steps)
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseInformationRetrievalEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseInformationRetrievalEvaluator.py
+index 20fbdaacc..2f6b7f6d2 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseInformationRetrievalEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseInformationRetrievalEvaluator.py
+@@ -194,7 +194,7 @@ def _append_csv_headers(self, similarity_fn_names):
+         )
+ 
+     def __call__(
+-        self, model: SparseEncoder, output_path: str = None, epoch: int = -1, steps: int = -1, *args, **kwargs
++        self, model: SparseEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1, *args, **kwargs
+     ) -> dict[str, float]:
+         self.sparsity_stats = {"query": defaultdict(list), "corpus": defaultdict(list)}
+         self.corpus_lengths = []
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseMSEEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseMSEEvaluator.py
+index 79afe38e1..941e0e89b 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseMSEEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseMSEEvaluator.py
+@@ -112,7 +112,7 @@ def __init__(
+     def __call__(
+         self,
+         model: SparseEncoder,
+-        output_path: str = None,
++        output_path: str | None = None,
+         epoch: int = -1,
+         steps: int = -1,
+     ) -> dict[str, float]:
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseNanoBEIREvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseNanoBEIREvaluator.py
+index 0932c44d8..559af6cc2 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseNanoBEIREvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseNanoBEIREvaluator.py
+@@ -168,7 +168,7 @@ def __init__(
+         batch_size: int = 32,
+         write_csv: bool = True,
+         max_active_dims: int | None = None,
+-        score_functions: dict[str, Callable[[Tensor, Tensor], Tensor]] = None,
++        score_functions: dict[str, Callable[[Tensor, Tensor], Tensor]] | None = None,
+         main_score_function: str | SimilarityFunction | None = None,
+         aggregate_fn: Callable[[list[float]], float] = np.mean,
+         aggregate_key: str = "mean",
+@@ -212,7 +212,7 @@ def _append_csv_headers(self, similarity_fn_names):
+         )
+ 
+     def __call__(
+-        self, model: SparseEncoder, output_path: str = None, epoch: int = -1, steps: int = -1, *args, **kwargs
++        self, model: SparseEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1, *args, **kwargs
+     ) -> dict[str, float]:
+         self.sparsity_stats = defaultdict(list)
+         self.lengths = defaultdict(list)
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseRerankingEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseRerankingEvaluator.py
+index dc6719fd4..26cb3c2a6 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseRerankingEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseRerankingEvaluator.py
+@@ -137,7 +137,7 @@ def __init__(
+         )
+ 
+     def __call__(
+-        self, model: SparseEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SparseEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         self.sparsity_stats = defaultdict(list)
+         metrics = super().__call__(model=model, output_path=output_path, epoch=epoch, steps=steps)
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseTranslationEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseTranslationEvaluator.py
+index a1afe577b..fb8673635 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseTranslationEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseTranslationEvaluator.py
+@@ -105,7 +105,7 @@ def __init__(
+         self.csv_headers.extend(["active_dims", "sparsity_ratio"])
+ 
+     def __call__(
+-        self, model: SparseEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SparseEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         self.sparsity_stats = defaultdict(list)
+         metrics = super().__call__(model=model, output_path=output_path, epoch=epoch, steps=steps)
+diff --git a/sentence_transformers/sparse_encoder/evaluation/SparseTripletEvaluator.py b/sentence_transformers/sparse_encoder/evaluation/SparseTripletEvaluator.py
+index 0da99c54b..637f13c0e 100644
+--- a/sentence_transformers/sparse_encoder/evaluation/SparseTripletEvaluator.py
++++ b/sentence_transformers/sparse_encoder/evaluation/SparseTripletEvaluator.py
+@@ -132,7 +132,7 @@ def _append_csv_headers(self, similarity_fn_names):
+             self.csv_headers.extend([f"{prefix}_active_dims", f"{prefix}_sparsity_ratio"])
+ 
+     def __call__(
+-        self, model: SparseEncoder, output_path: str = None, epoch: int = -1, steps: int = -1
++        self, model: SparseEncoder, output_path: str | None = None, epoch: int = -1, steps: int = -1
+     ) -> dict[str, float]:
+         self.sparsity_stats = defaultdict(list)
+         metrics = super().__call__(model=model, output_path=output_path, epoch=epoch, steps=steps)
+diff --git a/sentence_transformers/sparse_encoder/losses/CSRLoss.py b/sentence_transformers/sparse_encoder/losses/CSRLoss.py
+index 260debbf2..06e2ec2e3 100644
+--- a/sentence_transformers/sparse_encoder/losses/CSRLoss.py
++++ b/sentence_transformers/sparse_encoder/losses/CSRLoss.py
+@@ -127,7 +127,7 @@ def get_config_dict(self):
+ 
+ 
+ class CSRLoss(nn.Module):
+-    def __init__(self, model: SparseEncoder, loss: nn.Module = None, beta: float = 0.1, gamma: float = 1.0):
++    def __init__(self, model: SparseEncoder, loss: nn.Module | None = None, beta: float = 0.1, gamma: float = 1.0):
+         """
+         CSRLoss implements a combined loss function for Contrastive Sparse Representation (CSR) models.
+ 
+@@ -187,7 +187,7 @@ def __init__(self, model: SparseEncoder, loss: nn.Module = None, beta: float = 0
+         self.loss = loss if loss is not None else SparseMultipleNegativesRankingLoss(model=model)
+ 
+     def forward(
+-        self, sentence_features: Iterable[dict[str, torch.Tensor]], labels: torch.Tensor = None
++        self, sentence_features: Iterable[dict[str, torch.Tensor]], labels: torch.Tensor | None = None
+     ) -> dict[str, torch.Tensor]:
+         # Compute embeddings using the model
+         outputs = [self.model(sentence_feature) for sentence_feature in sentence_features]
+diff --git a/sentence_transformers/sparse_encoder/losses/FlopsLoss.py b/sentence_transformers/sparse_encoder/losses/FlopsLoss.py
+index 986d3235d..a2cd63948 100644
+--- a/sentence_transformers/sparse_encoder/losses/FlopsLoss.py
++++ b/sentence_transformers/sparse_encoder/losses/FlopsLoss.py
+@@ -9,7 +9,7 @@
+ 
+ 
+ class FlopsLoss(nn.Module):
+-    def __init__(self, model: SparseEncoder, threshold: float = None) -> None:
++    def __init__(self, model: SparseEncoder, threshold: float | None = None) -> None:
+         """
+         FlopsLoss implements a regularization technique to promote sparsity in sparse encoder models.
+         It calculates the squared L2 norm of the mean embedding vector, which helps reduce the number of floating-point
+@@ -55,10 +55,10 @@ def compute_loss_from_embeddings(self, embeddings: list[torch.Tensor]) -> torch.
+     @property
+     def citation(self) -> str:
+         return """
+-            @article{paria2020minimizing,
++@article{paria2020minimizing,
+     title={Minimizing flops to learn efficient sparse representations},
+     author={Paria, Biswajit and Yeh, Chih-Kuan and Yen, Ian EH and Xu, Ning and Ravikumar, Pradeep and P{\'o}czos, Barnab{\'a}s},
+     journal={arXiv preprint arXiv:2004.05665},
+     year={2020}
+-    }
+-    """
++}
++"""
+diff --git a/sentence_transformers/sparse_encoder/losses/SpladeLoss.py b/sentence_transformers/sparse_encoder/losses/SpladeLoss.py
+index 2c0aabf3f..4aaac3cad 100644
+--- a/sentence_transformers/sparse_encoder/losses/SpladeLoss.py
++++ b/sentence_transformers/sparse_encoder/losses/SpladeLoss.py
+@@ -18,10 +18,10 @@ def __init__(
+         model: SparseEncoder,
+         loss: nn.Module,
+         lambda_corpus: float,
+-        lambda_query: float = None,
++        lambda_query: float | None = None,
+         all_docs: bool = False,
+-        threshold: int = None,
+-        regularizer: nn.Module = None,
++        threshold: int | None = None,
++        regularizer: nn.Module | None = None,
+     ):
+         """
+         SpladeLoss implements the loss function for the SPLADE (Sparse Lexical and Expansion) model,
+@@ -112,7 +112,7 @@ def compute_labels(batch):
+             )
+ 
+     def forward(
+-        self, sentence_features: Iterable[dict[str, torch.Tensor]], labels: torch.Tensor = None
++        self, sentence_features: Iterable[dict[str, torch.Tensor]], labels: torch.Tensor | None = None
+     ) -> dict[str, torch.Tensor]:
+         # Compute embeddings using the model
+         embeddings = [self.model(sentence_feature)["sentence_embedding"] for sentence_feature in sentence_features]
+diff --git a/sentence_transformers/sparse_encoder/models/CSRSparsity.py b/sentence_transformers/sparse_encoder/models/CSRSparsity.py
+index d66876fe8..f913b39c1 100644
+--- a/sentence_transformers/sparse_encoder/models/CSRSparsity.py
++++ b/sentence_transformers/sparse_encoder/models/CSRSparsity.py
+@@ -109,7 +109,7 @@ def preprocess(self, x: torch.Tensor):
+         x, mu, std = self.LN(x)
+         return x, dict(mu=mu, std=std)
+ 
+-    def top_k(self, x: torch.Tensor, k: int = None, compute_aux: bool = True) -> torch.Tensor:
++    def top_k(self, x: torch.Tensor, k: int | None = None, compute_aux: bool = True) -> torch.Tensor:
+         """
+         :param x: input data (shape: [batch, input_dim])
+         :return: autoencoder latents (shape: [batch, hidden_dim])
+diff --git a/sentence_transformers/sparse_encoder/models/SpladePooling.py b/sentence_transformers/sparse_encoder/models/SpladePooling.py
+index 41050e96a..21eca98db 100644
+--- a/sentence_transformers/sparse_encoder/models/SpladePooling.py
++++ b/sentence_transformers/sparse_encoder/models/SpladePooling.py
+@@ -46,8 +46,8 @@ def __init__(
+         self,
+         pooling_strategy: Literal["max", "sum"] = "max",
+         activation_function: Literal["relu", "log1p_relu"] = "relu",
+-        word_embedding_dimension: int = None,
+-        chunk_size: int = None,
++        word_embedding_dimension: int | None = None,
++        chunk_size: int | None = None,
+     ) -> None:
+         super().__init__()
+         self.pooling_strategy = pooling_strategy
+diff --git a/sentence_transformers/sparse_encoder/trainer.py b/sentence_transformers/sparse_encoder/trainer.py
+index 12d54cace..74823883d 100644
+--- a/sentence_transformers/sparse_encoder/trainer.py
++++ b/sentence_transformers/sparse_encoder/trainer.py
+@@ -100,7 +100,7 @@ class SparseEncoderTrainer(SentenceTransformerTrainer):
+     def __init__(
+         self,
+         model: SparseEncoder | None = None,
+-        args: SparseEncoderTrainingArguments = None,
++        args: SparseEncoderTrainingArguments | None = None,
+         train_dataset: Dataset | DatasetDict | dict[str, Dataset] | None = None,
+         eval_dataset: Dataset | DatasetDict | dict[str, Dataset] | None = None,
+         loss: (
+diff --git a/sentence_transformers/trainer.py b/sentence_transformers/trainer.py
+index 5f4ed89a7..e15868696 100644
+--- a/sentence_transformers/trainer.py
++++ b/sentence_transformers/trainer.py
+@@ -122,7 +122,7 @@ class SentenceTransformerTrainer(Trainer):
+     def __init__(
+         self,
+         model: SentenceTransformer | None = None,
+-        args: SentenceTransformerTrainingArguments = None,
++        args: SentenceTransformerTrainingArguments | None = None,
+         train_dataset: Dataset | DatasetDict | IterableDataset | dict[str, Dataset] | None = None,
+         eval_dataset: Dataset | DatasetDict | IterableDataset | dict[str, Dataset] | None = None,
+         loss: nn.Module
+@@ -1160,7 +1160,7 @@ def add_dataset_name_column(
+     def add_dataset_name_transform(
+         batch: dict[str, list[Any]],
+         dataset_name: str | None = None,
+-        transform: Callable[[dict[str, list[Any]]], dict[str, list[Any]]] = None,
++        transform: Callable[[dict[str, list[Any]]], dict[str, list[Any]]] | None = None,
+         **kwargs,
+     ) -> dict[str, list[Any]]:
+         """A transform/map function that adds prompts or dataset names to the batch.

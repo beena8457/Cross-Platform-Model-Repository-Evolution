@@ -1,0 +1,623 @@
+diff --git a/eeg_modelling/eeg_viewer/static/js/dispatcher.js b/eeg_modelling/eeg_viewer/static/js/dispatcher.js
+index 6ce58a659..4bb5e3283 100644
+--- a/eeg_modelling/eeg_viewer/static/js/dispatcher.js
++++ b/eeg_modelling/eeg_viewer/static/js/dispatcher.js
+@@ -36,12 +36,15 @@ const ActionType = {
+   REQUEST_RESPONSE_ERROR: 'requestResponseError',
+   REQUEST_RESPONSE_OK: 'requestResponseOk',
+   REQUEST_START: 'requestStart',
++  SEARCH_SIMILAR_UPDATE_SETTINGS: 'searchSimilarUpdateSettings',
+   SEARCH_SIMILAR_REQUEST: 'searchSimilarRequest',
++  SEARCH_SIMILAR_REQUEST_MORE: 'searchSimilarRequestMore',
+   SEARCH_SIMILAR_RESPONSE_OK: 'searchSimilarResponseOk',
+   SEARCH_SIMILAR_RESPONSE_ERROR: 'searchSimilarResponseError',
+   SIMILAR_PATTERN_ACCEPT: 'similarPatternAccept',
+   SIMILAR_PATTERN_EDIT: 'similarPatternEdit',
+   SIMILAR_PATTERN_REJECT: 'similarPatternReject',
++  SIMILAR_PATTERN_REJECT_ALL: 'similarPatternRejectAll',
+   TOOL_BAR_GRIDLINES: 'toolBarGridlines',
+   TOOL_BAR_HIGH_CUT: 'toolBarHighCut',
+   TOOL_BAR_LOW_CUT: 'toolBarLowCut',
+diff --git a/eeg_modelling/eeg_viewer/static/js/main.js b/eeg_modelling/eeg_viewer/static/js/main.js
+index cd7d95761..78d1969db 100644
+--- a/eeg_modelling/eeg_viewer/static/js/main.js
++++ b/eeg_modelling/eeg_viewer/static/js/main.js
+@@ -134,7 +134,18 @@ goog.exportSymbol(
+ goog.exportSymbol(
+     'waveEvents.rejectSimilarPattern',
+     goog.bind(waveEvents.rejectSimilarPattern, waveEvents));
+-
++goog.exportSymbol(
++    'waveEvents.searchMore',
++    goog.bind(waveEvents.searchMore, waveEvents));
++goog.exportSymbol(
++    'waveEvents.rejectAll',
++    goog.bind(waveEvents.rejectAll, waveEvents));
++goog.exportSymbol(
++    'waveEvents.toggleSimilaritySettings',
++    goog.bind(waveEvents.toggleSimilaritySettings, waveEvents));
++goog.exportSymbol(
++    'waveEvents.saveSimilaritySettings',
++    goog.bind(waveEvents.saveSimilaritySettings, waveEvents));
+ 
+ /**
+  * Make a request to the server when the URL changes.
+diff --git a/eeg_modelling/eeg_viewer/static/js/requests.js b/eeg_modelling/eeg_viewer/static/js/requests.js
+index 399eea55b..37605bbec 100644
+--- a/eeg_modelling/eeg_viewer/static/js/requests.js
++++ b/eeg_modelling/eeg_viewer/static/js/requests.js
+@@ -25,6 +25,7 @@ const FilterParams = goog.require('proto.eeg_modelling.protos.FilterParams');
+ const ResponseType = goog.require('goog.net.XhrIo.ResponseType');
+ const SimilarPatternsRequest = goog.require('proto.eeg_modelling.protos.SimilarPatternsRequest');
+ const SimilarPatternsResponse = goog.require('proto.eeg_modelling.protos.SimilarPatternsResponse');
++const SimilaritySettings = goog.require('proto.eeg_modelling.protos.SimilaritySettings');
+ const SingleChannel = goog.require('proto.eeg_modelling.protos.ChannelDataId.SingleChannel');
+ const Store = goog.require('eeg_modelling.eeg_viewer.Store');
+ const TimeSpan = goog.require('proto.eeg_modelling.protos.TimeSpan');
+@@ -63,8 +64,11 @@ class Requests {
+     // This listener callback will make a new HTTP request to search similar
+     // patterns.
+     store.registerListener(
+-        [Store.Property.SIMILAR_PATTERN_TARGET], 'Requests',
+-        (store) => this.handleSearchSimilarPattern(store));
++        [
++          Store.Property.SIMILAR_PATTERN_TARGET,
++          Store.Property.SIMILAR_PATTERN_RESULT_RANK,
++        ],
++        'Requests', (store) => this.handleSearchSimilarPattern(store));
+ 
+     this.logger_ = log.getLogger('eeg_modelling.eeg_viewer.Requests');
+   }
+@@ -289,6 +293,15 @@ class Requests {
+       return waveEventProto;
+     }));
+ 
++    const similaritySettings = new SimilaritySettings();
++    similaritySettings.setTopN(store.similarPatternSettings.topN);
++    similaritySettings.setMergeCloseResults(
++        store.similarPatternSettings.mergeCloseResults);
++    similaritySettings.setMergeThreshold(
++        store.similarPatternSettings.mergeThreshold);
++
++    requestContent.setSettings(similaritySettings);
++
+     return requestContent;
+   }
+ 
+diff --git a/eeg_modelling/eeg_viewer/static/js/store.js b/eeg_modelling/eeg_viewer/static/js/store.js
+index 7e8170802..99d61e9e6 100644
+--- a/eeg_modelling/eeg_viewer/static/js/store.js
++++ b/eeg_modelling/eeg_viewer/static/js/store.js
+@@ -71,7 +71,9 @@ const Property = {
+   SIMILAR_PATTERN_EDIT: 'similarPatternEdit',
+   SIMILAR_PATTERN_ERROR: 'similarPatternError',
+   SIMILAR_PATTERN_RESULT: 'similarPatternResult',
++  SIMILAR_PATTERN_RESULT_RANK: 'similarPatternResultRank',
+   SIMILAR_PATTERN_TARGET: 'similarPatternTarget',
++  SIMILAR_PATTERN_SETTINGS: 'similarPatternSettings',
+   SSTABLE_KEY: 'sstableKey',
+   TIMESCALE: 'timeScale',
+   TFEX_FILE_PATH: 'tfExFilePath',
+@@ -168,6 +170,15 @@ let GraphDataPoint;
+  */
+ let SimilarPattern;
+ 
++/**
++ * @typedef {{
++ *   topN: number,
++ *   mergeCloseResults: boolean,
++ *   mergeThreshold: number,
++ * }}
++ */
++let SimilaritySettings;
++
+ /**
+  * Possible status when loading data.
+  * @enum {number}
+@@ -212,7 +223,9 @@ const LoadingStatus = {
+  *   similarPatternEdit: ?Annotation,
+  *   similarPatternError: ?ErrorInfo,
+  *   similarPatternResult: ?Array<!SimilarPattern>,
++ *   similarPatternResultRank: number,
+  *   similarPatternTarget: ?Annotation,
++ *   similarPatternSettings: !SimilaritySettings,
+  *   seriesHeight: number,
+  *   sensitivity: number,
+  *   sstableKey: ?string,
+@@ -257,7 +270,9 @@ let StoreData;
+  *   similarPatternEdit: (?Annotation|undefined),
+  *   similarPatternError: (?ErrorInfo|undefined),
+  *   similarPatternResult: (?Array<!SimilarPattern>|undefined),
++ *   similarPatternResultRank: (number|undefined),
+  *   similarPatternTarget: (?Annotation|undefined),
++ *   similarPatternSettings: (!SimilaritySettings|undefined),
+  *   seriesHeight: (number|undefined),
+  *   sensitivity: (number|undefined),
+  *   sstableKey: (?string|undefined),
+@@ -308,7 +323,13 @@ class Store {
+       similarPatternEdit: null,
+       similarPatternError: null,
+       similarPatternResult: null,
++      similarPatternResultRank: 0,
+       similarPatternTarget: null,
++      similarPatternSettings: {
++        topN: 1,
++        mergeCloseResults: false,
++        mergeThreshold: 1,
++      },
+       seriesHeight: 100,
+       sensitivity: 5,
+       sstableKey: null,
+@@ -364,8 +385,12 @@ class Store {
+                      this.handlePredictionModeSelection);
+     registerCallback(Dispatcher.ActionType.PREDICTION_LABEL_SELECTION,
+                      this.handlePredictionLabelSelection);
++    registerCallback(Dispatcher.ActionType.SEARCH_SIMILAR_UPDATE_SETTINGS,
++                     this.handleSearchSimilarSettings);
+     registerCallback(Dispatcher.ActionType.SEARCH_SIMILAR_REQUEST,
+                      this.handleSimilarPatternsRequest);
++    registerCallback(Dispatcher.ActionType.SEARCH_SIMILAR_REQUEST_MORE,
++                     this.handleSimilarPatternsRequestMore);
+     registerCallback(Dispatcher.ActionType.SEARCH_SIMILAR_RESPONSE_OK,
+                      this.handleSimilarPatternsResponseOk);
+     registerCallback(Dispatcher.ActionType.SEARCH_SIMILAR_RESPONSE_ERROR,
+@@ -376,6 +401,8 @@ class Store {
+                      this.handleSimilarPatternEdit);
+     registerCallback(Dispatcher.ActionType.SIMILAR_PATTERN_REJECT,
+                      this.handleSimilarPatternReject);
++    registerCallback(Dispatcher.ActionType.SIMILAR_PATTERN_REJECT_ALL,
++                     this.handleSimilarPatternRejectAll);
+     registerCallback(Dispatcher.ActionType.TOOL_BAR_GRIDLINES,
+                      this.handleToolBarGridlines);
+     registerCallback(Dispatcher.ActionType.TOOL_BAR_HIGH_CUT,
+@@ -716,8 +743,47 @@ class Store {
+    * @return {!PartialStoreData} store data with changed properties.
+    */
+   handleSimilarPatternsRequest(data) {
++    let similarPatternResultRank = 0;
++    if (this.storeData.similarPatternTarget &&
++        this.storeData.similarPatternTarget.id === data.id) {
++      const amountRequested = this.storeData.similarPatternSettings.topN;
++      similarPatternResultRank =
++          this.storeData.similarPatternResultRank + amountRequested;
++    }
+     return {
+       similarPatternTarget: data,
++      similarPatternResult: [],
++      similarPatternResultRank,
++    };
++  }
++
++  /**
++   * Handles data from a SEARCH_SIMILAR_REQUEST_MORE action, which will increase
++   * the similarPatternResultRank property to trigger a new request.
++   * @return {?PartialStoreData} store data with changed properties.
++   */
++  handleSimilarPatternsRequestMore() {
++    if (!this.storeData.similarPatternTarget) {
++      return null;
++    }
++    const amountRequested = this.storeData.similarPatternSettings.topN;
++    return {
++      similarPatternResultRank:
++          this.storeData.similarPatternResultRank + amountRequested,
++    };
++  }
++
++  /**
++   * Handles data from a SEARCH_SIMILAR_UPDATE_SETTINGS action, which will
++   * update the similarity settings saved in the store.
++   * @param {!SimilaritySettings} data The payload from the action.
++   * @return {!PartialStoreData} store data with changed properties.
++   */
++  handleSearchSimilarSettings(data) {
++    const oldSettings = this.storeData.similarPatternSettings;
++    return {
++      similarPatternSettings: /** @type {!SimilaritySettings} */ (
++          Object.assign({}, oldSettings, data)),
+     };
+   }
+ 
+@@ -729,7 +795,8 @@ class Store {
+    */
+   handleSimilarPatternsResponseOk(data) {
+     const targetPattern = this.storeData.similarPatternTarget;
+-    const similarPatternResult = data.getSimilarPatternsList().map(
++    const oldResults = this.storeData.similarPatternResult || [];
++    const newResults = data.getSimilarPatternsList().map(
+         (similarPattern) => /** @type {!SimilarPattern} */ (Object.assign(
+             {},
+             similarPattern.toObject(),
+@@ -739,7 +806,7 @@ class Store {
+             )));
+     return {
+       similarPatternError: null,
+-      similarPatternResult,
++      similarPatternResult: [...oldResults, ...newResults],
+     };
+   }
+ 
+@@ -821,6 +888,17 @@ class Store {
+     };
+   }
+ 
++  /**
++   * Handles data from a SIMILAR_PATTERN_REJECT_ALL action, which will remove
++   * all the similar patterns from the results.
++   * @return {!PartialStoreData} store data with changed properties.
++   */
++  handleSimilarPatternRejectAll() {
++    return {
++      similarPatternResult: null,
++    };
++  }
++
+   /**
+    * Handles data from a TOOL_BAR_GRIDLINES action that will modify the time
+    * scale.
+diff --git a/eeg_modelling/eeg_viewer/static/js/utils.js b/eeg_modelling/eeg_viewer/static/js/utils.js
+index a6bf5be97..520f8645a 100644
+--- a/eeg_modelling/eeg_viewer/static/js/utils.js
++++ b/eeg_modelling/eeg_viewer/static/js/utils.js
+@@ -47,6 +47,15 @@ let MDLEnhancedWindow;
+ let MaterialCheckboxElement;
+ 
+ 
++/**
++ * Returns a cast HTML Input element.
++ * @param {string} id The HTML id of the element.
++ * @return {!HTMLInputElement} The input element.
++ */
++function getInputElement(id) {
++  return /** @type {!HTMLInputElement} */ (document.getElementById(id));
++}
++
+ /**
+  * Hides or shows an HTML element.
+  * @param {string} elementId HTML Id of the element.
+@@ -199,6 +208,7 @@ function getProtoMapKeys(protoMap) {
+ 
+ 
+ exports = {
++  getInputElement,
+   toggleElement,
+   hideElement,
+   showElement,
+diff --git a/eeg_modelling/eeg_viewer/static/js/wave_event_form.js b/eeg_modelling/eeg_viewer/static/js/wave_event_form.js
+index 41cb99723..dd5fe3570 100644
+--- a/eeg_modelling/eeg_viewer/static/js/wave_event_form.js
++++ b/eeg_modelling/eeg_viewer/static/js/wave_event_form.js
+@@ -99,17 +99,7 @@ class WaveEventForm {
+     const startTime = this.startTime_ == null ? 0 : this.startTime_;
+     const endTime = this.endTime_ == null ? startTime : this.endTime_;
+     const duration = formatter.formatDuration(endTime - startTime);
+-    this.getInputElement_('wave-event-duration').value = duration;
+-  }
+-
+-  /**
+-   * Returns a cast HTML Input element.
+-   * @param {string} id The HTML id of the element.
+-   * @return {!HTMLInputElement} The input element.
+-   * @private
+-   */
+-  getInputElement_(id) {
+-    return /** @type {!HTMLInputElement} */ (document.getElementById(id));
++    utils.getInputElement('wave-event-duration').value = duration;
+   }
+ 
+   /**
+@@ -167,8 +157,8 @@ class WaveEventForm {
+ 
+     const waveEventForm = /** @type {!HTMLElement} */ (
+         document.getElementById(this.formId_));
+-    const startTimeInput = this.getInputElement_(this.startTimeId_);
+-    const endTimeInput = this.getInputElement_(this.endTimeId_);
++    const startTimeInput = utils.getInputElement(this.startTimeId_);
++    const endTimeInput = utils.getInputElement(this.endTimeId_);
+ 
+     const prettyTime = formatter.formatTime(store.absStart + timeValue, true);
+ 
+@@ -239,8 +229,8 @@ class WaveEventForm {
+    */
+   close(clearDraft = true) {
+     const waveEventForm = document.getElementById(this.formId_);
+-    const startTimeInput = this.getInputElement_(this.startTimeId_);
+-    const endTimeInput = this.getInputElement_(this.endTimeId_);
++    const startTimeInput = utils.getInputElement(this.startTimeId_);
++    const endTimeInput = utils.getInputElement(this.endTimeId_);
+ 
+     startTimeInput.value = '';
+     endTimeInput.value = '';
+@@ -419,8 +409,8 @@ class WaveEventForm {
+    * @private
+    */
+   waitFor_(inputType) {
+-    const startTimeInput = this.getInputElement_(this.startTimeId_);
+-    const endTimeInput = this.getInputElement_(this.endTimeId_);
++    const startTimeInput = utils.getInputElement(this.startTimeId_);
++    const endTimeInput = utils.getInputElement(this.endTimeId_);
+     const channelsContainer =
+         document.getElementById(this.channelsContainerId_);
+ 
+@@ -492,9 +482,9 @@ class WaveEventForm {
+     const formatTime = (timeValue) =>
+         formatter.formatTime(store.absStart + timeValue, true);
+ 
+-    this.getInputElement_(this.startTimeId_).value =
++    utils.getInputElement(this.startTimeId_).value =
+         formatTime(this.startTime_);
+-    this.getInputElement_(this.endTimeId_).value = formatTime(this.endTime_);
++    utils.getInputElement(this.endTimeId_).value = formatTime(this.endTime_);
+ 
+     this.setDurationUI_();
+ 
+diff --git a/eeg_modelling/eeg_viewer/static/js/wave_events.js b/eeg_modelling/eeg_viewer/static/js/wave_events.js
+index bfa802a88..c0cd73312 100644
+--- a/eeg_modelling/eeg_viewer/static/js/wave_events.js
++++ b/eeg_modelling/eeg_viewer/static/js/wave_events.js
+@@ -307,10 +307,11 @@ class WaveEvents {
+         row.appendChild(element);
+       };
+ 
++      addTextElementToRow(similarPattern.score.toFixed(2));
++
+       const absStartTime = store.absStart + similarPattern.startTime;
+       addTextElementToRow(formatter.formatTime(absStartTime, true));
+-
+-      addTextElementToRow(similarPattern.score.toFixed(2));
++      addTextElementToRow(formatter.formatDuration(similarPattern.duration));
+ 
+       row.onclick = (event) => {
+         this.handleSimilarPatternClick(event, similarPattern);
+@@ -400,6 +401,63 @@ class WaveEvents {
+     this.clickedSimilarPattern_ = null;
+   }
+ 
++  /**
++   * Sends an action to reject all the similar patterns found, and closes the
++   * similar pattern menu in case it was open.
++   */
++  rejectAll() {
++    this.closeSimilarPatternMenu();
++    Dispatcher.getInstance().sendAction({
++      actionType: Dispatcher.ActionType.SIMILAR_PATTERN_REJECT_ALL,
++      data: {},
++    });
++  }
++
++  /**
++   * Searches more similar patterns.
++   */
++  searchMore() {
++    utils.hideElement(this.errorTextId_);
++    utils.showMDLSpinner(this.loadingSpinnerId_);
++    Dispatcher.getInstance().sendAction({
++      actionType: Dispatcher.ActionType.SEARCH_SIMILAR_REQUEST_MORE,
++      data: {},
++    });
++  }
++
++  /**
++   * Toggles the similarity settings modal.
++   */
++  toggleSimilaritySettings() {
++    const hidden = document.getElementById('similarity-settings-modal')
++                       .classList.toggle('hidden');
++    Dispatcher.getInstance().sendAction({
++      actionType: Dispatcher.ActionType.CHANGE_TYPING_STATUS,
++      data: {
++        isTyping: !hidden,
++      },
++    });
++  }
++
++  /**
++   * Save the similarity settings selected in the UI.
++   */
++  saveSimilaritySettings() {
++    const topN = Number(utils.getInputElement('similarity-top-n').value);
++    const mergeCloseResults = utils.getInputElement('similarity-merge').checked;
++    const mergeThreshold =
++        Number(utils.getInputElement('similarity-merge-threshold').value);
++
++    Dispatcher.getInstance().sendAction({
++      actionType: Dispatcher.ActionType.SEARCH_SIMILAR_UPDATE_SETTINGS,
++      data: {
++        topN,
++        mergeCloseResults,
++        mergeThreshold,
++      },
++    });
++    this.toggleSimilaritySettings();
++  }
+ }
+ 
+ goog.addSingletonGetter(WaveEvents);
+diff --git a/eeg_modelling/eeg_viewer/static/styles/styles.css b/eeg_modelling/eeg_viewer/static/styles/styles.css
+index 5685d8244..aae9b3e6b 100644
+--- a/eeg_modelling/eeg_viewer/static/styles/styles.css
++++ b/eeg_modelling/eeg_viewer/static/styles/styles.css
+@@ -129,7 +129,7 @@ th i.sorted, th i.sorted-reverse {
+   display: none;
+ }
+ 
+-#file-menu-modal {
++.modal {
+   display: block;
+   position: fixed;
+   top: 0;
+@@ -140,6 +140,20 @@ th i.sorted, th i.sorted-reverse {
+   background-color: rgba(0, 0, 0, 0.05);
+ }
+ 
++#similarity-settings-modal > div {
++  margin: auto;
++  top: 200px;
++  width: 400px;
++}
++
++#similarity-settings-modal .mdl-card__actions button {
++  float: right;
++}
++
++#similarity-settings-modal label {
++  margin-left: 30px;
++}
++
+ #file-menu, #file-info {
+   margin: auto;
+   top: 200px;
+@@ -310,8 +324,13 @@ th i.sorted, th i.sorted-reverse {
+   min-height: 15vh;
+ }
+ 
++#wave-events-panel th:first-of-type,
++#wave-events-panel td:first-of-type {
++  padding-left: 18px;
++}
++
+ #wave-events-panel td {
+-  padding-right: 18px;
++  padding-right: 12px;
+ }
+ 
+ tr.selected-wave-event {
+@@ -410,3 +429,14 @@ tr.selected-wave-event {
+ .clickable {
+   cursor: pointer;
+ }
++
++.top-right-button {
++  display: inline-block;
++  float: right;
++  margin: 12px;
++}
++
++#similar-patterns-container .mdl-card__title {
++  display: inline-block;
++}
++
+diff --git a/eeg_modelling/eeg_viewer/templates/index.html b/eeg_modelling/eeg_viewer/templates/index.html
+index 5a32e8f6f..a04f2c94b 100644
+--- a/eeg_modelling/eeg_viewer/templates/index.html
++++ b/eeg_modelling/eeg_viewer/templates/index.html
+@@ -395,7 +395,7 @@
+              <thead>
+                <tr>
+                  <th class="mdl-data-table__cell--non-numeric">Type</th>
+-                 <th class="mdl-data-table__cell--non-numeric">Start time</th>
++                 <th class="mdl-data-table__cell--non-numeric">Start</th>
+                  <th class="mdl-data-table__cell--non-numeric">Duration</th>
+                </tr>
+              </thead>
+@@ -405,12 +405,38 @@
+             <div class="mdl-card__title">
+               <h3 class="mdl-card__title-text">Similar</h3>
+             </div>
++            <div class="top-right-button">
++              <button id="toggle-similarity-settings" class="mdl-button mdl-button--icon mdl-js-button mdl-js-ripple-effect"
++                      onclick="waveEvents.toggleSimilaritySettings()">
++                <i class="material-icons">tune</i>
++              </button>
++              <div class="mdl-tooltip mdl-tooltip--large" for="toggle-similarity-settings">
++                Parameters
++              </div>
++            </div>
++            <div class="top-right-button">
++              <button id="reject-all-similar-patterns" class="mdl-button mdl-button--icon mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.rejectAll()">
++                <i class="material-icons">delete</i>
++              </button>
++              <div class="mdl-tooltip mdl-tooltip--large" for="reject-all-similar-patterns">
++                Reject all
++              </div>
++            </div>
++            <div class="top-right-button">
++              <button id="search-more-similar" class="mdl-button mdl-button--icon mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.searchMore()">
++                <i class="material-icons">search</i>
++              </button>
++              <div class="mdl-tooltip mdl-tooltip--large" for="search-more-similar">
++                Find more
++              </div>
++            </div>
+             <div class="scrollable-table-div">
+               <table id="similar-patterns-table" class="mdl-data-table mdl-js-data-table">
+                <thead>
+                  <tr>
+-                   <th class="mdl-data-table__cell--non-numeric">Start time</th>
+-                   <th class="mdl-data-table__cell--non-numeric">Score</th>
++                   <th class="mdl-data-table__cell--non-numeric">Similarity</th>
++                   <th class="mdl-data-table__cell--non-numeric">Start</th>
++                   <th class="mdl-data-table__cell--non-numeric">Duration</th>
+                  </tr>
+                </thead>
+               </table>
+@@ -428,10 +454,10 @@
+             </div>
+             <div class="mdl-card__actions mdl-card--border">
+               <button class="block mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.navigateToWaveEvent()">
+-                Navigate to
++                Navigate
+               </button>
+               <button class="block mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.searchSimilarPatterns()">
+-                Search similar patterns
++                Find similar
+               </button>
+               <button class="block mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.deleteWaveEvent()">
+                 Delete
+@@ -446,7 +472,7 @@
+             </div>
+             <div class="mdl-card__actions mdl-card--border">
+               <button class="block mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.navigateToPattern()">
+-                Navigate to
++                Navigate
+               </button>
+               <button class="block mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.acceptSimilarPattern()">
+                 Accept
+@@ -460,7 +486,7 @@
+             </div>
+           </div>
+         </div>
+-        <div id="file-menu-modal">
++        <div id="file-menu-modal" class="modal">
+           <div id="file-menu" class="mdl-card mdl-shadow--2dp">
+             <div class="mdl-card__title">
+               <h2 class="mdl-card__title-text">File</h2>
+@@ -545,6 +571,38 @@
+             </div>
+           </div>
+         </div>
++        <div id="similarity-settings-modal" class="modal hidden">
++          <div class="mdl-card mdl-shadow--2dp">
++            <div class="mdl-card__title">
++              <h2 class="mdl-card__title-text">Similarity parameters</h2>
++            </div>
++            <div class="mdl-card__menu">
++              <button class="mdl-button mdl-button--icon mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.toggleSimilaritySettings()">
++                <i class="material-icons">close</i>
++              </button>
++            </div>
++            <div class="textfield">
++              <input class="mdl-textfield__input" type="number" id="similarity-top-n" value="1">
++              <label>Amount of results</label>
++            </div>
++            <label class="mdl-checkbox mdl-js-checkbox mdl-js-ripple-effect" for="similarity-merge">
++              <input type="checkbox" id="similarity-merge" class="mdl-checkbox__input">
++              <span class="mdl-checkbox__label">Merge results</span>
++            </label>
++            <div class="textfield">
++              <input class="mdl-textfield__input" type="number" id="similarity-merge-threshold" value="1">
++              <label>Merge threshold</label>
++            </div>
++            <div class="mdl-card__actions mdl-card--border">
++              <button class="mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.saveSimilaritySettings()">
++                Save
++              </button>
++              <button class="mdl-button mdl-button--accent mdl-js-button mdl-js-ripple-effect" onclick="waveEvents.toggleSimilaritySettings()">
++                Cancel
++              </button>
++            </div>
++          </div>
++        </div>
+         <div id="notification-snackbar" class="mdl-js-snackbar mdl-snackbar">
+           <div class="mdl-snackbar__text"></div>
+           <button class="mdl-snackbar__action" type="button"></button>

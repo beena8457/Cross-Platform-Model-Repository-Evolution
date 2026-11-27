@@ -1,0 +1,22 @@
+diff --git a/FlagEmbedding/baai_general_embedding/finetune/data.py b/FlagEmbedding/baai_general_embedding/finetune/data.py
+index 48e30d86c..0b30e82df 100644
+--- a/FlagEmbedding/baai_general_embedding/finetune/data.py
++++ b/FlagEmbedding/baai_general_embedding/finetune/data.py
+@@ -8,7 +8,7 @@
+ from torch.utils.data import Dataset
+ from transformers import DataCollatorWithPadding
+ from transformers import PreTrainedTokenizer, BatchEncoding
+-
++from typing import *
+ from .arguments import DataArguments
+ 
+ 
+@@ -38,7 +38,7 @@ def __init__(
+     def __len__(self):
+         return self.total_len
+ 
+-    def __getitem__(self, item) -> Tuple[BatchEncoding, List[BatchEncoding]]:
++    def __getitem__(self, item) -> Tuple[str, List[str]]:
+         query = self.dataset[item]['query']
+         if self.args.query_instruction_for_retrieval is not None:
+             query = self.args.query_instruction_for_retrieval + query

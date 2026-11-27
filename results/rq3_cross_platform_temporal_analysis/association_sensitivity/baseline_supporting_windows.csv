@@ -1,0 +1,143 @@
+basket_id,model_id,github_repository,rule_ids,window_start,window_end
+0,BAAI/bge-base-en-v1.5,https://github.com/FlagOpen/FlagEmbedding,AR3905; AR7839; AR7922; AR8368,2023-09-11 15:04:22+00:00,2023-09-12 13:26:53+00:00
+14,BAAI/bge-large-en-v1.5,https://github.com/FlagOpen/FlagEmbedding,AR3905; AR7839; AR7922; AR8368,2023-09-12 05:20:08+00:00,2023-09-13 02:55:26+00:00
+30,BAAI/bge-reranker-v2-m3,https://github.com/FlagOpen/FlagEmbedding,AR3905; AR7839; AR7922; AR8368,2024-03-16 13:48:42+00:00,2024-03-17 13:40:41+00:00
+39,BAAI/bge-reranker-v2-m3,https://github.com/FlagOpen/FlagEmbedding,AR7839,2024-03-18 07:41:40+00:00,2024-03-19 07:41:26+00:00
+40,BAAI/bge-reranker-v2-m3,https://github.com/FlagOpen/FlagEmbedding,AR7839,2024-03-18 09:55:20+00:00,2024-03-19 09:26:24+00:00
+41,BAAI/bge-reranker-v2-m3,https://github.com/FlagOpen/FlagEmbedding,AR7839,2024-03-18 13:09:10+00:00,2024-03-19 12:02:53+00:00
+42,BAAI/bge-reranker-v2-m3,https://github.com/FlagOpen/FlagEmbedding,AR7839,2024-03-19 03:50:24+00:00,2024-03-20 03:01:40+00:00
+45,BAAI/bge-small-en-v1.5,https://github.com/FlagOpen/FlagEmbedding,AR3905; AR7839; AR7922; AR8368,2023-09-12 05:20:55+00:00,2023-09-13 02:55:26+00:00
+116,FacebookAI/roberta-base,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-08-08 15:23:22+00:00,2019-08-09 15:20:28+00:00
+117,FacebookAI/roberta-base,https://github.com/facebookresearch/fairseq,AR7922; AR8368,2019-08-08 17:04:57+00:00,2019-08-09 17:03:53+00:00
+118,FacebookAI/roberta-base,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-08-08 22:57:06+00:00,2019-08-09 18:11:11+00:00
+146,FacebookAI/roberta-large,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-08-08 15:23:22+00:00,2019-08-09 15:20:29+00:00
+147,FacebookAI/roberta-large,https://github.com/facebookresearch/fairseq,AR7922; AR8368,2019-08-08 17:04:57+00:00,2019-08-09 17:03:53+00:00
+148,FacebookAI/roberta-large,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-08-08 22:57:06+00:00,2019-08-09 18:12:47+00:00
+174,FacebookAI/xlm-roberta-base,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-12-18 04:15:27+00:00,2019-12-19 00:53:22+00:00
+175,FacebookAI/xlm-roberta-base,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-12-18 20:09:40+00:00,2019-12-19 16:54:54+00:00
+184,FacebookAI/xlm-roberta-large,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-12-18 04:15:27+00:00,2019-12-19 00:53:22+00:00
+185,FacebookAI/xlm-roberta-large,https://github.com/facebookresearch/fairseq,AR3905; AR7922; AR8368,2019-12-18 20:09:40+00:00,2019-12-19 16:54:54+00:00
+204,Qwen/Qwen2-VL-2B-Instruct,https://github.com/QwenLM/Qwen2-VL,AR3905; AR7922; AR8368,2024-08-27 09:29:29+00:00,2024-08-28 09:24:10+00:00
+224,Qwen/Qwen2.5-0.5B,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-18 11:56:46+00:00,2024-09-19 07:29:50+00:00
+228,Qwen/Qwen2.5-1.5B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839; AR7922; AR8368,2024-09-17 12:28:35+00:00,2024-09-18 11:57:51+00:00
+229,Qwen/Qwen2.5-1.5B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-17 18:19:01+00:00,2024-09-18 17:22:15+00:00
+230,Qwen/Qwen2.5-1.5B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-18 11:15:10+00:00,2024-09-19 07:29:59+00:00
+233,Qwen/Qwen2.5-14B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839; AR7922; AR8368,2024-09-16 15:35:35+00:00,2024-09-17 14:34:18+00:00
+234,Qwen/Qwen2.5-14B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-17 12:28:35+00:00,2024-09-18 11:57:51+00:00
+235,Qwen/Qwen2.5-14B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-17 18:36:12+00:00,2024-09-18 17:22:15+00:00
+236,Qwen/Qwen2.5-14B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-18 11:16:22+00:00,2024-09-19 07:30:18+00:00
+239,Qwen/Qwen2.5-3B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839; AR7922; AR8368,2024-09-17 12:28:35+00:00,2024-09-18 11:57:51+00:00
+240,Qwen/Qwen2.5-3B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-17 18:20:00+00:00,2024-09-18 17:22:15+00:00
+241,Qwen/Qwen2.5-3B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-18 08:19:12+00:00,2024-09-19 07:30:05+00:00
+247,Qwen/Qwen2.5-7B,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-18 11:56:46+00:00,2024-09-19 07:30:09+00:00
+251,Qwen/Qwen2.5-7B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7922; AR8368,2024-09-16 13:55:22+00:00,2024-09-17 12:28:35+00:00
+252,Qwen/Qwen2.5-7B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-17 12:28:35+00:00,2024-09-18 11:57:51+00:00
+253,Qwen/Qwen2.5-7B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-17 18:21:30+00:00,2024-09-18 17:22:15+00:00
+254,Qwen/Qwen2.5-7B-Instruct,https://github.com/QwenLM/Qwen2.5,AR7839,2024-09-18 11:20:44+00:00,2024-09-19 07:30:10+00:00
+258,Qwen/Qwen2.5-Coder-7B-Instruct,https://github.com/QwenLM/Qwen2.5-Coder,AR7839; AR7922; AR8368,2024-09-17 16:13:45+00:00,2024-09-18 15:08:38+00:00
+259,Qwen/Qwen2.5-Coder-7B-Instruct,https://github.com/QwenLM/Qwen2.5-Coder,AR7839,2024-09-18 03:28:39+00:00,2024-09-18 18:05:53+00:00
+260,Qwen/Qwen2.5-Coder-7B-Instruct,https://github.com/QwenLM/Qwen2.5-Coder,AR7839,2024-09-18 11:45:47+00:00,2024-09-19 09:48:51+00:00
+267,Qwen/Qwen2.5-VL-3B-Instruct,https://github.com/QwenLM/Qwen2.5-VL,AR3905,2025-01-26 07:01:40+00:00,2025-01-26 12:35:11+00:00
+271,Qwen/Qwen2.5-VL-7B-Instruct,https://github.com/QwenLM/Qwen2.5-VL,AR3905,2025-01-26 07:01:40+00:00,2025-01-26 12:35:11+00:00
+274,Qwen/Qwen3-0.6B,https://github.com/QwenLM/Qwen3,AR7839; AR7922; AR8368,2025-04-28 05:19:05+00:00,2025-04-29 04:53:44+00:00
+275,Qwen/Qwen3-0.6B,https://github.com/QwenLM/Qwen3,AR7839,2025-04-28 08:27:55+00:00,2025-04-29 05:57:13+00:00
+276,Qwen/Qwen3-0.6B,https://github.com/QwenLM/Qwen3,AR7839,2025-04-28 12:31:41+00:00,2025-04-29 11:26:15+00:00
+280,Qwen/Qwen3-1.7B,https://github.com/QwenLM/Qwen3,AR7839; AR7922; AR8368,2025-04-28 05:44:48+00:00,2025-04-29 04:53:44+00:00
+286,Qwen/Qwen3-14B,https://github.com/QwenLM/Qwen3,AR7839; AR7922; AR8368,2025-04-28 06:57:06+00:00,2025-04-29 05:57:13+00:00
+291,Qwen/Qwen3-30B-A3B-Instruct-2507,https://github.com/QwenLM/Qwen3,AR7839,2025-07-28 12:57:43+00:00,2025-07-29 12:38:27+00:00
+292,Qwen/Qwen3-30B-A3B-Instruct-2507,https://github.com/QwenLM/Qwen3,AR7839,2025-07-29 09:49:45+00:00,2025-07-29 13:24:58+00:00
+294,Qwen/Qwen3-32B,https://github.com/QwenLM/Qwen3,AR7839; AR7922; AR8368,2025-04-28 07:23:26+00:00,2025-04-29 05:57:13+00:00
+301,Qwen/Qwen3-4B,https://github.com/QwenLM/Qwen3,AR7839; AR7922; AR8368,2025-04-28 06:32:33+00:00,2025-04-29 05:57:13+00:00
+307,Qwen/Qwen3-8B,https://github.com/QwenLM/Qwen3,AR7839; AR7922; AR8368,2025-04-28 06:31:52+00:00,2025-04-29 05:57:13+00:00
+312,Qwen/Qwen3-Embedding-0.6B,https://github.com/QwenLM/Qwen3-Embedding,AR7839,2025-06-05 09:46:45+00:00,2025-06-06 08:26:32+00:00
+313,Qwen/Qwen3-Embedding-0.6B,https://github.com/QwenLM/Qwen3-Embedding,AR7839,2025-06-06 05:43:53+00:00,2025-06-07 01:27:52+00:00
+320,ZhengPeng7/BiRefNet,https://github.com/ZhengPeng7/BiRefNet,AR3905,2024-07-12 08:50:09+00:00,2024-07-12 15:33:15+00:00
+321,ZhengPeng7/BiRefNet,https://github.com/ZhengPeng7/BiRefNet,AR7839; AR7922; AR8368,2024-07-15 12:00:29+00:00,2024-07-15 21:21:37+00:00
+382,cardiffnlp/twitter-xlm-roberta-base-sentiment,https://github.com/cardiffnlp/xlm-t,AR7839; AR7922; AR8368,2021-04-16 08:37:48+00:00,2021-04-17 06:52:13+00:00
+388,colbert-ir/colbertv2.0,https://github.com/stanford-futuredata/ColBERT,AR3905; AR7922; AR8368,2023-06-27 21:31:39+00:00,2023-06-28 21:23:00+00:00
+393,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905; AR7839; AR7922; AR8368,2023-11-06 09:31:20+00:00,2023-11-06 22:22:34+00:00
+396,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905; AR7839; AR7922; AR8368,2023-11-06 13:58:18+00:00,2023-11-07 13:17:36+00:00
+397,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905,2023-11-07 09:36:20+00:00,2023-11-08 09:24:23+00:00
+398,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905; AR7839; AR7922; AR8368,2023-11-07 10:21:38+00:00,2023-11-08 10:13:58+00:00
+406,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905,2023-11-16 16:51:37+00:00,2023-11-17 14:45:26+00:00
+407,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905,2023-11-16 22:40:21+00:00,2023-11-17 17:13:36+00:00
+408,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905,2023-11-17 11:10:46+00:00,2023-11-18 07:47:40+00:00
+409,coqui/XTTS-v2,https://github.com/coqui-ai/TTS,AR3905; AR7839; AR7922; AR8368,2023-11-24 11:23:59+00:00,2023-11-24 14:40:42+00:00
+420,cross-encoder/ms-marco-MiniLM-L12-v2,https://github.com/UKPLab/sentence-transformers,AR3905; AR7839; AR7922; AR8368,2021-04-15 18:39:18+00:00,2021-04-16 12:17:39+00:00
+441,cross-encoder/ms-marco-MiniLM-L12-v2,https://github.com/UKPLab/sentence-transformers,AR3905,2025-04-11 08:13:34+00:00,2025-04-11 18:22:47+00:00
+442,cross-encoder/ms-marco-MiniLM-L12-v2,https://github.com/UKPLab/sentence-transformers,AR7839,2025-04-14 08:53:32+00:00,2025-04-15 08:11:16+00:00
+444,cross-encoder/ms-marco-MiniLM-L12-v2,https://github.com/UKPLab/sentence-transformers,AR7839,2025-04-15 08:11:16+00:00,2025-04-15 13:47:59+00:00
+446,cross-encoder/ms-marco-MiniLM-L6-v2,https://github.com/UKPLab/sentence-transformers,AR3905; AR7839; AR7922; AR8368,2021-04-15 18:38:43+00:00,2021-04-16 12:17:39+00:00
+467,cross-encoder/ms-marco-MiniLM-L6-v2,https://github.com/UKPLab/sentence-transformers,AR3905,2025-04-11 08:13:34+00:00,2025-04-11 18:22:47+00:00
+468,cross-encoder/ms-marco-MiniLM-L6-v2,https://github.com/UKPLab/sentence-transformers,AR7839,2025-04-14 08:53:32+00:00,2025-04-15 08:15:25+00:00
+470,cross-encoder/ms-marco-MiniLM-L6-v2,https://github.com/UKPLab/sentence-transformers,AR7839,2025-04-15 08:15:25+00:00,2025-04-15 13:47:59+00:00
+529,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR3905,2022-05-11 08:25:17+00:00,2022-05-12 07:42:46+00:00
+530,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR3905,2022-05-11 16:07:03+00:00,2022-05-12 11:37:51+00:00
+532,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR7839,2022-05-11 20:34:09+00:00,2022-05-12 16:55:35+00:00
+533,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR7839,2022-05-12 08:56:38+00:00,2022-05-13 08:42:48+00:00
+535,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR3905,2022-05-17 14:58:09+00:00,2022-05-18 14:16:42+00:00
+537,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR3905,2022-06-02 18:09:58+00:00,2022-06-03 10:10:55+00:00
+539,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR3905,2022-06-20 21:04:32+00:00,2022-06-21 17:20:07+00:00
+540,facebook/opt-125m,https://github.com/facebookresearch/metaseq,AR3905,2022-06-21 13:21:55+00:00,2022-06-22 09:52:32+00:00
+543,facebook/wav2vec2-base,https://github.com/facebookresearch/fairseq,AR3905; AR7839; AR7922; AR8368,2021-02-11 17:41:54+00:00,2021-02-12 14:07:59+00:00
+544,facebook/wav2vec2-base,https://github.com/facebookresearch/fairseq,AR3905; AR7839; AR7922; AR8368,2021-02-11 21:53:33+00:00,2021-02-12 19:32:52+00:00
+545,facebook/wav2vec2-base,https://github.com/facebookresearch/fairseq,AR3905; AR7839; AR7922; AR8368,2021-02-11 23:39:32+00:00,2021-02-12 22:35:55+00:00
+546,facebook/wav2vec2-base,https://github.com/facebookresearch/fairseq,AR3905; AR7839; AR7922; AR8368,2021-02-12 05:22:42+00:00,2021-02-13 05:18:23+00:00
+629,google/flan-t5-base,https://github.com/google-research/t5x,AR3905; AR7922; AR8368,2022-10-20 19:18:09+00:00,2022-10-21 16:05:29+00:00
+630,google/flan-t5-base,https://github.com/google-research/t5x,AR3905; AR7839; AR7922; AR8368,2022-10-20 21:55:26+00:00,2022-10-21 21:43:13+00:00
+641,google/flan-t5-large,https://github.com/google-research/t5x,AR3905; AR7922; AR8368,2022-10-20 14:05:20+00:00,2022-10-21 13:33:29+00:00
+642,google/flan-t5-large,https://github.com/google-research/t5x,AR3905; AR7839; AR7922; AR8368,2022-10-20 19:18:09+00:00,2022-10-21 16:08:46+00:00
+643,google/flan-t5-large,https://github.com/google-research/t5x,AR3905; AR7839; AR7922; AR8368,2022-10-20 21:55:26+00:00,2022-10-21 21:23:14+00:00
+655,hexgrad/Kokoro-82M,https://github.com/hexgrad/kokoro,AR3905; AR7839; AR7922; AR8368,2025-01-27 23:18:53+00:00,2025-01-28 23:17:39+00:00
+656,hexgrad/Kokoro-82M,https://github.com/hexgrad/kokoro,AR3905; AR7839; AR7922; AR8368,2025-01-27 23:19:45+00:00,2025-01-28 23:19:01+00:00
+671,intfloat/e5-base-v2,https://github.com/microsoft/unilm,AR3905; AR7839; AR7922; AR8368,2023-05-19 07:21:14+00:00,2023-05-19 13:07:07+00:00
+677,intfloat/e5-base-v2,https://github.com/microsoft/unilm,AR3905; AR7922; AR8368,2023-09-26 10:47:09+00:00,2023-09-27 10:13:27+00:00
+678,intfloat/e5-large-v2,https://github.com/microsoft/unilm,AR3905; AR7839; AR7922; AR8368,2023-05-19 07:23:33+00:00,2023-05-19 13:07:07+00:00
+685,jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,https://github.com/jonatasgrosman/wav2vec2-sprint,AR3905,2021-03-28 12:24:51+00:00,2021-03-29 06:43:47+00:00
+686,jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,https://github.com/jonatasgrosman/wav2vec2-sprint,AR3905; AR7839; AR7922; AR8368,2021-03-29 05:43:35+00:00,2021-03-30 01:49:53+00:00
+694,jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,https://github.com/jonatasgrosman/wav2vec2-sprint,AR3905; AR7839; AR7922; AR8368,2021-04-23 21:42:51+00:00,2021-04-24 17:11:45+00:00
+696,jonatasgrosman/wav2vec2-large-xlsr-53-russian,https://github.com/jonatasgrosman/wav2vec2-sprint,AR3905; AR7839; AR7922; AR8368,2021-04-13 20:33:14+00:00,2021-04-14 20:27:05+00:00
+697,jonatasgrosman/wav2vec2-large-xlsr-53-russian,https://github.com/jonatasgrosman/wav2vec2-sprint,AR3905; AR7839; AR7922; AR8368,2021-04-13 23:39:53+00:00,2021-04-14 22:44:59+00:00
+698,jonatasgrosman/wav2vec2-large-xlsr-53-russian,https://github.com/jonatasgrosman/wav2vec2-sprint,AR3905; AR7839; AR7922; AR8368,2021-04-14 20:12:58+00:00,2021-04-15 18:46:25+00:00
+703,laion/CLIP-ViT-H-14-laion2B-s32B-b79K,https://github.com/LAION-AI/CLIP_benchmark,AR3905,2022-09-14 20:22:53+00:00,2022-09-15 18:23:54+00:00
+705,llava-hf/llava-1.5-7b-hf,https://github.com/haotian-liu/LLaVA,AR7839; AR7922; AR8368,2023-12-04 15:27:31+00:00,2023-12-05 12:56:12+00:00
+706,lpiccinelli/unidepth-v2-vitl14,https://github.com/lpiccinelli-eth/UniDepth,AR3905; AR7839; AR7922; AR8368,2024-06-12 12:39:28+00:00,2024-06-13 09:33:36+00:00
+716,nvidia/bigvgan_v2_22khz_80band_256x,https://github.com/NVIDIA/BigVGAN,AR3905; AR7839; AR7922; AR8368,2024-07-15 14:07:18+00:00,2024-07-16 10:16:12+00:00
+740,omni-research/Tarsier2-Recap-7b,https://github.com/bytedance/tarsier,AR3905,2025-02-11 02:11:26+00:00,2025-02-11 13:27:50+00:00
+741,omni-research/Tarsier2-Recap-7b,https://github.com/bytedance/tarsier,AR3905,2025-02-11 05:27:18+00:00,2025-02-12 02:47:16+00:00
+743,openai-community/gpt2,https://github.com/openai/gpt-2,AR7922; AR8368,2019-02-18 01:24:52+00:00,2019-02-18 10:36:16+00:00
+744,openai-community/gpt2,https://github.com/openai/gpt-2,AR7922; AR8368,2019-02-18 10:36:15+00:00,2019-02-19 08:43:31+00:00
+745,openai/clip-vit-large-patch14,https://github.com/openai/CLIP,AR3905; AR7839; AR7922; AR8368,2022-01-26 01:04:00+00:00,2022-01-26 13:48:53+00:00
+746,openai/gpt-oss-20b,https://github.com/openai/gpt-oss,AR3905; AR7839; AR7922; AR8368,2025-08-04 22:33:29+00:00,2025-08-05 21:42:46+00:00
+747,openai/gpt-oss-20b,https://github.com/openai/gpt-oss,AR3905; AR7839; AR7922; AR8368,2025-08-04 23:37:24+00:00,2025-08-05 23:15:12+00:00
+761,openai/whisper-small,https://github.com/openai/whisper,AR3905,2022-09-25 09:10:36+00:00,2022-09-26 06:51:54+00:00
+762,openai/whisper-small,https://github.com/openai/whisper,AR3905; AR7922; AR8368,2022-09-25 12:16:08+00:00,2022-09-26 11:52:28+00:00
+763,openai/whisper-small,https://github.com/openai/whisper,AR3905; AR7922; AR8368,2022-09-26 06:51:27+00:00,2022-09-26 18:46:21+00:00
+764,openai/whisper-small,https://github.com/openai/whisper,AR3905; AR7922; AR8368,2022-09-26 10:24:13+00:00,2022-09-27 10:00:05+00:00
+765,openai/whisper-small,https://github.com/openai/whisper,AR3905,2022-09-26 17:54:26+00:00,2022-09-27 15:48:26+00:00
+766,openai/whisper-small,https://github.com/openai/whisper,AR3905,2022-09-27 07:11:42+00:00,2022-09-28 02:00:41+00:00
+767,openai/whisper-small,https://github.com/openai/whisper,AR3905,2022-09-27 10:00:01+00:00,2022-09-28 08:15:05+00:00
+780,patrickjohncyh/fashion-clip,https://github.com/patrickjohncyh/fashion-clip,AR3905,2023-02-22 05:04:43+00:00,2023-02-23 04:41:13+00:00
+809,pyannote/speaker-diarization-3.1,https://github.com/pyannote/pyannote-audio,AR7839,2023-11-15 15:23:40+00:00,2023-11-16 12:44:18+00:00
+810,pyannote/speaker-diarization-3.1,https://github.com/pyannote/pyannote-audio,AR7839,2023-11-16 08:19:01+00:00,2023-11-16 19:44:06+00:00
+815,pyannote/voice-activity-detection,https://github.com/pyannote/pyannote-audio,AR7839,2021-12-16 14:06:42+00:00,2021-12-17 13:02:29+00:00
+830,sentence-transformers/all-MiniLM-L12-v2,https://github.com/UKPLab/sentence-transformers,AR7839; AR7922; AR8368,2021-08-30 07:12:29+00:00,2021-08-30 20:02:27+00:00
+831,sentence-transformers/all-MiniLM-L12-v2,https://github.com/UKPLab/sentence-transformers,AR7839; AR7922; AR8368,2021-08-30 20:02:23+00:00,2021-08-31 19:40:23+00:00
+840,sentence-transformers/all-MiniLM-L6-v2,https://github.com/UKPLab/sentence-transformers,AR7839; AR7922; AR8368,2021-08-30 07:12:29+00:00,2021-08-30 20:00:57+00:00
+851,sentence-transformers/all-mpnet-base-v2,https://github.com/UKPLab/sentence-transformers,AR7839; AR7922; AR8368,2021-08-30 07:12:29+00:00,2021-08-30 19:26:56+00:00
+860,sentence-transformers/all-roberta-large-v1,https://github.com/UKPLab/sentence-transformers,AR7839; AR7922; AR8368,2021-08-18 11:19:51+00:00,2021-08-19 08:05:32+00:00
+867,sentence-transformers/multi-qa-MiniLM-L6-cos-v1,https://github.com/UKPLab/sentence-transformers,AR3905; AR7839; AR7922; AR8368,2021-08-23 18:10:34+00:00,2021-08-24 04:24:21+00:00
+874,sentence-transformers/multi-qa-mpnet-base-dot-v1,https://github.com/UKPLab/sentence-transformers,AR3905; AR7839; AR7922; AR8368,2021-08-23 18:28:46+00:00,2021-08-24 04:24:21+00:00
+881,sentence-transformers/paraphrase-multilingual-mpnet-base-v2,https://github.com/UKPLab/sentence-transformers,AR3905; AR7922; AR8368,2021-06-01 12:57:01+00:00,2021-06-02 12:19:25+00:00
+882,sentence-transformers/paraphrase-multilingual-mpnet-base-v2,https://github.com/UKPLab/sentence-transformers,AR3905; AR7839; AR7922; AR8368,2021-06-22 07:44:38+00:00,2021-06-23 05:57:42+00:00
+883,sentence-transformers/paraphrase-multilingual-mpnet-base-v2,https://github.com/UKPLab/sentence-transformers,AR3905,2021-06-22 09:52:28+00:00,2021-06-23 09:31:55+00:00
+980,stabilityai/sd-turbo,https://github.com/Stability-AI/generative-models,AR3905; AR7839; AR7922; AR8368,2023-11-30 20:42:06+00:00,2023-12-01 17:37:01+00:00
+982,stabilityai/stable-diffusion-xl-base-1.0,https://github.com/Stability-AI/generative-models,AR3905; AR7839; AR7922; AR8368,2023-07-25 13:21:30+00:00,2023-07-26 13:12:42+00:00
+983,stabilityai/stable-diffusion-xl-base-1.0,https://github.com/Stability-AI/generative-models,AR3905; AR7839; AR7922; AR8368,2023-07-26 07:22:13+00:00,2023-07-26 18:14:23+00:00
+984,stabilityai/stable-diffusion-xl-base-1.0,https://github.com/Stability-AI/generative-models,AR3905; AR7839; AR7922; AR8368,2023-07-26 10:09:28+00:00,2023-07-27 09:37:31+00:00
+992,thuml/sundial-base-128m,https://github.com/thuml/Sundial,AR7839; AR7922; AR8368,2025-05-13 12:53:52+00:00,2025-05-14 12:50:45+00:00
+1011,trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,https://github.com/huggingface/trl,AR3905; AR7839; AR7922; AR8368,2024-11-24 15:55:43+00:00,2024-11-25 15:31:56+00:00
+1012,trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,https://github.com/huggingface/trl,AR3905; AR7839; AR7922; AR8368,2024-11-25 09:36:58+00:00,2024-11-26 07:13:10+00:00
+1013,trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,https://github.com/huggingface/trl,AR3905; AR7839; AR7922; AR8368,2024-11-25 13:48:08+00:00,2024-11-26 13:08:06+00:00
+1014,trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,https://github.com/huggingface/trl,AR3905; AR7839; AR7922; AR8368,2024-11-25 15:06:15+00:00,2024-11-26 14:38:46+00:00
+1015,trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,https://github.com/huggingface/trl,AR3905; AR7922; AR8368,2025-06-14 17:34:57+00:00,2025-06-15 14:46:41+00:00

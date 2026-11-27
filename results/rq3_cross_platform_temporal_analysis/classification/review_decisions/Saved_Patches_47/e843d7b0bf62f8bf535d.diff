@@ -1,0 +1,15 @@
+diff --git a/speechbrain/core.py b/speechbrain/core.py
+index d9380a3003..e27d64588f 100644
+--- a/speechbrain/core.py
++++ b/speechbrain/core.py
+@@ -825,8 +825,8 @@ def fit_batch(self, batch):
+         if self.auto_mix_prec:
+             self.optimizer.zero_grad()
+             with torch.cuda.amp.autocast():
+-                predictions = self.compute_forward(batch, Stage.TRAIN)
+-                loss = self.compute_objectives(predictions, batch, Stage.TRAIN)
++                outputs = self.compute_forward(batch, Stage.TRAIN)
++                loss = self.compute_objectives(outputs, batch, Stage.TRAIN)
+             self.scaler.scale(loss).backward()
+             self.scaler.unscale_(self.optimizer)
+             if self.check_gradients(loss):

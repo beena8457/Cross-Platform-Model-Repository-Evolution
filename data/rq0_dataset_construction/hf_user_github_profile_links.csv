@@ -1,13 +1,4 @@
 model_id,hf_username,profile_url,http_status,has_github_link,github_username,github_url
-Alibaba-NLP/gte-multilingual-base,thenlper,https://huggingface.co/thenlper,200.0,no,,
-Alibaba-NLP/gte-multilingual-base,izhx,https://huggingface.co/izhx,200.0,yes,izhx,https://github.com/izhx
-Alibaba-NLP/gte-multilingual-base,zyznull,https://huggingface.co/zyznull,200.0,no,,
-Alibaba-NLP/gte-multilingual-base,alvarobartt,https://huggingface.co/alvarobartt,200.0,yes,alvarobartt,https://github.com/alvarobartt
-Alibaba-NLP/gte-multilingual-base,dabrox02,https://huggingface.co/dabrox02,200.0,no,,
-Alibaba-NLP/gte-multilingual-base,jackchris121,https://huggingface.co/jackchris121,200.0,yes,Brikarl,https://github.com/Brikarl
-Alibaba-NLP/gte-multilingual-base,michaelfeil,https://huggingface.co/michaelfeil,200.0,yes,michaelfeil,https://github.com/michaelfeil
-Alibaba-NLP/gte-multilingual-base,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,tomaarsen,https://github.com/tomaarsen
-Alibaba-NLP/gte-multilingual-base,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,huggingface,https://github.com/huggingface
 BAAI/bge-base-en-v1.5,ldwang,https://huggingface.co/ldwang,200.0,yes,ftgreat,https://github.com/ftgreat
 BAAI/bge-base-en-v1.5,Shitao,https://huggingface.co/Shitao,200.0,yes,staoxiao,https://github.com/staoxiao
 BAAI/bge-base-en-v1.5,michaelfeil,https://huggingface.co/michaelfeil,200.0,yes,michaelfeil,https://github.com/michaelfeil
@@ -30,8 +21,6 @@ BAAI/bge-small-en-v1.5,michaelfeil,https://huggingface.co/michaelfeil,200.0,yes,
 Bingsu/adetailer,Bingsu,https://huggingface.co/Bingsu,200.0,yes,Bing-su,https://github.com/Bing-su
 CIDAS/clipseg-rd64-refined,nielsr,https://huggingface.co/nielsr,200.0,yes,NielsRogge,https://github.com/NielsRogge
 CIDAS/clipseg-rd64-refined,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
-CompVis/stable-diffusion-safety-checker,valhalla,https://huggingface.co/valhalla,200.0,yes,patil-suraj,https://github.com/patil-suraj
-CompVis/stable-diffusion-safety-checker,Ezi,https://huggingface.co/Ezi,200.0,yes,EziOzoani,https://github.com/EziOzoani
 Datadog/Toto-Open-Base-1.0,Emaad,https://huggingface.co/Emaad,200.0,yes,EmaadKhwaja,https://github.com/EmaadKhwaja
 Datadog/Toto-Open-Base-1.0,afshinrostami,https://huggingface.co/afshinrostami,200.0,no,,
 Datadog/Toto-Open-Base-1.0,ben-cohen-datadog,https://huggingface.co/ben-cohen-datadog,200.0,yes,bthecohen,https://github.com/bthecohen
@@ -73,20 +62,7 @@ FacebookAI/xlm-roberta-large,nielsr,https://huggingface.co/nielsr,200.0,yes,Niel
 FacebookAI/xlm-roberta-large,osanseviero,https://huggingface.co/osanseviero,200.0,yes,osanseviero,https://github.com/osanseviero
 FacebookAI/xlm-roberta-large,osanseviero,https://huggingface.co/osanseviero,200.0,yes,EleutherAI,https://github.com/EleutherAI
 FacebookAI/xlm-roberta-large,sgugger,https://huggingface.co/sgugger,200.0,yes,sgugger,https://github.com/sgugger
-Gensyn/Qwen2.5-0.5B-Instruct,benfielding,https://huggingface.co/benfielding,200.0,no,,
-HuggingFaceH4/zephyr-7b-beta,lewtun,https://huggingface.co/lewtun,200.0,yes,lewtun,https://github.com/lewtun
-HuggingFaceH4/zephyr-7b-beta,Wauplin,https://huggingface.co/Wauplin,200.0,yes,Wauplin,https://github.com/Wauplin
-HuggingFaceH4/zephyr-7b-beta,edbeeching,https://huggingface.co/edbeeching,200.0,yes,edbeeching,https://github.com/edbeeching
-HuggingFaceH4/zephyr-7b-beta,clefourrier,https://huggingface.co/clefourrier,200.0,yes,clefourrier,https://github.com/clefourrier
-HuggingFaceH4/zephyr-7b-beta,leaderboard-pr-bot,https://huggingface.co/leaderboard-pr-bot,200.0,no,,
-HuggingFaceH4/zephyr-7b-beta,lvwerra,https://huggingface.co/lvwerra,200.0,yes,lvwerra,https://github.com/lvwerra
-HuggingFaceH4/zephyr-7b-beta,natolambert,https://huggingface.co/natolambert,200.0,yes,natolambert,https://github.com/natolambert
-HuggingFaceH4/zephyr-7b-beta,sbrandeis,https://huggingface.co/sbrandeis,200.0,yes,SBrandeis,https://github.com/SBrandeis
-HuggingFaceTB/SmolLM2-135M,eliebak,https://huggingface.co/eliebak,200.0,yes,eliebak,https://github.com/eliebak
-HuggingFaceTB/SmolLM2-135M,loubnabnl,https://huggingface.co/loubnabnl,200.0,yes,loubnabnl,https://github.com/loubnabnl
-HuggingFaceTB/SmolLM2-135M,loubnabnl,https://huggingface.co/loubnabnl,200.0,yes,ngxson,https://github.com/ngxson
 Intel/zoedepth-nyu-kitti,nielsr,https://huggingface.co/nielsr,200.0,yes,NielsRogge,https://github.com/NielsRogge
-Kijai/WanVideo_comfy,Kijai,https://huggingface.co/Kijai,200.0,yes,kijai,https://github.com/kijai
 MahmoudAshraf/mms-300m-1130-forced-aligner,MahmoudAshraf,https://huggingface.co/MahmoudAshraf,200.0,yes,MahmoudAshraf97,https://github.com/MahmoudAshraf97
 NovaSearch/stella_en_400M_v5,infgrad,https://huggingface.co/infgrad,200.0,no,,
 NovaSearch/stella_en_400M_v5,jcli0606,https://huggingface.co/jcli0606,200.0,yes,NLPJCL,https://github.com/NLPJCL
@@ -113,11 +89,6 @@ Qwen/Qwen2.5-0.5B,jklj077,https://huggingface.co/jklj077,200.0,yes,jklj077,https
 Qwen/Qwen2.5-0.5B,JustinLin610,https://huggingface.co/JustinLin610,200.0,yes,JustinLin610,https://github.com/JustinLin610
 Qwen/Qwen2.5-0.5B,feihu.hf,https://huggingface.co/feihu.hf,404.0,no,,
 Qwen/Qwen2.5-0.5B,xianbao,https://huggingface.co/xianbao,200.0,yes,xianbaoqian,https://github.com/xianbaoqian
-Qwen/Qwen2.5-0.5B-Instruct,JustinLin610,https://huggingface.co/JustinLin610,200.0,yes,JustinLin610,https://github.com/JustinLin610
-Qwen/Qwen2.5-0.5B-Instruct,clonefy,https://huggingface.co/clonefy,200.0,yes,fyabc,https://github.com/fyabc
-Qwen/Qwen2.5-0.5B-Instruct,jklj077,https://huggingface.co/jklj077,200.0,yes,jklj077,https://github.com/jklj077
-Qwen/Qwen2.5-0.5B-Instruct,feihu.hf,https://huggingface.co/feihu.hf,404.0,no,,
-Qwen/Qwen2.5-0.5B-Instruct,xianbao,https://huggingface.co/xianbao,200.0,yes,xianbaoqian,https://github.com/xianbaoqian
 Qwen/Qwen2.5-1.5B-Instruct,clonefy,https://huggingface.co/clonefy,200.0,yes,fyabc,https://github.com/fyabc
 Qwen/Qwen2.5-1.5B-Instruct,JustinLin610,https://huggingface.co/JustinLin610,200.0,yes,JustinLin610,https://github.com/JustinLin610
 Qwen/Qwen2.5-1.5B-Instruct,jklj077,https://huggingface.co/jklj077,200.0,yes,jklj077,https://github.com/jklj077
@@ -203,10 +174,6 @@ Qwen/Qwen3-Embedding-0.6B,littlebird13,https://huggingface.co/littlebird13,200.0
 Qwen/Qwen3-Embedding-0.6B,JustinLin610,https://huggingface.co/JustinLin610,200.0,yes,JustinLin610,https://github.com/JustinLin610
 Qwen/Qwen3-Embedding-0.6B,alvarobartt,https://huggingface.co/alvarobartt,200.0,yes,alvarobartt,https://github.com/alvarobartt
 Qwen/Qwen3-Embedding-0.6B,zyznull,https://huggingface.co/zyznull,200.0,no,,
-Qwen/Qwen3-Next-80B-A3B-Instruct,littlebird13,https://huggingface.co/littlebird13,200.0,no,,
-Qwen/Qwen3-Next-80B-A3B-Instruct,jklj077,https://huggingface.co/jklj077,200.0,yes,jklj077,https://github.com/jklj077
-Qwen/Qwen3-Next-80B-A3B-Instruct,bzheng,https://huggingface.co/bzheng,200.0,no,,
-Qwen/Qwen3-Next-80B-A3B-Instruct,hzhwcmhf,https://huggingface.co/hzhwcmhf,200.0,no,,
 ResembleAI/chatterbox,ollieollie,https://huggingface.co/ollieollie,200.0,yes,fatchord,https://github.com/fatchord
 ResembleAI/chatterbox,Zihan428,https://huggingface.co/Zihan428,200.0,no,,
 ResembleAI/chatterbox,Manmay,https://huggingface.co/Manmay,200.0,yes,manmay-nakhashi,https://github.com/manmay-nakhashi
@@ -313,7 +280,6 @@ colbert-ir/colbertv2.0,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no
 colbert-ir/colbertv2.0,bergum,https://huggingface.co/bergum,200.0,yes,jobergum,https://github.com/jobergum
 colbert-ir/colbertv2.0,not-lain,https://huggingface.co/not-lain,200.0,yes,not-lain,https://github.com/not-lain
 colbert-ir/colbertv2.0,wassemgtk,https://huggingface.co/wassemgtk,200.0,yes,wassemgtk,https://github.com/wassemgtk
-context-labs/meta-llama-Llama-3.2-3B-Instruct-FP16,KylePenaKuzco,https://huggingface.co/KylePenaKuzco,200.0,no,,
 coqui/XTTS-v2,erogol,https://huggingface.co/erogol,200.0,yes,erogol,https://github.com/erogol
 coqui/XTTS-v2,gorkemgoknar,https://huggingface.co/gorkemgoknar,200.0,yes,gorkemgoknar,https://github.com/gorkemgoknar
 coqui/XTTS-v2,Eren G??lge,https://huggingface.co/Eren G??lge,404.0,no,,
@@ -356,75 +322,6 @@ deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,msr2000,https://huggingface.co/msr2000,
 deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,Chester111,https://huggingface.co/Chester111,200.0,no,,
 deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,DeepSeekDDM,https://huggingface.co/DeepSeekDDM,200.0,no,,
 deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,reach-vb,https://huggingface.co/reach-vb,200.0,yes,vaibhavs10,https://github.com/vaibhavs10
-deepset/roberta-base-squad2,system,https://huggingface.co/system,200.0,no,,
-deepset/roberta-base-squad2,julianrisch,https://huggingface.co/julianrisch,200.0,yes,julian-risch,https://github.com/julian-risch
-deepset/roberta-base-squad2,Tuana,https://huggingface.co/Tuana,200.0,yes,TuanaCelik,https://github.com/TuanaCelik
-deepset/roberta-base-squad2,Branden Chan,https://huggingface.co/Branden Chan,404.0,no,,
-deepset/roberta-base-squad2,MichelBartelsDeepset,https://huggingface.co/MichelBartelsDeepset,200.0,no,,
-deepset/roberta-base-squad2,autoevaluator,https://huggingface.co/autoevaluator,200.0,no,,
-deepset/roberta-base-squad2,joaogante,https://huggingface.co/joaogante,200.0,yes,gante,https://github.com/gante
-deepset/roberta-base-squad2,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-deepset/roberta-base-squad2,sjrhuschlee,https://huggingface.co/sjrhuschlee,200.0,yes,sjrl,https://github.com/sjrl
-deepset/roberta-base-squad2,timomo,https://huggingface.co/timomo,200.0,yes,timomo,https://github.com/timomo
-deepset/roberta-base-squad2,Mayank Jobanputra,https://huggingface.co/Mayank Jobanputra,404.0,no,,
-deepset/roberta-base-squad2,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,https://github.com/Narsil
-deepset/roberta-base-squad2,Sebastian,https://huggingface.co/Sebastian,200.0,yes,Parzych,https://github.com/Parzych
-deepset/roberta-base-squad2,ZennyKenny,https://huggingface.co/ZennyKenny,200.0,yes,kghamilton89,https://github.com/kghamilton89
-deepset/roberta-base-squad2,brandenchan,https://huggingface.co/brandenchan,200.0,no,,
-deepset/roberta-base-squad2,guillaume-be,https://huggingface.co/guillaume-be,200.0,yes,guillaume-be,https://github.com/guillaume-be
-deepset/roberta-base-squad2,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-deepset/roberta-base-squad2,malte,https://huggingface.co/malte,200.0,yes,tholor,https://github.com/tholor
-distil-whisper/distil-large-v3,sanchit-gandhi,https://huggingface.co/sanchit-gandhi,200.0,yes,sanchit-gandhi,https://github.com/sanchit-gandhi
-distil-whisper/distil-large-v3,Xenova,https://huggingface.co/Xenova,200.0,yes,xenova,https://github.com/xenova
-distil-whisper/distil-large-v3,Xenova,https://huggingface.co/Xenova,200.0,yes,Xenova,https://github.com/Xenova
-distil-whisper/distil-large-v3,reach-vb,https://huggingface.co/reach-vb,200.0,yes,vaibhavs10,https://github.com/vaibhavs10
-distilbert/distilbert-base-multilingual-cased,system,https://huggingface.co/system,200.0,no,,
-distilbert/distilbert-base-multilingual-cased,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-distilbert/distilbert-base-multilingual-cased,sgugger,https://huggingface.co/sgugger,200.0,yes,sgugger,https://github.com/sgugger
-distilbert/distilbert-base-multilingual-cased,Thomas Wolf,https://huggingface.co/Thomas Wolf,404.0,no,,
-distilbert/distilbert-base-multilingual-cased,D3v,https://huggingface.co/D3v,200.0,yes,D3v,https://github.com/D3v
-distilbert/distilbert-base-multilingual-cased,Marissa,https://huggingface.co/Marissa,200.0,yes,mgerchick,https://github.com/mgerchick
-distilbert/distilbert-base-multilingual-cased,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
-distilbert/distilbert-base-multilingual-cased,lbourdois,https://huggingface.co/lbourdois,200.0,yes,lbourdois,https://github.com/lbourdois
-distilbert/distilbert-base-multilingual-cased,lysandre,https://huggingface.co/lysandre,200.0,yes,LysandreJik,https://github.com/LysandreJik
-distilbert/distilbert-base-uncased,system,https://huggingface.co/system,200.0,no,,
-distilbert/distilbert-base-uncased,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-distilbert/distilbert-base-uncased,Thomas Wolf,https://huggingface.co/Thomas Wolf,404.0,no,,
-distilbert/distilbert-base-uncased,lysandre,https://huggingface.co/lysandre,200.0,yes,LysandreJik,https://github.com/LysandreJik
-distilbert/distilbert-base-uncased,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-distilbert/distilbert-base-uncased,Marissa,https://huggingface.co/Marissa,200.0,yes,mgerchick,https://github.com/mgerchick
-distilbert/distilbert-base-uncased,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,https://github.com/Narsil
-distilbert/distilbert-base-uncased,RatnaKumar,https://huggingface.co/RatnaKumar,200.0,yes,rathankalluri,https://github.com/rathankalluri
-distilbert/distilgpt2,system,https://huggingface.co/system,200.0,no,,
-distilbert/distilgpt2,joaogante,https://huggingface.co/joaogante,200.0,yes,gante,https://github.com/gante
-distilbert/distilgpt2,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-distilbert/distilgpt2,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-distilbert/distilgpt2,Marissa,https://huggingface.co/Marissa,200.0,yes,mgerchick,https://github.com/mgerchick
-distilbert/distilgpt2,lysandre,https://huggingface.co/lysandre,200.0,yes,LysandreJik,https://github.com/LysandreJik
-distilbert/distilgpt2,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,https://github.com/Narsil
-distilbert/distilgpt2,pcuenq,https://huggingface.co/pcuenq,200.0,yes,pcuenca,https://github.com/pcuenca
-distilbert/distilgpt2,pcuenq,https://huggingface.co/pcuenq,200.0,yes,NHLOCAL,https://github.com/NHLOCAL
-distilbert/distilgpt2,sgugger,https://huggingface.co/sgugger,200.0,yes,sgugger,https://github.com/sgugger
-distilbert/distilroberta-base,system,https://huggingface.co/system,200.0,no,,
-distilbert/distilroberta-base,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-distilbert/distilroberta-base,lysandre,https://huggingface.co/lysandre,200.0,yes,LysandreJik,https://github.com/LysandreJik
-distilbert/distilroberta-base,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-distilbert/distilroberta-base,Marissa,https://huggingface.co/Marissa,200.0,yes,mgerchick,https://github.com/mgerchick
-distilbert/distilroberta-base,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,https://github.com/Narsil
-distilbert/distilroberta-base,guillaume-be,https://huggingface.co/guillaume-be,200.0,yes,guillaume-be,https://github.com/guillaume-be
-distilbert/distilroberta-base,sgugger,https://huggingface.co/sgugger,200.0,yes,sgugger,https://github.com/sgugger
-dphn/dolphin-2.9.1-yi-1.5-34b,Crystalcareai,https://huggingface.co/Crystalcareai,200.0,no,,
-dphn/dolphin-2.9.1-yi-1.5-34b,dphnAI,https://huggingface.co/dphnAI,200.0,no,,
-dphn/dolphin-2.9.1-yi-1.5-34b,pabloce,https://huggingface.co/pabloce,,no,,
-dphn/dolphin-2.9.1-yi-1.5-34b,ehartford,https://huggingface.co/ehartford,,no,,
-dslim/bert-base-NER,dslim,https://huggingface.co/dslim,,no,,
-dslim/bert-base-NER,system,https://huggingface.co/system,200.0,no,,
-dslim/bert-base-NER,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-dslim/bert-base-NER,Bencle,https://huggingface.co/Bencle,,no,,
-dslim/bert-base-NER,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,https://github.com/Narsil
-dslim/bert-base-NER,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-dslim/bert-base-NER,lewtun,https://huggingface.co/lewtun,200.0,yes,lewtun,https://github.com/lewtun
-dslim/bert-base-NER,vpkprasanna,https://huggingface.co/vpkprasanna,,no,,
 emilyalsentzer/Bio_ClinicalBERT,system,https://huggingface.co/system,200.0,no,,
 emilyalsentzer/Bio_ClinicalBERT,Emily Alsentzer,https://huggingface.co/Emily Alsentzer,,no,,
 emilyalsentzer/Bio_ClinicalBERT,emilyalsentzer,https://huggingface.co/emilyalsentzer,,no,,
@@ -498,12 +395,6 @@ facebook/wav2vec2-base-960h,lysandre,https://huggingface.co/lysandre,200.0,yes,L
 facebook/wav2vec2-base-960h,mishig,https://huggingface.co/mishig,,no,,
 facebook/wav2vec2-base-960h,sanchit-gandhi,https://huggingface.co/sanchit-gandhi,200.0,yes,sanchit-gandhi,https://github.com/sanchit-gandhi
 facebook/wav2vec2-base-960h,system,https://huggingface.co/system,200.0,no,,
-google-bert/bert-base-cased,system,https://huggingface.co/system,200.0,no,,
-google-bert/bert-base-cased,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-google-bert/bert-base-cased,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-google-bert/bert-base-cased,lysandre,https://huggingface.co/lysandre,200.0,yes,LysandreJik,https://github.com/LysandreJik
-google-bert/bert-base-cased,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,https://github.com/Narsil
-google-bert/bert-base-cased,Thomas Wolf,https://huggingface.co/Thomas Wolf,404.0,no,,
 google-bert/bert-base-chinese,system,https://huggingface.co/system,200.0,no,,
 google-bert/bert-base-chinese,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
 google-bert/bert-base-chinese,Ezi,https://huggingface.co/Ezi,200.0,yes,EziOzoani,https://github.com/EziOzoani
@@ -628,45 +519,6 @@ intfloat/e5-large-v2,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,tomaar
 intfloat/e5-large-v2,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,huggingface,https://github.com/huggingface
 intfloat/e5-large-v2,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
 intfloat/e5-large-v2,hansihe,https://huggingface.co/hansihe,200.0,yes,hansihe,https://github.com/hansihe
-intfloat/multilingual-e5-base,intfloat,https://huggingface.co/intfloat,200.0,yes,intfloat,https://github.com/intfloat
-intfloat/multilingual-e5-base,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,tomaarsen,https://github.com/tomaarsen
-intfloat/multilingual-e5-base,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,huggingface,https://github.com/huggingface
-intfloat/multilingual-e5-base,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
-intfloat/multilingual-e5-base,osanseviero,https://huggingface.co/osanseviero,200.0,yes,osanseviero,https://github.com/osanseviero
-intfloat/multilingual-e5-base,osanseviero,https://huggingface.co/osanseviero,200.0,yes,EleutherAI,https://github.com/EleutherAI
-intfloat/multilingual-e5-base,romaindeveaud,https://huggingface.co/romaindeveaud,200.0,yes,romaindeveaud,https://github.com/romaindeveaud
-intfloat/multilingual-e5-large,intfloat,https://huggingface.co/intfloat,200.0,yes,intfloat,https://github.com/intfloat
-intfloat/multilingual-e5-large,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,tomaarsen,https://github.com/tomaarsen
-intfloat/multilingual-e5-large,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,huggingface,https://github.com/huggingface
-intfloat/multilingual-e5-large,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
-intfloat/multilingual-e5-large,Sidaartha,https://huggingface.co/Sidaartha,200.0,yes,sidaartha,https://github.com/sidaartha
-intfloat/multilingual-e5-large,goldenrooster,https://huggingface.co/goldenrooster,200.0,no,,
-intfloat/multilingual-e5-large,michaelfeil,https://huggingface.co/michaelfeil,200.0,yes,michaelfeil,https://github.com/michaelfeil
-intfloat/multilingual-e5-large,osanseviero,https://huggingface.co/osanseviero,200.0,yes,osanseviero,https://github.com/osanseviero
-intfloat/multilingual-e5-large,osanseviero,https://huggingface.co/osanseviero,200.0,yes,EleutherAI,https://github.com/EleutherAI
-intfloat/multilingual-e5-large,zaddyzaddy,https://huggingface.co/zaddyzaddy,200.0,no,,
-intfloat/multilingual-e5-large-instruct,intfloat,https://huggingface.co/intfloat,200.0,yes,intfloat,https://github.com/intfloat
-intfloat/multilingual-e5-large-instruct,charlieCs,https://huggingface.co/charlieCs,200.0,no,,
-intfloat/multilingual-e5-large-instruct,michaelfeil,https://huggingface.co/michaelfeil,200.0,yes,michaelfeil,https://github.com/michaelfeil
-intfloat/multilingual-e5-large-instruct,osanseviero,https://huggingface.co/osanseviero,200.0,yes,osanseviero,https://github.com/osanseviero
-intfloat/multilingual-e5-large-instruct,osanseviero,https://huggingface.co/osanseviero,200.0,yes,EleutherAI,https://github.com/EleutherAI
-intfloat/multilingual-e5-large-instruct,yashvardhan7,https://huggingface.co/yashvardhan7,200.0,yes,Ya-shh,https://github.com/Ya-shh
-intfloat/multilingual-e5-small,intfloat,https://huggingface.co/intfloat,200.0,yes,intfloat,https://github.com/intfloat
-intfloat/multilingual-e5-small,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,tomaarsen,https://github.com/tomaarsen
-intfloat/multilingual-e5-small,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,huggingface,https://github.com/huggingface
-intfloat/multilingual-e5-small,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
-intfloat/multilingual-e5-small,artemsnegirev,https://huggingface.co/artemsnegirev,200.0,yes,artemsnegirev,https://github.com/artemsnegirev
-intfloat/multilingual-e5-small,osanseviero,https://huggingface.co/osanseviero,200.0,yes,osanseviero,https://github.com/osanseviero
-intfloat/multilingual-e5-small,osanseviero,https://huggingface.co/osanseviero,200.0,yes,EleutherAI,https://github.com/EleutherAI
-jinaai/jina-embeddings-v3,bwang0911,https://huggingface.co/bwang0911,200.0,yes,bwanglzu,https://github.com/bwanglzu
-jinaai/jina-embeddings-v3,jupyterjazz,https://huggingface.co/jupyterjazz,200.0,yes,jupyterjazz,https://github.com/jupyterjazz
-jinaai/jina-embeddings-v3,makram93,https://huggingface.co/makram93,200.0,no,,
-jinaai/jina-embeddings-v3,Xenova,https://huggingface.co/Xenova,200.0,yes,xenova,https://github.com/xenova
-jinaai/jina-embeddings-v3,Xenova,https://huggingface.co/Xenova,200.0,yes,Xenova,https://github.com/Xenova
-jinaai/jina-embeddings-v3,edwardjross,https://huggingface.co/edwardjross,200.0,yes,EdwardJRoss,https://github.com/EdwardJRoss
-jinaai/jina-embeddings-v3,knysfh,https://huggingface.co/knysfh,200.0,no,,
-jinaai/jina-embeddings-v3,michael-guenther,https://huggingface.co/michael-guenther,200.0,no,,
-jinaai/jina-embeddings-v3,pewh,https://huggingface.co/pewh,200.0,no,,
 jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,jonatasgrosman,https://huggingface.co/jonatasgrosman,200.0,yes,jonatasgrosman,https://github.com/jonatasgrosman
 jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,Patrick von Platen,https://huggingface.co/Patrick von Platen,404.0,no,,
 jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,anton-l,https://huggingface.co/anton-l,,no,,
@@ -675,10 +527,6 @@ jonatasgrosman/wav2vec2-large-xlsr-53-russian,jonatasgrosman,https://huggingface
 jonatasgrosman/wav2vec2-large-xlsr-53-russian,Patrick von Platen,https://huggingface.co/Patrick von Platen,404.0,no,,
 jonatasgrosman/wav2vec2-large-xlsr-53-russian,anton-l,https://huggingface.co/anton-l,,no,,
 jonatasgrosman/wav2vec2-large-xlsr-53-russian,system,https://huggingface.co/system,200.0,no,,
-laion/CLIP-ViT-B-32-laion2B-s34B-b79K,rwightman,https://huggingface.co/rwightman,200.0,yes,rwightman,https://github.com/rwightman
-laion/CLIP-ViT-B-32-laion2B-s34B-b79K,Ross Wightman,https://huggingface.co/Ross Wightman,404.0,no,,
-laion/CLIP-ViT-B-32-laion2B-s34B-b79K,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
-laion/CLIP-ViT-B-32-laion2B-s34B-b79K,mishig,https://huggingface.co/mishig,,no,,
 laion/CLIP-ViT-H-14-laion2B-s32B-b79K,rwightman,https://huggingface.co/rwightman,200.0,yes,rwightman,https://github.com/rwightman
 laion/CLIP-ViT-H-14-laion2B-s32B-b79K,Ross Wightman,https://huggingface.co/Ross Wightman,404.0,no,,
 laion/CLIP-ViT-H-14-laion2B-s32B-b79K,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
@@ -697,9 +545,6 @@ llava-hf/llava-1.5-7b-hf,zjysteven,https://huggingface.co/zjysteven,200.0,yes,zj
 lpiccinelli/unidepth-v2-vitl14,lpiccinelli,https://huggingface.co/lpiccinelli,200.0,yes,lpiccinelli-eth,https://github.com/lpiccinelli-eth
 lucadiliello/BLEURT-20-D12,lucadiliello,https://huggingface.co/lucadiliello,200.0,yes,lucadiliello,https://github.com/lucadiliello
 lucadiliello/BLEURT-20-D12,Luca Di Liello,https://huggingface.co/Luca Di Liello,404.0,no,,
-microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224,naotous,https://huggingface.co/naotous,200.0,yes,usuyama,https://github.com/usuyama
-microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224,shengz,https://huggingface.co/shengz,200.0,yes,sheng-z,https://github.com/sheng-z
-microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224,aidenygu,https://huggingface.co/aidenygu,200.0,no,,
 microsoft/TRELLIS-image-large,JeffreyXiang,https://huggingface.co/JeffreyXiang,200.0,yes,JeffreyXiang,https://github.com/JeffreyXiang
 microsoft/TRELLIS-image-large,nielsr,https://huggingface.co/nielsr,200.0,yes,NielsRogge,https://github.com/NielsRogge
 microsoft/deberta-large-mnli,DeBERTa,https://huggingface.co/DeBERTa,200.0,yes,microsoft,https://github.com/microsoft
@@ -723,18 +568,6 @@ neuralmind/bert-base-portuguese-cased,patrickvonplaten,https://huggingface.co/pa
 neuralmind/bert-base-portuguese-cased,joaogante,https://huggingface.co/joaogante,200.0,yes,gante,https://github.com/gante
 neuralmind/bert-base-portuguese-cased,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
 neuralmind/bert-base-portuguese-cased,neuralmind,https://huggingface.co/neuralmind,200.0,no,,
-nlpaueb/legal-bert-base-uncased,nlpaueb,https://huggingface.co/nlpaueb,200.0,yes,nlpaueb,https://github.com/nlpaueb
-nlpaueb/legal-bert-base-uncased,system,https://huggingface.co/system,200.0,no,,
-nlpaueb/legal-bert-base-uncased,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-nlpaueb/legal-bert-base-uncased,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-nomic-ai/nomic-embed-text-v1.5,zpn,https://huggingface.co/zpn,200.0,yes,zanussbaum,https://github.com/zanussbaum
-nomic-ai/nomic-embed-text-v1.5,Xenova,https://huggingface.co/Xenova,200.0,yes,xenova,https://github.com/xenova
-nomic-ai/nomic-embed-text-v1.5,Xenova,https://huggingface.co/Xenova,200.0,yes,Xenova,https://github.com/Xenova
-nomic-ai/nomic-embed-text-v1.5,andriym,https://huggingface.co/andriym,200.0,yes,AndriyMulyar,https://github.com/AndriyMulyar
-nomic-ai/nomic-embed-text-v1.5,michaelfeil,https://huggingface.co/michaelfeil,200.0,yes,michaelfeil,https://github.com/michaelfeil
-nomic-ai/nomic-embed-text-v1.5,Cebtenzzre,https://huggingface.co/Cebtenzzre,200.0,yes,Cebtenzzre,https://github.com/Cebtenzzre
-nomic-ai/nomic-embed-text-v1.5,MaxNomic,https://huggingface.co/MaxNomic,200.0,yes,mcembalest,https://github.com/mcembalest
-nomic-ai/nomic-embed-text-v1.5,versae,https://huggingface.co/versae,200.0,yes,versae,https://github.com/versae
 nvidia/bigvgan_v2_22khz_80band_256x,L0SG,https://huggingface.co/L0SG,200.0,yes,L0SG,https://github.com/L0SG
 nvidia/parakeet-tdt-0.6b-v2,nithinraok,https://huggingface.co/nithinraok,200.0,yes,nithinraok,https://github.com/nithinraok
 nvidia/parakeet-tdt-0.6b-v2,Nithin Rao Koluguri,https://huggingface.co/Nithin Rao Koluguri,404.0,no,,
@@ -754,15 +587,6 @@ openai-community/gpt2,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,http
 openai-community/gpt2,fxmarty,https://huggingface.co/fxmarty,200.0,yes,fxmarty,https://github.com/fxmarty
 openai-community/gpt2,lysandre,https://huggingface.co/lysandre,200.0,yes,LysandreJik,https://github.com/LysandreJik
 openai-community/gpt2,mathemakitten,https://huggingface.co/mathemakitten,200.0,yes,mathemakitten,https://github.com/mathemakitten
-openai-community/gpt2-large,system,https://huggingface.co/system,200.0,no,,
-openai-community/gpt2-large,lysandre,https://huggingface.co/lysandre,200.0,yes,LysandreJik,https://github.com/LysandreJik
-openai-community/gpt2-large,julien-c,https://huggingface.co/julien-c,200.0,yes,julien-c,https://github.com/julien-c
-openai-community/gpt2-large,patrickvonplaten,https://huggingface.co/patrickvonplaten,200.0,yes,patrickvonplaten,https://github.com/patrickvonplaten
-openai-community/gpt2-large,sgugger,https://huggingface.co/sgugger,200.0,yes,sgugger,https://github.com/sgugger
-openai-community/gpt2-large,Marissa,https://huggingface.co/Marissa,200.0,yes,mgerchick,https://github.com/mgerchick
-openai-community/gpt2-large,Narsil,https://huggingface.co/Narsil,200.0,yes,Narsil,https://github.com/Narsil
-openai-community/gpt2-large,fxmarty,https://huggingface.co/fxmarty,200.0,yes,fxmarty,https://github.com/fxmarty
-openai-community/gpt2-large,joaogante,https://huggingface.co/joaogante,200.0,yes,gante,https://github.com/gante
 openai/clip-vit-base-patch16,valhalla,https://huggingface.co/valhalla,200.0,yes,patil-suraj,https://github.com/patil-suraj
 openai/clip-vit-base-patch16,SaulLu,https://huggingface.co/SaulLu,200.0,yes,SaulLu,https://github.com/SaulLu
 openai/clip-vit-base-patch16,mishig,https://huggingface.co/mishig,,no,,
@@ -888,14 +712,6 @@ sentence-transformers/multi-qa-mpnet-base-dot-v1,lbourdois,https://huggingface.c
 sentence-transformers/multi-qa-mpnet-base-dot-v1,nreimers,https://huggingface.co/nreimers,200.0,yes,UKPLab,https://github.com/UKPLab
 sentence-transformers/multi-qa-mpnet-base-dot-v1,nreimers,https://huggingface.co/nreimers,200.0,yes,nreimers,https://github.com/nreimers
 sentence-transformers/multi-qa-mpnet-base-dot-v1,system,https://huggingface.co/system,200.0,no,,
-sentence-transformers/paraphrase-mpnet-base-v2,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,tomaarsen,https://github.com/tomaarsen
-sentence-transformers/paraphrase-mpnet-base-v2,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,huggingface,https://github.com/huggingface
-sentence-transformers/paraphrase-mpnet-base-v2,nreimers,https://huggingface.co/nreimers,200.0,yes,UKPLab,https://github.com/UKPLab
-sentence-transformers/paraphrase-mpnet-base-v2,nreimers,https://huggingface.co/nreimers,200.0,yes,nreimers,https://github.com/nreimers
-sentence-transformers/paraphrase-mpnet-base-v2,SFconvertbot,https://huggingface.co/SFconvertbot,200.0,no,,
-sentence-transformers/paraphrase-mpnet-base-v2,alvarobartt,https://huggingface.co/alvarobartt,200.0,yes,alvarobartt,https://github.com/alvarobartt
-sentence-transformers/paraphrase-mpnet-base-v2,joaogante,https://huggingface.co/joaogante,200.0,yes,gante,https://github.com/gante
-sentence-transformers/paraphrase-mpnet-base-v2,system,https://huggingface.co/system,200.0,no,,
 sentence-transformers/paraphrase-multilingual-mpnet-base-v2,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,tomaarsen,https://github.com/tomaarsen
 sentence-transformers/paraphrase-multilingual-mpnet-base-v2,tomaarsen,https://huggingface.co/tomaarsen,200.0,yes,huggingface,https://github.com/huggingface
 sentence-transformers/paraphrase-multilingual-mpnet-base-v2,nreimers,https://huggingface.co/nreimers,200.0,yes,UKPLab,https://github.com/UKPLab
@@ -906,7 +722,6 @@ sentence-transformers/paraphrase-multilingual-mpnet-base-v2,alvarobartt,https://
 sentence-transformers/paraphrase-multilingual-mpnet-base-v2,derek-thomas,https://huggingface.co/derek-thomas,200.0,yes,datavistics,https://github.com/datavistics
 sentence-transformers/paraphrase-multilingual-mpnet-base-v2,joaogante,https://huggingface.co/joaogante,200.0,yes,gante,https://github.com/gante
 sentence-transformers/paraphrase-multilingual-mpnet-base-v2,system,https://huggingface.co/system,200.0,no,,
-sileod/deberta-v3-base-tasksource-nli,sileod,https://huggingface.co/sileod,200.0,yes,sileod,https://github.com/sileod
 speechbrain/spkrec-ecapa-voxceleb,speechbrainteam,https://huggingface.co/speechbrainteam,200.0,no,,
 speechbrain/spkrec-ecapa-voxceleb,Mirco,https://huggingface.co/Mirco,200.0,yes,mravanelli,https://github.com/mravanelli
 speechbrain/spkrec-ecapa-voxceleb,mirco,https://huggingface.co/mirco,,no,,
@@ -936,19 +751,6 @@ thuml/sundial-base-128m,Yong99,https://huggingface.co/Yong99,,no,,
 thuml/sundial-base-128m,nielsr,https://huggingface.co/nielsr,200.0,yes,NielsRogge,https://github.com/NielsRogge
 timm/ViT-B-16-SigLIP-i18n-256,rwightman,https://huggingface.co/rwightman,200.0,yes,rwightman,https://github.com/rwightman
 timm/ViT-B-16-SigLIP-i18n-256,Ross Wightman,https://huggingface.co/Ross Wightman,404.0,no,,
-timm/mobilenetv3_small_100.lamb_in1k,rwightman,https://huggingface.co/rwightman,200.0,yes,rwightman,https://github.com/rwightman
-timm/mobilenetv3_small_100.lamb_in1k,Ross Wightman,https://huggingface.co/Ross Wightman,404.0,no,,
-timm/mobilenetv3_small_100.lamb_in1k,pcuenq,https://huggingface.co/pcuenq,200.0,yes,pcuenca,https://github.com/pcuenca
-timm/mobilenetv3_small_100.lamb_in1k,pcuenq,https://huggingface.co/pcuenq,200.0,yes,NHLOCAL,https://github.com/NHLOCAL
-timm/resnet18.a1_in1k,rwightman,https://huggingface.co/rwightman,200.0,yes,rwightman,https://github.com/rwightman
-timm/resnet18.a1_in1k,Ross Wightman,https://huggingface.co/Ross Wightman,404.0,no,,
-timm/resnet18.a1_in1k,pcuenq,https://huggingface.co/pcuenq,200.0,yes,pcuenca,https://github.com/pcuenca
-timm/resnet18.a1_in1k,pcuenq,https://huggingface.co/pcuenq,200.0,yes,NHLOCAL,https://github.com/NHLOCAL
-timm/resnet50.a1_in1k,rwightman,https://huggingface.co/rwightman,200.0,yes,rwightman,https://github.com/rwightman
-timm/resnet50.a1_in1k,pcuenq,https://huggingface.co/pcuenq,200.0,yes,pcuenca,https://github.com/pcuenca
-timm/resnet50.a1_in1k,pcuenq,https://huggingface.co/pcuenq,200.0,yes,NHLOCAL,https://github.com/NHLOCAL
-timm/resnet50.a1_in1k,Ross Wightman,https://huggingface.co/Ross Wightman,404.0,no,,
-tomh/toxigen_hatebert,tomh,https://huggingface.co/tomh,,no,,
 trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,qgallouedec,https://huggingface.co/qgallouedec,200.0,yes,qgallouedec,https://github.com/qgallouedec
 trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,qgallouedec,https://huggingface.co/qgallouedec,200.0,yes,huggingface,https://github.com/huggingface
 usyd-community/vitpose-plus-base,qubvel-hf,https://huggingface.co/qubvel-hf,,no,,

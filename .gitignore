@@ -12,3 +12,4 @@ tmp/
 temp/
 cloned_repos/
 cache/
+results/**/recomputed/
