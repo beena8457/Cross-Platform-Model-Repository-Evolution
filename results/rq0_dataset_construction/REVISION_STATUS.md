@@ -1,3 +1,0 @@
-# RQ0 revision status
-
-Contributor inputs now match the selected 148-model allowlist. HF contributor coverage remains 145; missing records were not invented. The supplied mapping/collection audit is kept under mapping_audit, separately from the existing published community statistics. It distinguishes the supplied 77-row frame from current resolved repository identities and does not authorize changing the historical frame. Existing community and overlap result tables are legacy outputs and must be regenerated/verified against the revised inputs before being called final. Do not assume they reproduce the revised paper merely because they exist.

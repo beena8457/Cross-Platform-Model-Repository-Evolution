@@ -13,3 +13,6 @@ temp/
 cloned_repos/
 cache/
 results/**/recomputed/
+
+# Local resumable community recollection state
+results/rq0_dataset_construction/community_collection_recollected/

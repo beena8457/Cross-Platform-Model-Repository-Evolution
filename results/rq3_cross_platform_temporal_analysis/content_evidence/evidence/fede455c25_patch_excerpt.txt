@@ -1,7 +1,0 @@
-Original patch line numbers; excerpts may omit intermediate lines.
-1: diff --git a/README.md b/README.md
-3: --- a/README.md
-4: +++ b/README.md
-18: diff --git a/bigvgan.py b/bigvgan.py
-20: --- a/bigvgan.py
-21: +++ b/bigvgan.py

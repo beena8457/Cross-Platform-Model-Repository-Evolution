@@ -1,5 +1,0 @@
-rule_id,antecedents,consequents,joint_count,antecedent_count,consequent_count,transactions,support,confidence,lift,platform_separated,supporting_model_count,supporting_github_repositories
-AR3905,github_Code & Headers; hf_Configuration & Metadata; hf_Model Weights & Checkpoints,hf_Other,85,102,346,1030,0.0825242718446602,0.8333333333333334,2.480732177263969,False,39.0,23.0
-AR7839,github_Documentation & Model Cards; hf_Configuration & Metadata; hf_Documentation & Model Cards,hf_Other,94,115,346,1030,0.0912621359223301,0.8173913043478261,2.433274692133702,False,51.0,24.0
-AR7922,github_Documentation & Model Cards; hf_Configuration & Metadata; hf_Model Weights & Checkpoints,hf_Other,84,101,346,1030,0.08155339805825243,0.8316831683168316,2.475819836318892,False,52.0,25.0
-AR8368,github_Documentation & Model Cards; hf_Model Weights & Checkpoints; hf_Other,hf_Configuration & Metadata,84,103,328,1030,0.08155339805825243,0.8155339805825242,2.5609756097560976,False,52.0,25.0

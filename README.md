@@ -253,6 +253,6 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 - The repository uses config-based paths. Check `configs/` before refreshing or rerunning a dataset collection step.
 - The Hugging Face top-1000 model list was collected as a snapshot at the time of data collection. Hugging Face rankings, download counts, and model-card contents are dynamic, so rerunning the live API may produce a different candidate set. The paper analyzes the final validated set of 190 models for which usable GitHub repository data could be retrieved from the September 2025 snapshot.
 
-## Reviewer revision data
+## Added RQ0 community and RQ3 classification/Granger outputs
 
-See [revision package status](docs/revision_package_status.md) and [revision commands](docs/revision_commands.md). These identify final label coverage, source provenance, exploratory limitations, and outstanding mapping/timestamp reconciliation.
+See [revision commands and data notes](docs/revision_commands.md) for the saved outputs, scripts, reproduction commands and scope limitations.

@@ -1,7 +1,0 @@
-Original patch line numbers; excerpts may omit intermediate lines.
-1: diff --git a/README.md b/README.md
-3: --- a/README.md
-4: +++ b/README.md
-6:  ---
-7: -pipeline_tag: sentence-similarity
-8:  tags:

@@ -1,0 +1,15 @@
+{
+  "models": 148,
+  "unique_github_repositories": 82,
+  "hf_repositories": 148,
+  "cutoff_inclusive_UTC": "2025-11-30",
+  "task_status_counts": {
+    "COMPLETE": 388,
+    "FEATURE_DISABLED": 6
+  },
+  "complete_model_rows": 142,
+  "exported_UTC": "2026-11-02T10:09:51.212498Z",
+  "status_note": "Missing/failed counts remain blank, never zero. Current states are not historical cutoff states.",
+  "output_dir": "C:\\Users\\beena\\Documents\\Codex\\2026-10-26\\referenced-chatgpt-conversation-this-is-an\\outputs\\Community_Engagement_148",
+  "collector_version": "1.0"
+}
