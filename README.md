@@ -242,7 +242,7 @@ Additional folders: `automated_screening/`, `paired_community_tests/`, `paired_c
 | `Weekly_Macro_Counts.csv` | CSV | 246500 | 23.1 MB | Weekly counts for each association, period, platform and macro category. |
 | `Weekly_Macro_Counts.csv.gz` | GZ | — | 862.5 KB | Weekly Macro Counts.csv. |
 
-Additional folders: `classification/`, `content_evidence/`, `figures/`, `overlap_analysis/`, `prompts/`, `tables/`, `temporal_gaps/`.
+Additional folders: `classification/`, `content_evidence/`, `figures/`, `overlap_analysis/`, `tables/`, `temporal_gaps/`.
 
 ### `src/`
 
@@ -308,7 +308,7 @@ Additional folders: `overlap_analysis/`.
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `file_manifest.csv` | CSV | 297 | 46.0 KB | Complete file listing, logical CSV row counts, sizes and SHA-256 checksums. |
+| `file_manifest.csv` | CSV | 294 | 45.5 KB | Complete file listing, logical CSV row counts, sizes and SHA-256 checksums. |
 
 ## Notes
 
