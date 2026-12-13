@@ -308,7 +308,7 @@ Additional folders: `overlap_analysis/`.
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `file_manifest.csv` | CSV | 294 | 45.5 KB | Complete file listing, logical CSV row counts, sizes and SHA-256 checksums. |
+| `file_manifest.csv` | CSV | 293 | 45.3 KB | Complete file listing, logical CSV row counts, sizes and SHA-256 checksums. |
 
 ## Notes
 
