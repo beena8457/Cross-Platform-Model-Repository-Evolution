@@ -1,0 +1,3 @@
+﻿metric,eligible_pairs,excluded_unavailable,distinct_GH_repositories,GH_higher,HF_higher,ties,median_GH,median_HF,median_paired_difference_GH_minus_HF,Wilcoxon_W,raw_p,cliffs_delta_GH_minus_HF,paired_rank_biserial_GH_minus_HF
+PRs,142,6,79,121,16,5,127.0,6.0,120.0,294.0,1.673583691874239e-21,0.6864213449712359,0.9377975245953666
+Discussions,142,6,79,41,87,14,0.0,7.0,-2.5,4088.0,0.9242017678361196,-0.3342094822455862,-0.009689922480620155

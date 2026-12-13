@@ -1,0 +1,83 @@
+﻿input_repository_path,resolved_github_repository,number_of_input_aliases,linked_models
+amazon-science/chronos-forecasting,amazon-science/chronos-forecasting,1,amazon/chronos-t5-small; autogluon/chronos-bolt-base; autogluon/chronos-bolt-small; amazon/chronos-bolt-small; amazon/chronos-t5-base; amazon/chronos-bolt-base; amazon/chronos-bolt-tiny
+answerdotai/rerankers,answerdotai/rerankers,1,answerdotai/answerai-colbert-small-v1
+apple/ml-cvnets,apple-aiml-research/ml-cvnets,1,apple/mobilevit-small
+bigscience-workshop/xmtf,bigscience-workshop/xmtf,1,bigscience/bloomz-560m
+bing-su/adetailer,bing-su/adetailer,1,Bingsu/adetailer
+black-forest-labs/flux,black-forest-labs/flux,1,black-forest-labs/FLUX.1-dev
+bytedance/tarsier,bytedance/tarsier,1,omni-research/Tarsier2-Recap-7b
+cambridgeltl/sapbert,cambridgeltl/sapbert,1,cambridgeltl/SapBERT-from-PubMedBERT-fulltext
+cardiffnlp/timelms,cardiffnlp/timelms,1,cardiffnlp/twitter-roberta-base-sentiment-latest
+cardiffnlp/xlm-t,cardiffnlp/xlm-t,1,cardiffnlp/twitter-xlm-roberta-base-sentiment
+compvis/stable-diffusion,compvis/stable-diffusion,1,stable-diffusion-v1-5/stable-diffusion-v1-5
+coqui-ai/tts,coqui-ai/tts,1,coqui/XTTS-v2
+dandelin/vilt,dandelin/vilt,1,dandelin/vilt-b32-mlm
+datadog/toto,datadog/toto,1,Datadog/Toto-Open-Base-1.0
+deepseek-ai/deepseek-v3,deepseek-ai/deepseek-v3,1,deepseek-ai/DeepSeek-R1-Distill-Qwen-32B; deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+emilyalsentzer/clinicalbert,emilyalsentzer/clinicalbert,1,emilyalsentzer/Bio_ClinicalBERT
+facebookresearch/audiocraft,facebookresearch/audiocraft,1,facebook/musicgen-medium
+facebookresearch/contriever,facebookresearch/contriever,1,facebook/contriever
+facebookresearch/dinov2,facebookresearch/dinov2,1,facebook/dinov2-base; facebook/dinov2-small
+facebookresearch/encodec,facebookresearch/encodec,1,facebook/encodec_24khz
+facebookresearch/fairseq,facebookresearch/fairseq,1,FacebookAI/roberta-large; FacebookAI/roberta-base; FacebookAI/xlm-roberta-base; facebook/bart-base; FacebookAI/xlm-roberta-large; facebook/bart-large-mnli; facebook/bart-large-cnn; facebook/wav2vec2-base-960h; facebook/wav2vec2-base
+facebookresearch/metaseq,facebookresearch/metaseq,1,facebook/opt-125m
+flagopen/flagembedding,flagopen/flagembedding,1,BAAI/bge-base-en-v1.5; BAAI/bge-m3; BAAI/bge-small-en-v1.5; BAAI/bge-large-en-v1.5; BAAI/bge-reranker-v2-m3; littlejohn-ai/bge-m3-spa-law-qa
+google-research/albert,google-research/albert,1,albert/albert-base-v2
+google-research/bert,google-research/bert,1,google-bert/bert-base-uncased; google-bert/bert-base-multilingual-cased; google-bert/bert-base-chinese; google-bert/bert-base-multilingual-uncased
+google-research/big_vision,google-research/big_vision,1,google/siglip-so400m-patch14-384; timm/ViT-B-16-SigLIP-i18n-256
+google-research/google-research,google-research/google-research,1,google/fnet-base
+google-research/t5x,google-research/t5x,1,google/flan-t5-large; google/flan-t5-base
+google-research/text-to-text-transfer-transformer,google-research/text-to-text-transfer-transformer,1,google-t5/t5-small; google-t5/t5-3b; google-t5/t5-base
+google-research/vision_transformer,google-research/vision_transformer,1,google/vit-base-patch16-224-in21k; google/vit-base-patch16-224
+haotian-liu/llava,haotian-liu/llava,1,llava-hf/llava-1.5-7b-hf
+hexgrad/kokoro,hexgrad/kokoro,1,hexgrad/Kokoro-82M
+huggingface/trl,huggingface/trl,1,trl-internal-testing/tiny-Qwen2ForCausalLM-2.5
+hustvl/vitmatte,hustvl/vitmatte,1,hustvl/vitmatte-small-composition-1k
+isl-org/zoedepth,isl-org/zoedepth,1,Intel/zoedepth-nyu-kitti
+jonatasgrosman/wav2vec2-sprint,jonatasgrosman/wav2vec2-sprint,1,jonatasgrosman/wav2vec2-large-xlsr-53-russian; jonatasgrosman/wav2vec2-large-xlsr-53-portuguese
+jzhang38/tinyllama,jzhang38/tinyllama,1,TinyLlama/TinyLlama-1.1B-Chat-v1.0
+laion-ai/clip_benchmark,laion-ai/clip_benchmark,1,laion/CLIP-ViT-H-14-laion2B-s32B-b79K
+lpiccinelli-eth/unidepth,lpiccinelli-eth/unidepth,1,lpiccinelli/unidepth-v2-vitl14
+lucadiliello/bleurt-pytorch,lucadiliello/bleurt-pytorch,1,lucadiliello/BLEURT-20-D12
+mahmoodlab/titan,mahmoodlab/titan,1,MahmoodLab/TITAN
+mahmoudashraf97/ctc-forced-aligner,mahmoudashraf97/ctc-forced-aligner,1,MahmoudAshraf/mms-300m-1130-forced-aligner
+microsoft/deberta,microsoft/deberta,1,microsoft/deberta-v3-base; microsoft/deberta-large-mnli
+microsoft/table-transformer,microsoft/table-transformer,1,microsoft/table-transformer-detection; microsoft/table-transformer-structure-recognition
+microsoft/trellis,microsoft/trellis,1,microsoft/TRELLIS-image-large
+microsoft/unilm,microsoft/unilm,1,intfloat/e5-large-v2; intfloat/e5-base-v2
+nateraw/huggingpics,nateraw/huggingpics,1,rizvandwiki/gender-classification
+neuralmind-ai/portuguese-bert,neuralmind-ai/portuguese-bert,1,neuralmind/bert-base-portuguese-cased
+novasearch-team/rag-retrieval,novasearch-team/rag-retrieval,1,NovaSearch/stella_en_400M_v5
+nvidia/bigvgan,nvidia/bigvgan,1,nvidia/bigvgan_v2_22khz_80band_256x
+nvidia/nemo,nvidia-nemo/speech,1,nvidia/parakeet-tdt-0.6b-v2
+oliverguhr/fullstop-deep-punctuation-prediction,oliverguhr/fullstop-deep-punctuation-prediction,1,oliverguhr/fullstop-punctuation-multilang-large
+openai/clip,openai/clip,1,openai/clip-vit-base-patch32; openai/clip-vit-large-patch14; openai/clip-vit-base-patch16
+openai/gpt-2,openai/gpt-2,1,openai-community/gpt2
+openai/gpt-oss,openai/gpt-oss,1,openai/gpt-oss-20b; openai/gpt-oss-120b
+openai/whisper,openai/whisper,1,openai/whisper-large-v3; openai/whisper-large-v3-turbo; openai/whisper-small
+opengvlab/internvl,opengvlab/internvl,1,OpenGVLab/InternVL2-2B
+patrickjohncyh/fashion-clip,patrickjohncyh/fashion-clip,1,patrickjohncyh/fashion-clip
+prajjwal1/generalize_lm_nli,prajjwal1/generalize_lm_nli,1,prajjwal1/bert-tiny
+pyannote/pyannote-audio,pyannote/pyannote-audio,1,pyannote/segmentation-3.0; pyannote/wespeaker-voxceleb-resnet34-LM; pyannote/speaker-diarization-3.1; pyannote/segmentation; pyannote/voice-activity-detection
+pysentimiento/robertuito,pysentimiento/robertuito,1,pysentimiento/robertuito-sentiment-analysis
+qwenlm/qwen2-vl,qwenlm/qwen3-vl,2,Qwen/Qwen2-VL-2B-Instruct
+qwenlm/qwen2.5,qwenlm/qwen3,2,Qwen/Qwen2.5-3B-Instruct; Qwen/Qwen2.5-7B-Instruct; Qwen/Qwen2.5-1.5B-Instruct; Qwen/Qwen2.5-7B; Qwen/Qwen2.5-14B-Instruct; Qwen/Qwen2.5-0.5B
+qwenlm/qwen2.5-coder,qwenlm/qwen3-coder,1,Qwen/Qwen2.5-Coder-7B-Instruct
+qwenlm/qwen2.5-vl,qwenlm/qwen3-vl,2,Qwen/Qwen2.5-VL-7B-Instruct; Qwen/Qwen2.5-VL-3B-Instruct
+qwenlm/qwen3,qwenlm/qwen3,2,Qwen/Qwen3-0.6B; Qwen/Qwen3-32B; Qwen/Qwen3-8B; Qwen/Qwen3-4B-Instruct-2507; Qwen/Qwen3-4B; Qwen/Qwen3-30B-A3B-Instruct-2507; Qwen/Qwen3-14B; Qwen/Qwen3-1.7B
+qwenlm/qwen3-embedding,qwenlm/qwen3-embedding,1,Qwen/Qwen3-Embedding-0.6B
+resemble-ai/chatterbox,resemble-ai/chatterbox,1,ResembleAI/chatterbox
+salesforce/blip,salesforce/blip,1,Salesforce/blip-image-captioning-base; Salesforce/blip-image-captioning-large
+salesforceairesearch/uni2ts,salesforceairesearch/uni2ts,1,Salesforce/moirai-2.0-R-small
+speechbrain/speechbrain,speechbrain/speechbrain,1,speechbrain/spkrec-ecapa-voxceleb
+stability-ai/generative-models,stability-ai/generative-models,1,stabilityai/stable-diffusion-xl-base-1.0; stabilityai/sd-turbo
+stanford-futuredata/colbert,stanford-futuredata/colbert,1,colbert-ir/colbertv2.0
+tech4ai/t4ai-signature-detect-server,tech4ai/t4ai-signature-detect-server,1,tech4humans/yolov8s-signature-detector
+thuml/sundial,thuml/sundial,1,thuml/sundial-base-128m
+timojl/clipseg,timojl/clipseg,1,CIDAS/clipseg-rd64-refined
+ukplab/sentence-transformers,huggingface/sentence-transformers,1,sentence-transformers/all-MiniLM-L6-v2; sentence-transformers/all-mpnet-base-v2; cross-encoder/ms-marco-MiniLM-L6-v2; sentence-transformers/all-MiniLM-L12-v2; sentence-transformers/paraphrase-multilingual-mpnet-base-v2; sentence-transformers/multi-qa-mpnet-base-dot-v1; sentence-transformers/multi-qa-MiniLM-L6-cos-v1; sentence-transformers/all-roberta-large-v1; cross-encoder/ms-marco-MiniLM-L12-v2; cross-encoder/ms-marco-MiniLM-L2-v2
+vitae-transformer/vitpose,vitae-transformer/vitpose,1,usyd-community/vitpose-plus-base
+xuhuizhou/toxic_debias,xuhuizhou/toxic_debias,1,Xuhui/ToxDect-roberta-large
+yuvalkirstain/pickscore,yuvalkirstain/pickscore,1,yuvalkirstain/PickScore_v1
+zhengpeng7/birefnet,zhengpeng7/birefnet,1,ZhengPeng7/BiRefNet
+zhichao-aws/opensearch-sparse-model-tuning-sample,fdugzc/opensearch-sparse-model-tuning-sample,1,opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill

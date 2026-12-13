@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Paired Wilcoxon signed-rank comparisons}
+\scriptsize
+\begin{tabularx}{\linewidth}{Xrrrr}
+\toprule
+Metric & Eligible pairs & W & Raw p & Paired rank-biserial \\
+\midrule
+PRs & 142 & 294.0 & 1.674e-21 & 0.938 \\
+Discussions & 142 & 4088.0 & 0.9242 & -0.010 \\
+Contributors & 145 & 95.5 & 1.131e-23 & 0.980 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize GH minus HF within model associations. Zero differences excluded. Effects are matched-pairs rank-biserial correlations. P-values are unadjusted; shared GH repositories create dependence between some pairs. Cliff's delta for the marginal PR/discussion distributions is retained separately in the result CSV.
+\end{table}

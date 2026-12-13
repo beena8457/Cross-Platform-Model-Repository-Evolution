@@ -1,0 +1,100 @@
+{
+  "audit": "passed",
+  "model_rows": 148,
+  "unique_github_mapping_repositories": 82,
+  "hf_task_status": {
+    "COMPLETE": 142,
+    "FEATURE_DISABLED": 6
+  },
+  "hf_thread_records": 5372,
+  "disabled_hf_repositories": [
+    "Bingsu/adetailer",
+    "Datadog/Toto-Open-Base-1.0",
+    "hexgrad/Kokoro-82M",
+    "pyannote/segmentation",
+    "pyannote/speaker-diarization-3.1",
+    "pyannote/voice-activity-detection"
+  ],
+  "pending_tasks_by_platform": {},
+  "github_task_status": {
+    "COMPLETE": 246
+  },
+  "resolved_github_repositories": 80,
+  "github_alias_groups": {
+    "qwenlm/qwen3-vl": [
+      "qwenlm/qwen2-vl",
+      "qwenlm/qwen2.5-vl"
+    ],
+    "qwenlm/qwen3": [
+      "qwenlm/qwen2.5",
+      "qwenlm/qwen3"
+    ]
+  },
+  "alias_record_comparisons": [
+    {
+      "resolved_repository": "qwenlm/qwen3-vl",
+      "input_paths": [
+        "qwenlm/qwen2-vl",
+        "qwenlm/qwen2.5-vl"
+      ],
+      "kind": "issues",
+      "same_ids_dates_states": true
+    },
+    {
+      "resolved_repository": "qwenlm/qwen3-vl",
+      "input_paths": [
+        "qwenlm/qwen2-vl",
+        "qwenlm/qwen2.5-vl"
+      ],
+      "kind": "pullRequests",
+      "same_ids_dates_states": true
+    },
+    {
+      "resolved_repository": "qwenlm/qwen3-vl",
+      "input_paths": [
+        "qwenlm/qwen2-vl",
+        "qwenlm/qwen2.5-vl"
+      ],
+      "kind": "discussions",
+      "same_ids_dates_states": true
+    },
+    {
+      "resolved_repository": "qwenlm/qwen3",
+      "input_paths": [
+        "qwenlm/qwen2.5",
+        "qwenlm/qwen3"
+      ],
+      "kind": "issues",
+      "same_ids_dates_states": true
+    },
+    {
+      "resolved_repository": "qwenlm/qwen3",
+      "input_paths": [
+        "qwenlm/qwen2.5",
+        "qwenlm/qwen3"
+      ],
+      "kind": "pullRequests",
+      "same_ids_dates_states": true
+    },
+    {
+      "resolved_repository": "qwenlm/qwen3",
+      "input_paths": [
+        "qwenlm/qwen2.5",
+        "qwenlm/qwen3"
+      ],
+      "kind": "discussions",
+      "same_ids_dates_states": true
+    }
+  ],
+  "prior_inventory_input_paths": 77,
+  "prior_inventory_resolved_repositories": 76,
+  "collected_canonical_repositories_absent_from_prior_inventory": [
+    "black-forest-labs/flux",
+    "lucadiliello/bleurt-pytorch",
+    "qwenlm/qwen3-embedding",
+    "salesforceairesearch/uni2ts"
+  ],
+  "prior_inventory_repositories_absent_from_collection": [],
+  "verified_UTC": "2026-11-02T10:14:50.256613+00:00",
+  "notes": "Cutoff counts independently checked against saved thread records for all COMPLETE tasks. Repository identity counts distinguish input URL paths from resolved names. No collection rerun or cohort exclusions were performed."
+}

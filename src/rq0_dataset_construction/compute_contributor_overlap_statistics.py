@@ -1,6 +1,9 @@
+"""Compute contributor counts and cross-platform overlap for the selected models."""
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
 import sys
-sys.path.append(str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0,str(ROOT / "src"))
 from runtime_config import load_runtime_config, cfg_value, ensure_parent, ensure_parents
 _RUNTIME_CONFIG = load_runtime_config()
 import pandas as pd
@@ -8,19 +11,15 @@ import numpy as np
 import re
 
 
-HF_PLATFORM_CSV = cfg_value(_RUNTIME_CONFIG, "hf_platform_csv", "data/rq0_dataset_construction/hf_contributors_deduplicated.csv")
-GH_PLATFORM_CSV = cfg_value(_RUNTIME_CONFIG, "github_platform_csv", "data/rq0_dataset_construction/github_contributors_deduplicated.csv")
+HF_PLATFORM_CSV = cfg_value(_RUNTIME_CONFIG, "hf_platform_csv", ROOT / "data/rq0_dataset_construction/hf_contributors_deduplicated.csv")
+GH_PLATFORM_CSV = cfg_value(_RUNTIME_CONFIG, "github_platform_csv", ROOT / "data/rq0_dataset_construction/github_contributors_deduplicated.csv")
 
-HEURISTIC_CSV   = cfg_value(_RUNTIME_CONFIG, "heuristic_csv", "data/rq0_dataset_construction/hf_github_contributor_matches.csv")
-AUGMENTED_CSV   = cfg_value(_RUNTIME_CONFIG, "augmented_csv", "data/rq0_dataset_construction/hf_user_github_profile_links.csv")
+HEURISTIC_CSV   = cfg_value(_RUNTIME_CONFIG, "heuristic_csv", ROOT / "data/rq0_dataset_construction/hf_github_contributor_matches.csv")
+AUGMENTED_CSV   = cfg_value(_RUNTIME_CONFIG, "augmented_csv", ROOT / "data/rq0_dataset_construction/hf_user_github_profile_links.csv")
 
 
-OUT_PER_MODEL       = cfg_value(_RUNTIME_CONFIG, "per_model_csv", "results/rq0_dataset_construction/contributor_overlap_per_model_metrics.csv")
-OUT_TABLE4          = cfg_value(_RUNTIME_CONFIG, "stats_csv", "results/rq0_dataset_construction/contributor_overlap_descriptive_stats.csv")
-# OUT_DEBUG_HF_ALIAS  = cfg_value(_RUNTIME_CONFIG, "debug_hf_alias_csv", "results/rq0_dataset_construction/debug_hf_alias_map.csv")
-# OUT_DEBUG_MATCHES   = cfg_value(_RUNTIME_CONFIG, "debug_matches_csv", "results/rq0_dataset_construction/debug_match_union_mapped.csv")
-# OUT_DEBUG_GH_ALIAS  = cfg_value(_RUNTIME_CONFIG, "debug_github_alias_csv", "results/rq0_dataset_construction/debug_github_alias_map.csv")
-# OUT_DEBUG_PAIRS     = cfg_value(_RUNTIME_CONFIG, "debug_pairs_csv", "results/rq0_dataset_construction/debug_matched_pairs.csv")
+OUT_PER_MODEL       = cfg_value(_RUNTIME_CONFIG, "per_model_csv", ROOT / "results/rq0_dataset_construction/contributor_overlap_per_model_metrics.csv")
+OUT_TABLE4          = cfg_value(_RUNTIME_CONFIG, "stats_csv", ROOT / "results/rq0_dataset_construction/contributor_overlap_descriptive_stats.csv")
 
 
 GH_NOREPLY_RE = re.compile(r"^(?:\d+\+)?(?P<u>[^@]+)@users\.noreply\.github\.com$", re.I)
@@ -69,8 +68,27 @@ def pick_col(df, candidates):
             return c
     return None
 
-hf = pd.read_csv(HF_PLATFORM_CSV)
-gh = pd.read_csv(GH_PLATFORM_CSV)
+SELECTED_MODELS_CSV = cfg_value(_RUNTIME_CONFIG, "selected_models_csv",
+    ROOT / "data/rq0_dataset_construction/selected_models_dataset.csv")
+selected_frame = pd.read_csv(SELECTED_MODELS_CSV, dtype=str, keep_default_na=False)
+if "model_id" not in selected_frame or selected_frame["model_id"].nunique() != 148 or len(selected_frame) != 148:
+    raise ValueError("Allowlist must contain exactly 148 distinct model IDs.")
+selected_ids = set(selected_frame["model_id"])
+input_audit = []
+
+def read_selected(path):
+    frame = pd.read_csv(path)
+    frame.columns = [c.strip() for c in frame.columns]
+    if "model_id" not in frame:
+        raise ValueError(f"Missing model_id column: {path}")
+    filtered = frame.loc[frame["model_id"].isin(selected_ids)].copy()
+    input_audit.append(dict(file=str(path), original_rows=len(frame), selected_rows=len(filtered),
+        excluded_rows=len(frame)-len(filtered), selected_models=filtered["model_id"].nunique()))
+    return filtered
+
+ensure_parents(OUT_PER_MODEL, OUT_TABLE4)
+hf = read_selected(HF_PLATFORM_CSV)
+gh = read_selected(GH_PLATFORM_CSV)
 
 hf.columns = [c.strip() for c in hf.columns]
 gh.columns = [c.strip() for c in gh.columns]
@@ -174,8 +192,8 @@ gh_platform_alias = pd.DataFrame(
 
 
 # 3) BUILD METHOD UNION MATCHES (heuristic ∪ augmented)
-heu = pd.read_csv(HEURISTIC_CSV)
-aug = pd.read_csv(AUGMENTED_CSV)
+heu = read_selected(HEURISTIC_CSV)
+aug = read_selected(AUGMENTED_CSV)
 
 heu.columns = [c.strip() for c in heu.columns]
 aug.columns = [c.strip() for c in aug.columns]
@@ -346,10 +364,6 @@ table4.to_csv(OUT_TABLE4, index=False, encoding="utf-8")
 print(" Done.")
 print("Per-model:", OUT_PER_MODEL)
 print("Table 4:", OUT_TABLE4)
-# print("Debug HF alias map:", OUT_DEBUG_HF_ALIAS)
-# print("Debug GH alias map:", OUT_DEBUG_GH_ALIAS)
-# print("Debug mapped matches:", OUT_DEBUG_MATCHES)
-# print("Debug matched pairs:", OUT_DEBUG_PAIRS)
 
 print("\nValidation:")
 print("Any overlap_ratio > 1:", (per_model["overlap_ratio"] > 1).any())
@@ -372,21 +386,23 @@ print("\nRows where I_HF != I_GH:", len(mismatch))
 if not mismatch.empty:
     print(mismatch[["model_id", "HF", "GH", "I_HF", "I_GH", "I"]].head(20).to_string(index=False))
 
-import pandas as pd
-
-df = pd.read_csv(OUT_PER_MODEL)
-
-df["U"] = df["HF"] + df["GH"] - df["I"]
-df["overlap_ratio"] = df["I"] / df["U"]
-df["hf_coverage"] = df["I"] / df["HF"]
-df["gh_coverage"] = df["I"] / df["GH"]
-
-# Load per-model contributor counts
-df = pd.read_csv(OUT_PER_MODEL)
-
-# Replace 0 with epsilon to allow log scale
-eps = 1e-6
-hf_vals = df["HF"].replace(0, 1)
-gh_vals = df["GH"].replace(0, 1)
-
-
+# Record cohort coverage and summarize models with contributors on both platforms.
+audit_dir = Path(OUT_PER_MODEL).parent
+pd.DataFrame(input_audit).to_csv(audit_dir / "contributor_input_filter_audit.csv", index=False)
+pair_eligible = per_model.loc[(per_model["HF"] > 0) & (per_model["GH"] > 0)].copy()
+both_stats = []
+for label, field in [("Overlap Ratio (I / U)", "overlap_ratio"),
+                     ("HF Coverage (I_HF / HF)", "hf_coverage"),
+                     ("GH Coverage (I_GH / GH)", "gh_coverage")]:
+    both_stats.append({"Metric": label, "n": len(pair_eligible), **desc_stats(pair_eligible[field])})
+pd.DataFrame(both_stats).to_csv(audit_dir / "contributor_overlap_both_platforms_descriptive_stats.csv", index=False)
+coverage = pd.DataFrame({"model_id": sorted(selected_ids)}).merge(per_model[["model_id", "HF", "GH"]], on="model_id", how="left")
+coverage["hf_records_available"] = coverage["HF"].fillna(0).gt(0)
+coverage["gh_records_available"] = coverage["GH"].fillna(0).gt(0)
+coverage["eligible_for_overlap"] = coverage["hf_records_available"] & coverage["gh_records_available"]
+coverage.to_csv(audit_dir / "contributor_model_coverage_148.csv", index=False)
+assert set(per_model["model_id"]) <= selected_ids
+if any(per_model[c].dropna().gt(1).any() or per_model[c].dropna().lt(0).any() for c in ["overlap_ratio", "hf_coverage", "gh_coverage"]):
+    raise ValueError("Contributor ratios outside [0,1]; inspect the identity mappings.")
+print("Selected cohort:", len(selected_ids), "Both-platform records:", len(pair_eligible))
+print("Ratios are fractions, not percentages. The paired-only summary is separate from the all-model summary.")

@@ -1,0 +1,8 @@
+# Optional fresh collection; this changes the observed snapshot.
+input_csv: data/rq0_dataset_construction/selected_models_dataset.csv
+output_csv: results/rq0_dataset_construction/model_counts_148.csv
+historical_output_csv: results/rq0_dataset_construction/model_issue_pr_discussion_counts_refined.csv
+detail_output_csv: results/rq0_dataset_construction/community_count_collection_details.csv
+cutoff_date: '2025-11-12'
+# Saved mapping paths; these differ from the RQ1 inventory's 77 repositories.
+expected_github_repositories: 82

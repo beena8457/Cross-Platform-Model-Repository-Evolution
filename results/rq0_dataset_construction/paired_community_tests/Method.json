@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\beena\\Documents\\Codex\\2026-10-26\\referenced-chatgpt-conversation-this-is-an\\repository_update\\results\\rq0_dataset_construction\\model_issue_pr_discussion_counts_refined.csv",
+  "scipy_version": "1.18.1",
+  "wilcoxon": "Two-sided, zero_method=wilcox, normal approximation with tied-rank variance correction, no continuity correction.",
+  "p_values": "Raw, unadjusted. PR and discussion tests reported separately.",
+  "cliffs_delta": "All cross-group comparisons of GH and HF counts in the same eligible association sample; positive favors GH. This measure does not use the within-association pairing.",
+  "paired_effect": "Matched-pairs rank-biserial correlation also provided as the effect size directly aligned with signed ranks.",
+  "limitations": [
+    "Shared GH repositories repeat across model associations, violating independence between pairs.",
+    "Signed-rank inference assumes a symmetric distribution of within-pair differences under its null.",
+    "Discussion counts compare channel activity, not topic equivalence or engagement quality.",
+    "Six unavailable HF records are excluded, not converted to zeros. Recorded GH zeros are retained; feature-enabled-only restriction was not applied."
+  ]
+}

@@ -1,0 +1,6 @@
+﻿metric,unit,n,min,q1,median,q3,max,mean
+gh_issues_created,distinct GH path,82,0.0,35.25,145.5,456.25,4253.0,463.5
+gh_prs_created,distinct GH path,82,0.0,8.0,55.0,134.25,11411.0,324.5
+gh_discussions_created,distinct GH path,82,0.0,0.0,0.0,1.75,2121.0,78.01219512195122
+hf_discussions_without_prs_created,HF model repository,142,0.0,2.0,7.0,19.0,213.0,17.866197183098592
+hf_prs_created,HF model repository,142,0.0,3.0,6.0,12.0,338.0,13.211267605633802

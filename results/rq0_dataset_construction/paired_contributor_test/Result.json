@@ -1,0 +1,17 @@
+{
+  "eligible_pairs": 145,
+  "excluded_models": 3,
+  "GH_higher": 130,
+  "HF_higher": 9,
+  "ties": 6,
+  "nonzero_pairs": 139,
+  "median_GH": 30.0,
+  "median_HF": 3.0,
+  "median_paired_difference_GH_minus_HF": 23.0,
+  "Wilcoxon_W": 95.5,
+  "raw_p": 1.1314614539088499e-23,
+  "positive_rank_sum": 9634.5,
+  "negative_rank_sum": 95.5,
+  "matched_pairs_rank_biserial_GH_minus_HF": 0.9803699897225077,
+  "distinct_GH_paths_in_eligible_pairs": 80
+}

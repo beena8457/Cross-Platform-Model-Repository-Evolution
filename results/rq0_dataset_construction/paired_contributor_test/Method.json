@@ -1,0 +1,10 @@
+{
+  "scipy_version": "1.18.1",
+  "comparison": "One HF repository paired with its linked GH repository for every eligible model association. Shared GH paths repeat; no median aggregation across linked HF models.",
+  "test": "Two-sided Wilcoxon signed-rank; zero differences excluded; average ranks for ties; normal approximation with tie-corrected variance; no continuity correction.",
+  "effect_size": "Matched-pairs rank-biserial correlation = (positive rank sum - negative rank sum) / total rank sum. Positive favors GitHub.",
+  "p_value": "Raw and unadjusted. This is not the earlier Mann-Whitney or sign-test p-value.",
+  "limitation": "Pairs sharing a GH repository are dependent. Neither pairing nor the rank-biserial effect removes that dependence. Signed-rank inference also relies on the distribution of pair differences being symmetric under its null.",
+  "table_note": "The existing descriptive table may retain one row per distinct GH repository; its units differ from those of this model-association paired test.",
+  "independent_rank_variance_check_passed": true
+}

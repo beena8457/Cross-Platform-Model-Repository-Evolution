@@ -1,2 +1,0 @@
-input_csv: data/rq0_dataset_construction/model_issue_discussion_stats.csv
-output_csv: data/rq0_dataset_construction/model_issue_pr_discussion_counts.csv

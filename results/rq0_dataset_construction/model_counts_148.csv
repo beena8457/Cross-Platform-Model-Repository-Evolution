@@ -1,0 +1,149 @@
+﻿model_id,github_repository,original_github_url,mentioned_in_HF_original,gh_issues_all_observed,gh_issues_collection_status,gh_prs_all_observed,gh_prs_collection_status,gh_discussions_all_observed,gh_discussions_collection_status,hf_threads_including_prs_all_observed,hf_threads_including_prs_collection_status,hf_discussions_without_prs_all_observed,hf_discussions_without_prs_collection_status,hf_prs_all_observed,hf_prs_collection_status
+sentence-transformers/all-MiniLM-L6-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,167,COMPLETE,109,COMPLETE,58,COMPLETE
+google-bert/bert-base-uncased,google-research/bert,https://github.com/google-research/bert,yes,1145,COMPLETE,211,COMPLETE,0,COMPLETE,109,COMPLETE,62,COMPLETE,47,COMPLETE
+tech4humans/yolov8s-signature-detector,tech4ai/t4ai-signature-detect-server,https://github.com/tech4ai/t4ai-signature-detect-server,yes,1,COMPLETE,10,COMPLETE,0,COMPLETE,3,COMPLETE,2,COMPLETE,1,COMPLETE
+pyannote/segmentation-3.0,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes,1073,COMPLETE,689,COMPLETE,262,COMPLETE,13,COMPLETE,8,COMPLETE,5,COMPLETE
+pyannote/wespeaker-voxceleb-resnet34-LM,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,no ,1073,COMPLETE,689,COMPLETE,262,COMPLETE,2,COMPLETE,2,COMPLETE,0,COMPLETE
+pyannote/speaker-diarization-3.1,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes,1073,COMPLETE,689,COMPLETE,262,COMPLETE,,FEATURE_DISABLED,,FEATURE_DISABLED,,FEATURE_DISABLED
+sentence-transformers/all-mpnet-base-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,52,COMPLETE,35,COMPLETE,17,COMPLETE
+Bingsu/adetailer,bing-su/adetailer,https://github.com/Bing-su/adetailer,no,612,COMPLETE,78,COMPLETE,157,COMPLETE,,FEATURE_DISABLED,,FEATURE_DISABLED,,FEATURE_DISABLED
+openai/clip-vit-base-patch32,openai/clip,https://github.com/openai/CLIP,yes,446,COMPLETE,86,COMPLETE,0,COMPLETE,75,COMPLETE,18,COMPLETE,57,COMPLETE
+openai-community/gpt2,openai/gpt-2,https://github.com/openai/gpt-2,yes,280,COMPLETE,97,COMPLETE,0,COMPLETE,185,COMPLETE,84,COMPLETE,101,COMPLETE
+FacebookAI/roberta-large,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,11,COMPLETE,8,COMPLETE,3,COMPLETE
+FacebookAI/roberta-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,17,COMPLETE,10,COMPLETE,7,COMPLETE
+facebook/opt-125m,facebookresearch/metaseq,https://github.com/facebookresearch/metaseq,yes,294,COMPLETE,455,COMPLETE,0,COMPLETE,56,COMPLETE,11,COMPLETE,45,COMPLETE
+prajjwal1/bert-tiny,prajjwal1/generalize_lm_nli,https://github.com/prajjwal1/generalize_lm_nli,yes ,6,COMPLETE,32,COMPLETE,0,COMPLETE,14,COMPLETE,4,COMPLETE,10,COMPLETE
+omni-research/Tarsier2-Recap-7b,bytedance/tarsier,https://github.com/bytedance/tarsier,yes,42,COMPLETE,5,COMPLETE,0,COMPLETE,1,COMPLETE,1,COMPLETE,0,COMPLETE
+openai/clip-vit-large-patch14,openai/clip,https://github.com/openai/CLIP,yes,446,COMPLETE,86,COMPLETE,0,COMPLETE,45,COMPLETE,26,COMPLETE,19,COMPLETE
+facebook/contriever,facebookresearch/contriever,https://github.com/facebookresearch/contriever,yes,17,COMPLETE,3,COMPLETE,0,COMPLETE,2,COMPLETE,0,COMPLETE,2,COMPLETE
+google/vit-base-patch16-224-in21k,google-research/vision_transformer, https://github.com/google-research/vision_transformer,yes,215,COMPLETE,115,COMPLETE,0,COMPLETE,17,COMPLETE,14,COMPLETE,3,COMPLETE
+FacebookAI/xlm-roberta-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,29,COMPLETE,14,COMPLETE,15,COMPLETE
+pyannote/segmentation,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes,1073,COMPLETE,689,COMPLETE,262,COMPLETE,,FEATURE_DISABLED,,FEATURE_DISABLED,,FEATURE_DISABLED
+facebook/bart-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq/tree/main/examples/bart,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,8,COMPLETE,4,COMPLETE,4,COMPLETE
+BAAI/bge-base-en-v1.5,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes,1332,COMPLETE,286,COMPLETE,0,COMPLETE,17,COMPLETE,7,COMPLETE,10,COMPLETE
+openai/gpt-oss-20b,openai/gpt-oss,https://github.com/openai/gpt-oss,yes,32,COMPLETE,302,COMPLETE,0,COMPLETE,268,COMPLETE,152,COMPLETE,116,COMPLETE
+Qwen/Qwen2.5-3B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,19,COMPLETE,12,COMPLETE,7,COMPLETE
+Qwen/Qwen2.5-7B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes ,1242,COMPLETE,135,COMPLETE,364,COMPLETE,62,COMPLETE,43,COMPLETE,19,COMPLETE
+amazon/chronos-t5-small,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes,135,COMPLETE,218,COMPLETE,185,COMPLETE,8,COMPLETE,3,COMPLETE,5,COMPLETE
+colbert-ir/colbertv2.0,stanford-futuredata/colbert,https://github.com/stanford-futuredata/ColBERT,yes,290,COMPLETE,103,COMPLETE,18,COMPLETE,14,COMPLETE,9,COMPLETE,5,COMPLETE
+pyannote/voice-activity-detection,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes,1073,COMPLETE,689,COMPLETE,262,COMPLETE,,FEATURE_DISABLED,,FEATURE_DISABLED,,FEATURE_DISABLED
+Qwen/Qwen3-0.6B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,42,COMPLETE,27,COMPLETE,15,COMPLETE
+Datadog/Toto-Open-Base-1.0,datadog/toto,https://github.com/DataDog/toto,yes,23,COMPLETE,167,COMPLETE,0,COMPLETE,,FEATURE_DISABLED,,FEATURE_DISABLED,,FEATURE_DISABLED
+BAAI/bge-m3,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes,1332,COMPLETE,286,COMPLETE,0,COMPLETE,147,COMPLETE,106,COMPLETE,41,COMPLETE
+thuml/sundial-base-128m,thuml/sundial,https://github.com/thuml/Sundial,yes,18,COMPLETE,0,COMPLETE,0,COMPLETE,10,COMPLETE,9,COMPLETE,1,COMPLETE
+autogluon/chronos-bolt-base,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes,135,COMPLETE,218,COMPLETE,185,COMPLETE,2,COMPLETE,1,COMPLETE,1,COMPLETE
+coqui/XTTS-v2,coqui-ai/tts,https://github.com/coqui-ai/TTS,yes,1242,COMPLETE,797,COMPLETE,1798,COMPLETE,150,COMPLETE,106,COMPLETE,44,COMPLETE
+Qwen/Qwen2.5-1.5B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes ,1242,COMPLETE,135,COMPLETE,364,COMPLETE,32,COMPLETE,18,COMPLETE,14,COMPLETE
+Salesforce/moirai-2.0-R-small,salesforceairesearch/uni2ts, https://github.com/SalesforceAIResearch/uni2ts,yes,122,COMPLETE,67,COMPLETE,69,COMPLETE,3,COMPLETE,3,COMPLETE,0,COMPLETE
+BAAI/bge-small-en-v1.5,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes,1332,COMPLETE,286,COMPLETE,0,COMPLETE,32,COMPLETE,20,COMPLETE,12,COMPLETE
+google-t5/t5-small,google-research/text-to-text-transfer-transformer,https://github.com/google-research/text-to-text-transfer-transformer,yes,406,COMPLETE,604,COMPLETE,85,COMPLETE,37,COMPLETE,12,COMPLETE,25,COMPLETE
+google-bert/bert-base-multilingual-cased,google-research/bert,https://github.com/google-research/bert,yes,1145,COMPLETE,211,COMPLETE,0,COMPLETE,16,COMPLETE,8,COMPLETE,8,COMPLETE
+openai/whisper-large-v3,openai/whisper,https://github.com/openai/whisper,yes,0,COMPLETE,450,COMPLETE,2204,COMPLETE,242,COMPLETE,166,COMPLETE,76,COMPLETE
+Qwen/Qwen2.5-VL-7B-Instruct,qwenlm/qwen2.5-vl,https://github.com/QwenLM/Qwen2.5-VL,yes ,1828,COMPLETE,159,COMPLETE,0,COMPLETE,75,COMPLETE,57,COMPLETE,18,COMPLETE
+Qwen/Qwen2-VL-2B-Instruct,qwenlm/qwen2-vl,https://github.com/QwenLM/Qwen2-VL,yes ,1828,COMPLETE,159,COMPLETE,0,COMPLETE,32,COMPLETE,23,COMPLETE,9,COMPLETE
+autogluon/chronos-bolt-small,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes,135,COMPLETE,218,COMPLETE,185,COMPLETE,1,COMPLETE,1,COMPLETE,0,COMPLETE
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,huggingface/trl,https://github.com/huggingface/trl,yes,2819,COMPLETE,5075,COMPLETE,70,COMPLETE,9,COMPLETE,3,COMPLETE,6,COMPLETE
+hustvl/vitmatte-small-composition-1k,hustvl/vitmatte,https://github.com/hustvl/ViTMatte,yes,45,COMPLETE,4,COMPLETE,0,COMPLETE,2,COMPLETE,0,COMPLETE,2,COMPLETE
+Qwen/Qwen2.5-VL-3B-Instruct,qwenlm/qwen2.5-vl,https://github.com/QwenLM/Qwen2.5-VL,yes,1828,COMPLETE,159,COMPLETE,0,COMPLETE,53,COMPLETE,34,COMPLETE,19,COMPLETE
+cross-encoder/ms-marco-MiniLM-L6-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,yes,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,22,COMPLETE,12,COMPLETE,10,COMPLETE
+cardiffnlp/twitter-roberta-base-sentiment-latest,cardiffnlp/timelms,https://github.com/cardiffnlp/timelms,yes,1,COMPLETE,0,COMPLETE,0,COMPLETE,45,COMPLETE,24,COMPLETE,21,COMPLETE
+FacebookAI/xlm-roberta-large,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,22,COMPLETE,10,COMPLETE,12,COMPLETE
+facebook/bart-large-mnli,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,48,COMPLETE,34,COMPLETE,14,COMPLETE
+openai/gpt-oss-120b,openai/gpt-oss, https://github.com/openai/gpt-oss,yes,32,COMPLETE,302,COMPLETE,0,COMPLETE,220,COMPLETE,139,COMPLETE,81,COMPLETE
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,jonatasgrosman/wav2vec2-sprint,https://github.com/jonatasgrosman/wav2vec2-sprint,yes,14,COMPLETE,0,COMPLETE,0,COMPLETE,7,COMPLETE,3,COMPLETE,4,COMPLETE
+openai/whisper-large-v3-turbo,openai/whisper, https://github.com/openai/whisper,yes,0,COMPLETE,450,COMPLETE,2204,COMPLETE,92,COMPLETE,67,COMPLETE,25,COMPLETE
+Intel/zoedepth-nyu-kitti,isl-org/zoedepth,https://github.com/isl-org/ZoeDepth,yes,121,COMPLETE,11,COMPLETE,6,COMPLETE,3,COMPLETE,2,COMPLETE,1,COMPLETE
+hexgrad/Kokoro-82M,hexgrad/kokoro,https://github.com/hexgrad/kokoro,yes (finetuned),241,COMPLETE,131,COMPLETE,0,COMPLETE,,FEATURE_DISABLED,,FEATURE_DISABLED,,FEATURE_DISABLED
+BAAI/bge-large-en-v1.5,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes,1332,COMPLETE,286,COMPLETE,0,COMPLETE,40,COMPLETE,23,COMPLETE,17,COMPLETE
+sentence-transformers/all-MiniLM-L12-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,24,COMPLETE,9,COMPLETE,15,COMPLETE
+Qwen/Qwen3-Embedding-0.6B,qwenlm/qwen3-embedding,https://github.com/QwenLM/Qwen3-Embedding,yes (finetuned),183,COMPLETE,10,COMPLETE,0,COMPLETE,63,COMPLETE,37,COMPLETE,26,COMPLETE
+answerdotai/answerai-colbert-small-v1,answerdotai/rerankers,https://github.com/AnswerDotAI/rerankers,yes,35,COMPLETE,53,COMPLETE,0,COMPLETE,17,COMPLETE,9,COMPLETE,8,COMPLETE
+MahmoudAshraf/mms-300m-1130-forced-aligner,mahmoudashraf97/ctc-forced-aligner,https://github.com/MahmoudAshraf97/ctc-forced-aligner,yes,69,COMPLETE,25,COMPLETE,6,COMPLETE,4,COMPLETE,2,COMPLETE,2,COMPLETE
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,18,COMPLETE,11,COMPLETE,7,COMPLETE
+emilyalsentzer/Bio_ClinicalBERT,emilyalsentzer/clinicalbert,https://github.com/EmilyAlsentzer/clinicalBERT,yes,46,COMPLETE,2,COMPLETE,0,COMPLETE,23,COMPLETE,12,COMPLETE,11,COMPLETE
+facebook/bart-large-cnn,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,101,COMPLETE,47,COMPLETE,54,COMPLETE
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,jonatasgrosman/wav2vec2-sprint,https://github.com/jonatasgrosman/wav2vec2-sprint,yes,14,COMPLETE,0,COMPLETE,0,COMPLETE,7,COMPLETE,3,COMPLETE,4,COMPLETE
+stable-diffusion-v1-5/stable-diffusion-v1-5,compvis/stable-diffusion,https://github.com/CompVis/stable-diffusion,yes,744,COMPLETE,166,COMPLETE,0,COMPLETE,44,COMPLETE,11,COMPLETE,33,COMPLETE
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,deepseek-ai/deepseek-v3,https://github.com/deepseek-ai/DeepSeek-V3,yes,1211,COMPLETE,218,COMPLETE,0,COMPLETE,52,COMPLETE,37,COMPLETE,15,COMPLETE
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,deepseek-ai/deepseek-v3,https://github.com/deepseek-ai/DeepSeek-V3,yes,1211,COMPLETE,218,COMPLETE,0,COMPLETE,39,COMPLETE,27,COMPLETE,12,COMPLETE
+google/siglip-so400m-patch14-384,google-research/big_vision,https://github.com/google-research/big_vision,yes,94,COMPLETE,79,COMPLETE,19,COMPLETE,11,COMPLETE,8,COMPLETE,3,COMPLETE
+patrickjohncyh/fashion-clip,patrickjohncyh/fashion-clip,https://github.com/patrickjohncyh/fashion-clip,no ,37,COMPLETE,8,COMPLETE,0,COMPLETE,22,COMPLETE,13,COMPLETE,9,COMPLETE
+google-bert/bert-base-chinese,google-research/bert,https://github.com/google-research/bert,yes,1145,COMPLETE,211,COMPLETE,0,COMPLETE,44,COMPLETE,25,COMPLETE,19,COMPLETE
+dandelin/vilt-b32-mlm,dandelin/vilt,https://github.com/dandelin/ViLT,yes,94,COMPLETE,3,COMPLETE,0,COMPLETE,5,COMPLETE,0,COMPLETE,5,COMPLETE
+openai/clip-vit-base-patch16,openai/clip,https://github.com/openai/CLIP,yes,446,COMPLETE,86,COMPLETE,0,COMPLETE,19,COMPLETE,5,COMPLETE,14,COMPLETE
+usyd-community/vitpose-plus-base,vitae-transformer/vitpose,https://github.com/ViTAE-Transformer/ViTPose,yes,154,COMPLETE,13,COMPLETE,0,COMPLETE,1,COMPLETE,1,COMPLETE,0,COMPLETE
+google/vit-base-patch16-224,google-research/vision_transformer,https://github.com/google-research/vision_transformer,yes,215,COMPLETE,115,COMPLETE,0,COMPLETE,26,COMPLETE,16,COMPLETE,10,COMPLETE
+microsoft/TRELLIS-image-large,microsoft/trellis,https://github.com/Microsoft/TRELLIS,yes,334,COMPLETE,35,COMPLETE,0,COMPLETE,25,COMPLETE,13,COMPLETE,12,COMPLETE
+lpiccinelli/unidepth-v2-vitl14,lpiccinelli-eth/unidepth,https://github.com/lpiccinelli-eth/UniDepth,yes,132,COMPLETE,18,COMPLETE,0,COMPLETE,9,COMPLETE,4,COMPLETE,5,COMPLETE
+openai/whisper-small,openai/whisper,https://github.com/openai/whisper,yes,0,COMPLETE,450,COMPLETE,2204,COMPLETE,54,COMPLETE,20,COMPLETE,34,COMPLETE
+BAAI/bge-reranker-v2-m3,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes,1332,COMPLETE,286,COMPLETE,0,COMPLETE,63,COMPLETE,46,COMPLETE,17,COMPLETE
+Qwen/Qwen3-32B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,49,COMPLETE,42,COMPLETE,7,COMPLETE
+facebook/wav2vec2-base-960h,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,18,COMPLETE,7,COMPLETE,11,COMPLETE
+CIDAS/clipseg-rd64-refined,timojl/clipseg,https://github.com/timojl/clipseg,yes,57,COMPLETE,4,COMPLETE,0,COMPLETE,7,COMPLETE,4,COMPLETE,3,COMPLETE
+MahmoodLab/TITAN,mahmoodlab/titan, https://github.com/mahmoodlab/TITAN,yes,45,COMPLETE,1,COMPLETE,0,COMPLETE,17,COMPLETE,13,COMPLETE,4,COMPLETE
+facebook/dinov2-base,facebookresearch/dinov2,https://github.com/facebookresearch/dinov2,yes,473,COMPLETE,124,COMPLETE,0,COMPLETE,14,COMPLETE,9,COMPLETE,5,COMPLETE
+stabilityai/stable-diffusion-xl-base-1.0,stability-ai/generative-models,https://github.com/Stability-AI/generative-models,yes,355,COMPLETE,128,COMPLETE,0,COMPLETE,257,COMPLETE,148,COMPLETE,109,COMPLETE
+microsoft/table-transformer-detection,microsoft/table-transformer,https://github.com/microsoft/table-transformer,yes,151,COMPLETE,44,COMPLETE,12,COMPLETE,20,COMPLETE,13,COMPLETE,7,COMPLETE
+amazon/chronos-bolt-small,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes,135,COMPLETE,218,COMPLETE,185,COMPLETE,1,COMPLETE,0,COMPLETE,1,COMPLETE
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,jzhang38/tinyllama, https://github.com/jzhang38/TinyLlama,yes,165,COMPLETE,43,COMPLETE,0,COMPLETE,68,COMPLETE,46,COMPLETE,22,COMPLETE
+bigscience/bloomz-560m,bigscience-workshop/xmtf,https://github.com/bigscience-workshop/xmtf,yes,23,COMPLETE,2,COMPLETE,0,COMPLETE,15,COMPLETE,5,COMPLETE,10,COMPLETE
+facebook/wav2vec2-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes,4261,COMPLETE,1377,COMPLETE,0,COMPLETE,12,COMPLETE,2,COMPLETE,10,COMPLETE
+Qwen/Qwen3-8B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,42,COMPLETE,25,COMPLETE,17,COMPLETE
+microsoft/deberta-v3-base,microsoft/deberta,https://github.com/microsoft/DeBERTa,yes,131,COMPLETE,32,COMPLETE,0,COMPLETE,19,COMPLETE,12,COMPLETE,7,COMPLETE
+Salesforce/blip-image-captioning-base,salesforce/blip,https://github.com/salesforce/BLIP,yes,211,COMPLETE,24,COMPLETE,0,COMPLETE,62,COMPLETE,30,COMPLETE,32,COMPLETE
+timm/ViT-B-16-SigLIP-i18n-256,google-research/big_vision,https://github.com/google-research/big_vision,yes,94,COMPLETE,79,COMPLETE,19,COMPLETE,1,COMPLETE,1,COMPLETE,0,COMPLETE
+Qwen/Qwen2.5-7B,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,18,COMPLETE,7,COMPLETE,11,COMPLETE
+black-forest-labs/FLUX.1-dev,black-forest-labs/flux, https://github.com/black-forest-labs/flux,yes,266,COMPLETE,68,COMPLETE,0,COMPLETE,617,COMPLETE,230,COMPLETE,387,COMPLETE
+facebook/encodec_24khz,facebookresearch/encodec,https://github.com/facebookresearch/encodec,yes,76,COMPLETE,23,COMPLETE,0,COMPLETE,4,COMPLETE,2,COMPLETE,2,COMPLETE
+amazon/chronos-t5-base,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes,135,COMPLETE,218,COMPLETE,185,COMPLETE,6,COMPLETE,0,COMPLETE,6,COMPLETE
+google-bert/bert-base-multilingual-uncased,google-research/bert,https://github.com/google-research/bert,yes,1145,COMPLETE,211,COMPLETE,0,COMPLETE,9,COMPLETE,4,COMPLETE,5,COMPLETE
+google/flan-t5-large,google-research/t5x,https://github.com/google-research/t5x,yes,144,COMPLETE,1447,COMPLETE,17,COMPLETE,33,COMPLETE,24,COMPLETE,9,COMPLETE
+sentence-transformers/multi-qa-mpnet-base-dot-v1,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,10,COMPLETE,5,COMPLETE,5,COMPLETE
+speechbrain/spkrec-ecapa-voxceleb,speechbrain/speechbrain,https://github.com/speechbrain/speechbrain,yes,1193,COMPLETE,1507,COMPLETE,349,COMPLETE,26,COMPLETE,22,COMPLETE,4,COMPLETE
+google-t5/t5-3b,google-research/text-to-text-transfer-transformer,https://github.com/google-research/text-to-text-transfer-transformer,yes,406,COMPLETE,604,COMPLETE,85,COMPLETE,9,COMPLETE,3,COMPLETE,6,COMPLETE
+Qwen/Qwen3-4B-Instruct-2507,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,32,COMPLETE,20,COMPLETE,12,COMPLETE
+apple/mobilevit-small,apple/ml-cvnets,https://github.com/apple/ml-cvnets,yes,0,COMPLETE,0,COMPLETE,0,COMPLETE,7,COMPLETE,0,COMPLETE,7,COMPLETE
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cambridgeltl/sapbert,https://github.com/cambridgeltl/sapbert,yes,13,COMPLETE,1,COMPLETE,0,COMPLETE,3,COMPLETE,2,COMPLETE,1,COMPLETE
+google-t5/t5-base,google-research/text-to-text-transfer-transformer,https://github.com/google-research/text-to-text-transfer-transformer,yes,406,COMPLETE,604,COMPLETE,85,COMPLETE,36,COMPLETE,12,COMPLETE,24,COMPLETE
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,zhichao-aws/opensearch-sparse-model-tuning-sample,https://github.com/zhichao-aws/opensearch-sparse-model-tuning-sample,yes,4,COMPLETE,9,COMPLETE,0,COMPLETE,5,COMPLETE,0,COMPLETE,5,COMPLETE
+NovaSearch/stella_en_400M_v5,novasearch-team/rag-retrieval,https://github.com/NovaSearch-Team/RAG-Retrieval,yes,83,COMPLETE,34,COMPLETE,6,COMPLETE,33,COMPLETE,20,COMPLETE,13,COMPLETE
+microsoft/deberta-large-mnli,microsoft/deberta,https://github.com/microsoft/DeBERTa,yes,131,COMPLETE,32,COMPLETE,0,COMPLETE,2,COMPLETE,1,COMPLETE,1,COMPLETE
+littlejohn-ai/bge-m3-spa-law-qa,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes(finetuned),1332,COMPLETE,286,COMPLETE,0,COMPLETE,5,COMPLETE,5,COMPLETE,0,COMPLETE
+nvidia/bigvgan_v2_22khz_80band_256x,nvidia/bigvgan,https://github.com/NVIDIA/BigVGAN,yes,0,COMPLETE,29,COMPLETE,0,COMPLETE,3,COMPLETE,1,COMPLETE,2,COMPLETE
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,yes,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,7,COMPLETE,3,COMPLETE,4,COMPLETE
+facebook/dinov2-small,facebookresearch/dinov2,https://github.com/facebookresearch/dinov2,yes,473,COMPLETE,124,COMPLETE,0,COMPLETE,3,COMPLETE,1,COMPLETE,2,COMPLETE
+Salesforce/blip-image-captioning-large,salesforce/blip,https://github.com/salesforce/BLIP,no,211,COMPLETE,24,COMPLETE,0,COMPLETE,46,COMPLETE,26,COMPLETE,20,COMPLETE
+albert/albert-base-v2,google-research/albert,https://github.com/google-research/albert,yes,182,COMPLETE,93,COMPLETE,0,COMPLETE,8,COMPLETE,3,COMPLETE,5,COMPLETE
+Qwen/Qwen3-4B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,19,COMPLETE,13,COMPLETE,6,COMPLETE
+stabilityai/sd-turbo,stability-ai/generative-models,https://github.com/Stability-AI/generative-models,yes,355,COMPLETE,128,COMPLETE,0,COMPLETE,10,COMPLETE,6,COMPLETE,4,COMPLETE
+Qwen/Qwen2.5-14B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes (https://github.com/QwenLM/Qwen3),1242,COMPLETE,135,COMPLETE,364,COMPLETE,19,COMPLETE,14,COMPLETE,5,COMPLETE
+Qwen/Qwen3-30B-A3B-Instruct-2507,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,32,COMPLETE,23,COMPLETE,9,COMPLETE
+facebook/musicgen-medium,facebookresearch/audiocraft,https://github.com/facebookresearch/audiocraft,yes,474,COMPLETE,152,COMPLETE,0,COMPLETE,14,COMPLETE,1,COMPLETE,13,COMPLETE
+OpenGVLab/InternVL2-2B,opengvlab/internvl, https://github.com/OpenGVLab/InternVL,yes (merged model),1113,COMPLETE,111,COMPLETE,0,COMPLETE,8,COMPLETE,4,COMPLETE,4,COMPLETE
+Qwen/Qwen3-14B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes,1242,COMPLETE,135,COMPLETE,364,COMPLETE,22,COMPLETE,16,COMPLETE,6,COMPLETE
+Qwen/Qwen2.5-0.5B,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes (https://github.com/QwenLM/Qwen3),1242,COMPLETE,135,COMPLETE,364,COMPLETE,19,COMPLETE,12,COMPLETE,7,COMPLETE
+sentence-transformers/all-roberta-large-v1,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no,2604,COMPLETE,1417,COMPLETE,0,COMPLETE,3,COMPLETE,0,COMPLETE,3,COMPLETE
+pysentimiento/robertuito-sentiment-analysis,pysentimiento/robertuito, https://github.com/pysentimiento/robertuito,yes (https://github.com/pysentimiento/pysentimiento),3,COMPLETE,1,COMPLETE,0,COMPLETE,5,COMPLETE,2,COMPLETE,3,COMPLETE
+cross-encoder/ms-marco-MiniLM-L12-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,yes (quantized version),2604,COMPLETE,1417,COMPLETE,0,COMPLETE,9,COMPLETE,3,COMPLETE,6,COMPLETE
+Xuhui/ToxDect-roberta-large,xuhuizhou/toxic_debias,https://github.com/XuhuiZhou/Toxic_Debias,yes,2,COMPLETE,1,COMPLETE,0,COMPLETE,1,COMPLETE,0,COMPLETE,1,COMPLETE
+rizvandwiki/gender-classification,nateraw/huggingpics,https://github.com/nateraw/huggingpics,yes,12,COMPLETE,3,COMPLETE,0,COMPLETE,2,COMPLETE,1,COMPLETE,1,COMPLETE
+google/fnet-base,google-research/google-research, https://github.com/google-research/google-research,yes,1477,COMPLETE,1348,COMPLETE,0,COMPLETE,2,COMPLETE,0,COMPLETE,2,COMPLETE
+microsoft/table-transformer-structure-recognition,microsoft/table-transformer,https://github.com/microsoft/table-transformer,yes,151,COMPLETE,44,COMPLETE,12,COMPLETE,10,COMPLETE,7,COMPLETE,3,COMPLETE
+lucadiliello/BLEURT-20-D12,lucadiliello/bleurt-pytorch, https://github.com/lucadiliello/bleurt-pytorch,yes,2,COMPLETE,0,COMPLETE,0,COMPLETE,1,COMPLETE,0,COMPLETE,1,COMPLETE
+yuvalkirstain/PickScore_v1,yuvalkirstain/pickscore,https://github.com/yuvalkirstain/PickScore,yes,36,COMPLETE,1,COMPLETE,0,COMPLETE,2,COMPLETE,1,COMPLETE,1,COMPLETE
+cardiffnlp/twitter-xlm-roberta-base-sentiment,cardiffnlp/xlm-t,https://github.com/cardiffnlp/xlm-t,yes,11,COMPLETE,1,COMPLETE,0,COMPLETE,17,COMPLETE,10,COMPLETE,7,COMPLETE
+neuralmind/bert-base-portuguese-cased,neuralmind-ai/portuguese-bert,https://github.com/neuralmind-ai/portuguese-bert,yes,43,COMPLETE,5,COMPLETE,1,COMPLETE,11,COMPLETE,6,COMPLETE,5,COMPLETE
+oliverguhr/fullstop-punctuation-multilang-large,oliverguhr/fullstop-deep-punctuation-prediction,https://github.com/oliverguhr/fullstop-deep-punctuation-prediction,yes,19,COMPLETE,5,COMPLETE,0,COMPLETE,13,COMPLETE,7,COMPLETE,6,COMPLETE
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,laion-ai/clip_benchmark,https://github.com/LAION-AI/CLIP_benchmark,yes (evaluation),78,COMPLETE,76,COMPLETE,0,COMPLETE,14,COMPLETE,10,COMPLETE,4,COMPLETE
+llava-hf/llava-1.5-7b-hf,haotian-liu/llava,https://github.com/haotian-liu/LLaVA,yes,1651,COMPLETE,161,COMPLETE,97,COMPLETE,64,COMPLETE,54,COMPLETE,10,COMPLETE
+intfloat/e5-large-v2,microsoft/unilm,https://github.com/microsoft/unilm,yes (evaluation),1454,COMPLETE,299,COMPLETE,0,COMPLETE,25,COMPLETE,9,COMPLETE,16,COMPLETE
+intfloat/e5-base-v2,microsoft/unilm,https://github.com/microsoft/unilm,yes (evaluation),1454,COMPLETE,299,COMPLETE,0,COMPLETE,18,COMPLETE,8,COMPLETE,10,COMPLETE
+nvidia/parakeet-tdt-0.6b-v2,nvidia/nemo,https://github.com/NVIDIA/NeMo,yes ,3081,COMPLETE,12571,COMPLETE,696,COMPLETE,70,COMPLETE,62,COMPLETE,8,COMPLETE
+google/flan-t5-base,google-research/t5x,https://github.com/google-research/t5x,yes,144,COMPLETE,1447,COMPLETE,17,COMPLETE,41,COMPLETE,24,COMPLETE,17,COMPLETE
+amazon/chronos-bolt-base,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes,135,COMPLETE,218,COMPLETE,185,COMPLETE,4,COMPLETE,1,COMPLETE,3,COMPLETE
+cross-encoder/ms-marco-MiniLM-L2-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers/tree/master/examples/cross_encoder,yes (quantized version),2604,COMPLETE,1417,COMPLETE,0,COMPLETE,3,COMPLETE,0,COMPLETE,3,COMPLETE
+Qwen/Qwen3-1.7B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes (finetuned),1242,COMPLETE,135,COMPLETE,364,COMPLETE,23,COMPLETE,14,COMPLETE,9,COMPLETE
+amazon/chronos-bolt-tiny,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes,135,COMPLETE,218,COMPLETE,185,COMPLETE,2,COMPLETE,1,COMPLETE,1,COMPLETE
+ZhengPeng7/BiRefNet,zhengpeng7/birefnet,https://github.com/ZhengPeng7/BiRefNet,yes,301,COMPLETE,19,COMPLETE,3,COMPLETE,21,COMPLETE,12,COMPLETE,9,COMPLETE
+ResembleAI/chatterbox,resemble-ai/chatterbox,https://github.com/resemble-ai/chatterbox,yes,348,COMPLETE,218,COMPLETE,0,COMPLETE,64,COMPLETE,51,COMPLETE,13,COMPLETE
+Qwen/Qwen2.5-Coder-7B-Instruct,qwenlm/qwen2.5-coder,https://github.com/QwenLM/Qwen2.5-Coder,yes (finetuned),309,COMPLETE,156,COMPLETE,0,COMPLETE,31,COMPLETE,21,COMPLETE,10,COMPLETE

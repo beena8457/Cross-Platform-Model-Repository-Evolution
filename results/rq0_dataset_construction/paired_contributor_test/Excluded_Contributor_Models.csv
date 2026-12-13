@@ -1,0 +1,4 @@
+﻿model_id,github_repository,reason
+littlejohn-ai/bge-m3-spa-law-qa,flagopen/flagembedding,Contributor records unavailable on at least one platform; not treated as zero contributors
+nvidia/bigvgan_v2_22khz_80band_256x,nvidia/bigvgan,Contributor records unavailable on at least one platform; not treated as zero contributors
+omni-research/Tarsier2-Recap-7b,bytedance/tarsier,Contributor records unavailable on at least one platform; not treated as zero contributors

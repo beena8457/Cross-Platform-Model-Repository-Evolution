@@ -1,0 +1,2 @@
+input_csv: results/rq0_dataset_construction/model_issue_pr_discussion_counts_refined.csv
+results_dir: results/rq0_dataset_construction/paired_community_tests

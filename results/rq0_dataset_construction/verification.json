@@ -1,0 +1,9 @@
+{
+  "selected_models": 148,
+  "both_platform_contributor_models": 145,
+  "inputs_preserved": true,
+  "supplied_community_snapshots_preserved": true,
+  "contributor_results_reproduced": true,
+  "collector_output_schemas_verified_with_mock_data": true,
+  "live_collection_performed": false
+}

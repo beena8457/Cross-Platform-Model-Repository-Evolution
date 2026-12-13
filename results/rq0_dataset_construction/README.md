@@ -1,5 +1,7 @@
-# rq0_dataset_construction
+# rq0_dataset_construction: results
 
-Builds the study dataset and model-level metadata used by later RQs.
-
-See `../../docs/file_manifest.csv` for original-to-new file mapping and file descriptions.
+This directory contains the revised results files. Run the corresponding workflow
+from the repository root with `python src/reproduce_revision.py --rq rq0`.
+See the root README and `configs/revision_workflows.yaml` for inputs,
+output locations and reproduction commands.
+The file manifest lists each file and its checksum.

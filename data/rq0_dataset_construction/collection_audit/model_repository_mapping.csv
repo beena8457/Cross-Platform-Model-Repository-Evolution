@@ -1,0 +1,149 @@
+﻿model_id,github_repository,original_github_url,mentioned_in_HF_original
+sentence-transformers/all-MiniLM-L6-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no
+google-bert/bert-base-uncased,google-research/bert,https://github.com/google-research/bert,yes
+tech4humans/yolov8s-signature-detector,tech4ai/t4ai-signature-detect-server,https://github.com/tech4ai/t4ai-signature-detect-server,yes
+pyannote/segmentation-3.0,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes
+pyannote/wespeaker-voxceleb-resnet34-LM,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,no 
+pyannote/speaker-diarization-3.1,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes
+sentence-transformers/all-mpnet-base-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no
+Bingsu/adetailer,bing-su/adetailer,https://github.com/Bing-su/adetailer,no
+openai/clip-vit-base-patch32,openai/clip,https://github.com/openai/CLIP,yes
+openai-community/gpt2,openai/gpt-2,https://github.com/openai/gpt-2,yes
+FacebookAI/roberta-large,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+FacebookAI/roberta-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+facebook/opt-125m,facebookresearch/metaseq,https://github.com/facebookresearch/metaseq,yes
+prajjwal1/bert-tiny,prajjwal1/generalize_lm_nli,https://github.com/prajjwal1/generalize_lm_nli,yes 
+omni-research/Tarsier2-Recap-7b,bytedance/tarsier,https://github.com/bytedance/tarsier,yes
+openai/clip-vit-large-patch14,openai/clip,https://github.com/openai/CLIP,yes
+facebook/contriever,facebookresearch/contriever,https://github.com/facebookresearch/contriever,yes
+google/vit-base-patch16-224-in21k,google-research/vision_transformer, https://github.com/google-research/vision_transformer,yes
+FacebookAI/xlm-roberta-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+pyannote/segmentation,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes
+facebook/bart-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq/tree/main/examples/bart,yes
+BAAI/bge-base-en-v1.5,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes
+openai/gpt-oss-20b,openai/gpt-oss,https://github.com/openai/gpt-oss,yes
+Qwen/Qwen2.5-3B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes
+Qwen/Qwen2.5-7B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes 
+amazon/chronos-t5-small,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes
+colbert-ir/colbertv2.0,stanford-futuredata/colbert,https://github.com/stanford-futuredata/ColBERT,yes
+pyannote/voice-activity-detection,pyannote/pyannote-audio,https://github.com/pyannote/pyannote-audio,yes
+Qwen/Qwen3-0.6B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes
+Datadog/Toto-Open-Base-1.0,datadog/toto,https://github.com/DataDog/toto,yes
+BAAI/bge-m3,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes
+thuml/sundial-base-128m,thuml/sundial,https://github.com/thuml/Sundial,yes
+autogluon/chronos-bolt-base,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes
+coqui/XTTS-v2,coqui-ai/tts,https://github.com/coqui-ai/TTS,yes
+Qwen/Qwen2.5-1.5B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes 
+Salesforce/moirai-2.0-R-small,salesforceairesearch/uni2ts, https://github.com/SalesforceAIResearch/uni2ts,yes
+BAAI/bge-small-en-v1.5,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes
+google-t5/t5-small,google-research/text-to-text-transfer-transformer,https://github.com/google-research/text-to-text-transfer-transformer,yes
+google-bert/bert-base-multilingual-cased,google-research/bert,https://github.com/google-research/bert,yes
+openai/whisper-large-v3,openai/whisper,https://github.com/openai/whisper,yes
+Qwen/Qwen2.5-VL-7B-Instruct,qwenlm/qwen2.5-vl,https://github.com/QwenLM/Qwen2.5-VL,yes 
+Qwen/Qwen2-VL-2B-Instruct,qwenlm/qwen2-vl,https://github.com/QwenLM/Qwen2-VL,yes 
+autogluon/chronos-bolt-small,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes
+trl-internal-testing/tiny-Qwen2ForCausalLM-2.5,huggingface/trl,https://github.com/huggingface/trl,yes
+hustvl/vitmatte-small-composition-1k,hustvl/vitmatte,https://github.com/hustvl/ViTMatte,yes
+Qwen/Qwen2.5-VL-3B-Instruct,qwenlm/qwen2.5-vl,https://github.com/QwenLM/Qwen2.5-VL,yes
+cross-encoder/ms-marco-MiniLM-L6-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,yes
+cardiffnlp/twitter-roberta-base-sentiment-latest,cardiffnlp/timelms,https://github.com/cardiffnlp/timelms,yes
+FacebookAI/xlm-roberta-large,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+facebook/bart-large-mnli,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+openai/gpt-oss-120b,openai/gpt-oss, https://github.com/openai/gpt-oss,yes
+jonatasgrosman/wav2vec2-large-xlsr-53-russian,jonatasgrosman/wav2vec2-sprint,https://github.com/jonatasgrosman/wav2vec2-sprint,yes
+openai/whisper-large-v3-turbo,openai/whisper, https://github.com/openai/whisper,yes
+Intel/zoedepth-nyu-kitti,isl-org/zoedepth,https://github.com/isl-org/ZoeDepth,yes
+hexgrad/Kokoro-82M,hexgrad/kokoro,https://github.com/hexgrad/kokoro,yes (finetuned)
+BAAI/bge-large-en-v1.5,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes
+sentence-transformers/all-MiniLM-L12-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no
+Qwen/Qwen3-Embedding-0.6B,qwenlm/qwen3-embedding,https://github.com/QwenLM/Qwen3-Embedding,yes (finetuned)
+answerdotai/answerai-colbert-small-v1,answerdotai/rerankers,https://github.com/AnswerDotAI/rerankers,yes
+MahmoudAshraf/mms-300m-1130-forced-aligner,mahmoudashraf97/ctc-forced-aligner,https://github.com/MahmoudAshraf97/ctc-forced-aligner,yes
+sentence-transformers/paraphrase-multilingual-mpnet-base-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no
+emilyalsentzer/Bio_ClinicalBERT,emilyalsentzer/clinicalbert,https://github.com/EmilyAlsentzer/clinicalBERT,yes
+facebook/bart-large-cnn,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+jonatasgrosman/wav2vec2-large-xlsr-53-portuguese,jonatasgrosman/wav2vec2-sprint,https://github.com/jonatasgrosman/wav2vec2-sprint,yes
+stable-diffusion-v1-5/stable-diffusion-v1-5,compvis/stable-diffusion,https://github.com/CompVis/stable-diffusion,yes
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,deepseek-ai/deepseek-v3,https://github.com/deepseek-ai/DeepSeek-V3,yes
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,deepseek-ai/deepseek-v3,https://github.com/deepseek-ai/DeepSeek-V3,yes
+google/siglip-so400m-patch14-384,google-research/big_vision,https://github.com/google-research/big_vision,yes
+patrickjohncyh/fashion-clip,patrickjohncyh/fashion-clip,https://github.com/patrickjohncyh/fashion-clip,no 
+google-bert/bert-base-chinese,google-research/bert,https://github.com/google-research/bert,yes
+dandelin/vilt-b32-mlm,dandelin/vilt,https://github.com/dandelin/ViLT,yes
+openai/clip-vit-base-patch16,openai/clip,https://github.com/openai/CLIP,yes
+usyd-community/vitpose-plus-base,vitae-transformer/vitpose,https://github.com/ViTAE-Transformer/ViTPose,yes
+google/vit-base-patch16-224,google-research/vision_transformer,https://github.com/google-research/vision_transformer,yes
+microsoft/TRELLIS-image-large,microsoft/trellis,https://github.com/Microsoft/TRELLIS,yes
+lpiccinelli/unidepth-v2-vitl14,lpiccinelli-eth/unidepth,https://github.com/lpiccinelli-eth/UniDepth,yes
+openai/whisper-small,openai/whisper,https://github.com/openai/whisper,yes
+BAAI/bge-reranker-v2-m3,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes
+Qwen/Qwen3-32B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes
+facebook/wav2vec2-base-960h,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+CIDAS/clipseg-rd64-refined,timojl/clipseg,https://github.com/timojl/clipseg,yes
+MahmoodLab/TITAN,mahmoodlab/titan, https://github.com/mahmoodlab/TITAN,yes
+facebook/dinov2-base,facebookresearch/dinov2,https://github.com/facebookresearch/dinov2,yes
+stabilityai/stable-diffusion-xl-base-1.0,stability-ai/generative-models,https://github.com/Stability-AI/generative-models,yes
+microsoft/table-transformer-detection,microsoft/table-transformer,https://github.com/microsoft/table-transformer,yes
+amazon/chronos-bolt-small,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes
+TinyLlama/TinyLlama-1.1B-Chat-v1.0,jzhang38/tinyllama, https://github.com/jzhang38/TinyLlama,yes
+bigscience/bloomz-560m,bigscience-workshop/xmtf,https://github.com/bigscience-workshop/xmtf,yes
+facebook/wav2vec2-base,facebookresearch/fairseq,https://github.com/facebookresearch/fairseq,yes
+Qwen/Qwen3-8B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes
+microsoft/deberta-v3-base,microsoft/deberta,https://github.com/microsoft/DeBERTa,yes
+Salesforce/blip-image-captioning-base,salesforce/blip,https://github.com/salesforce/BLIP,yes
+timm/ViT-B-16-SigLIP-i18n-256,google-research/big_vision,https://github.com/google-research/big_vision,yes
+Qwen/Qwen2.5-7B,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes
+black-forest-labs/FLUX.1-dev,black-forest-labs/flux, https://github.com/black-forest-labs/flux,yes
+facebook/encodec_24khz,facebookresearch/encodec,https://github.com/facebookresearch/encodec,yes
+amazon/chronos-t5-base,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes
+google-bert/bert-base-multilingual-uncased,google-research/bert,https://github.com/google-research/bert,yes
+google/flan-t5-large,google-research/t5x,https://github.com/google-research/t5x,yes
+sentence-transformers/multi-qa-mpnet-base-dot-v1,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no
+speechbrain/spkrec-ecapa-voxceleb,speechbrain/speechbrain,https://github.com/speechbrain/speechbrain,yes
+google-t5/t5-3b,google-research/text-to-text-transfer-transformer,https://github.com/google-research/text-to-text-transfer-transformer,yes
+Qwen/Qwen3-4B-Instruct-2507,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes
+apple/mobilevit-small,apple/ml-cvnets,https://github.com/apple/ml-cvnets,yes
+cambridgeltl/SapBERT-from-PubMedBERT-fulltext,cambridgeltl/sapbert,https://github.com/cambridgeltl/sapbert,yes
+google-t5/t5-base,google-research/text-to-text-transfer-transformer,https://github.com/google-research/text-to-text-transfer-transformer,yes
+opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill,zhichao-aws/opensearch-sparse-model-tuning-sample,https://github.com/zhichao-aws/opensearch-sparse-model-tuning-sample,yes
+NovaSearch/stella_en_400M_v5,novasearch-team/rag-retrieval,https://github.com/NovaSearch-Team/RAG-Retrieval,yes
+microsoft/deberta-large-mnli,microsoft/deberta,https://github.com/microsoft/DeBERTa,yes
+littlejohn-ai/bge-m3-spa-law-qa,flagopen/flagembedding,https://github.com/FlagOpen/FlagEmbedding,yes(finetuned)
+nvidia/bigvgan_v2_22khz_80band_256x,nvidia/bigvgan,https://github.com/NVIDIA/BigVGAN,yes
+sentence-transformers/multi-qa-MiniLM-L6-cos-v1,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,yes
+facebook/dinov2-small,facebookresearch/dinov2,https://github.com/facebookresearch/dinov2,yes
+Salesforce/blip-image-captioning-large,salesforce/blip,https://github.com/salesforce/BLIP,no
+albert/albert-base-v2,google-research/albert,https://github.com/google-research/albert,yes
+Qwen/Qwen3-4B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes
+stabilityai/sd-turbo,stability-ai/generative-models,https://github.com/Stability-AI/generative-models,yes
+Qwen/Qwen2.5-14B-Instruct,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes (https://github.com/QwenLM/Qwen3)
+Qwen/Qwen3-30B-A3B-Instruct-2507,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes
+facebook/musicgen-medium,facebookresearch/audiocraft,https://github.com/facebookresearch/audiocraft,yes
+OpenGVLab/InternVL2-2B,opengvlab/internvl, https://github.com/OpenGVLab/InternVL,yes (merged model)
+Qwen/Qwen3-14B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes
+Qwen/Qwen2.5-0.5B,qwenlm/qwen2.5,https://github.com/QwenLM/Qwen2.5,yes (https://github.com/QwenLM/Qwen3)
+sentence-transformers/all-roberta-large-v1,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,no
+pysentimiento/robertuito-sentiment-analysis,pysentimiento/robertuito, https://github.com/pysentimiento/robertuito,yes (https://github.com/pysentimiento/pysentimiento)
+cross-encoder/ms-marco-MiniLM-L12-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers,yes (quantized version)
+Xuhui/ToxDect-roberta-large,xuhuizhou/toxic_debias,https://github.com/XuhuiZhou/Toxic_Debias,yes
+rizvandwiki/gender-classification,nateraw/huggingpics,https://github.com/nateraw/huggingpics,yes
+google/fnet-base,google-research/google-research, https://github.com/google-research/google-research,yes
+microsoft/table-transformer-structure-recognition,microsoft/table-transformer,https://github.com/microsoft/table-transformer,yes
+lucadiliello/BLEURT-20-D12,lucadiliello/bleurt-pytorch, https://github.com/lucadiliello/bleurt-pytorch,yes
+yuvalkirstain/PickScore_v1,yuvalkirstain/pickscore,https://github.com/yuvalkirstain/PickScore,yes
+cardiffnlp/twitter-xlm-roberta-base-sentiment,cardiffnlp/xlm-t,https://github.com/cardiffnlp/xlm-t,yes
+neuralmind/bert-base-portuguese-cased,neuralmind-ai/portuguese-bert,https://github.com/neuralmind-ai/portuguese-bert,yes
+oliverguhr/fullstop-punctuation-multilang-large,oliverguhr/fullstop-deep-punctuation-prediction,https://github.com/oliverguhr/fullstop-deep-punctuation-prediction,yes
+laion/CLIP-ViT-H-14-laion2B-s32B-b79K,laion-ai/clip_benchmark,https://github.com/LAION-AI/CLIP_benchmark,yes (evaluation)
+llava-hf/llava-1.5-7b-hf,haotian-liu/llava,https://github.com/haotian-liu/LLaVA,yes
+intfloat/e5-large-v2,microsoft/unilm,https://github.com/microsoft/unilm,yes (evaluation)
+intfloat/e5-base-v2,microsoft/unilm,https://github.com/microsoft/unilm,yes (evaluation)
+nvidia/parakeet-tdt-0.6b-v2,nvidia/nemo,https://github.com/NVIDIA/NeMo,yes 
+google/flan-t5-base,google-research/t5x,https://github.com/google-research/t5x,yes
+amazon/chronos-bolt-base,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes
+cross-encoder/ms-marco-MiniLM-L2-v2,ukplab/sentence-transformers,https://github.com/UKPLab/sentence-transformers/tree/master/examples/cross_encoder,yes (quantized version)
+Qwen/Qwen3-1.7B,qwenlm/qwen3,https://github.com/QwenLM/Qwen3,yes (finetuned)
+amazon/chronos-bolt-tiny,amazon-science/chronos-forecasting,https://github.com/amazon-science/chronos-forecasting,yes
+ZhengPeng7/BiRefNet,zhengpeng7/birefnet,https://github.com/ZhengPeng7/BiRefNet,yes
+ResembleAI/chatterbox,resemble-ai/chatterbox,https://github.com/resemble-ai/chatterbox,yes
+Qwen/Qwen2.5-Coder-7B-Instruct,qwenlm/qwen2.5-coder,https://github.com/QwenLM/Qwen2.5-Coder,yes (finetuned)

@@ -1,0 +1,2 @@
+﻿eligible_pairs,excluded_models,GH_higher,HF_higher,ties,nonzero_pairs,median_GH,median_HF,median_paired_difference_GH_minus_HF,Wilcoxon_W,raw_p,positive_rank_sum,negative_rank_sum,matched_pairs_rank_biserial_GH_minus_HF,distinct_GH_paths_in_eligible_pairs
+145,3,130,9,6,139,30.0,3.0,23.0,95.5,1.1314614539088499e-23,9634.5,95.5,0.9803699897225077,80

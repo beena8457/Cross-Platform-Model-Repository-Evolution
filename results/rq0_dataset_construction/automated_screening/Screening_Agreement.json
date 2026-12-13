@@ -1,0 +1,12 @@
+{
+  "records": 190,
+  "usable_comparisons": 190,
+  "unavailable": 0,
+  "agreements": 176,
+  "disagreements": 14,
+  "agreement_fraction": 0.9263157894736842,
+  "cohen_kappa": 0.7744998304510003,
+  "manual_retained": 148,
+  "automated_retained": 154,
+  "provenance": "The Manual-retained column was added to the automated outcome file afterwards and contains the authors\u2019 manual analysis; it was not produced by this summary script."
+}

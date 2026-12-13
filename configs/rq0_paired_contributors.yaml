@@ -1,0 +1,4 @@
+per_model_csv: results/rq0_dataset_construction/contributor_overlap_per_model_metrics.csv
+coverage_csv: results/rq0_dataset_construction/contributor_model_coverage_148.csv
+mapping_csv: data/rq0_dataset_construction/model_repository_associations_148.csv
+results_dir: results/rq0_dataset_construction/paired_contributor_test
