@@ -1,0 +1,20 @@
+Original patch line numbers; excerpts may omit intermediate lines.
+1: diff --git a/config.json b/config.json
+3: --- a/config.json
+4: +++ b/config.json
+8:          "sample_rate": 22050,
+9: -        "diffusion_sample_rate": 24000,
+10:          "output_sample_rate": 24000
+11:      },
+17: -        "use_hifigan": true,
+18: -        "use_ne_hifigan": false,
+19:          "tokenizer_file": "",
+34: diff --git a/dvae.pth b/dvae.pth
+37: --- /dev/null
+38: +++ b/dvae.pth
+43: diff --git a/model.pth b/model.pth
+45: --- a/model.pth
+46: +++ b/model.pth
+50: -size 1863575902
+51: +oid sha256:6a09d1ad43896f06041ed8195956c9698f13b6189dc80f1c74bdc2b8e8d15324
+52: +size 1863575774

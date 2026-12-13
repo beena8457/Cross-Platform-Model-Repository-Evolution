@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Macro-category label agreement}
+\scriptsize
+\begin{tabularx}{\linewidth}{Xrr}
+\toprule
+Measure & BiRefNet (441) & Human-labeled set (400) \\
+\midrule
+Model implementation code & 0.701 & 0.659 \\
+Model artifacts and settings & 0.768 & 0.701 \\
+Development infrastructure and repository maintenance & 0.649 & 0.801 \\
+Documentation and governance & 0.875 & 0.909 \\
+Mean binary kappa & 0.748 & 0.767 \\
+Reference-support-weighted mean kappa & 0.749 & 0.795 \\
+Exact label-set agreement & 65.8\% & 73.8\% \\
+Exact matches & 290/441 & 295/400 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize BiRefNet is the development-project comparison. The 400-commit comparison set was human analyzed and labeled. Weighted mean uses human-label positive supports; Unclear is included in exact matching but excluded from the four-category averages.
+\end{table}

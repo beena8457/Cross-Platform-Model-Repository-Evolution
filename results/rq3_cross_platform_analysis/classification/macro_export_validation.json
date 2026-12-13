@@ -1,0 +1,32 @@
+{
+  "unique_commits": 53792,
+  "human_rows_in_full_dataset": 441,
+  "audit_400_kept_separate": true,
+  "core_labeled": 53003,
+  "supplementary_only": 7,
+  "Unclear": 169,
+  "unresolved": 613,
+  "macro_counts": {
+    "Mod_Impl": 18406,
+    "Mod_Art": 17706,
+    "Devel": 15251,
+    "Doc_Gov": 19579
+  },
+  "classification_status_counts": {
+    "MODEL_PROPOSAL": 52691,
+    "NO_SAVED_EVIDENCE": 542,
+    "REVIEWED_EXISTING_CATEGORY": 40,
+    "DEFERRED_TOKEN_LIMIT": 1,
+    "FAILED": 70,
+    "ACCEPTED_SUPPLEMENTARY_LABEL": 7,
+    "BIREFNET_PRIOR_REVIEW": 441
+  },
+  "inputs": {
+    "data\\rq3_cross_platform_analysis\\classification\\core_to_macro_mapping.csv": "53c13c056aed12baa6ad9e9d03d552fd5da1bb9e879a20fd4910d0de6fdf1745",
+    "data\\rq3_cross_platform_analysis\\Final_Unique_Commit_Labels_53792.csv": "66ef73546cec29af8d23fd1e2fabe596755c9aa2a419a5f4b3c54d399c7d718c",
+    "data\\rq3_cross_platform_analysis\\classification\\all_commit_labels_rules_only.csv": "a8d15a469df222df8449edc31657132227d5f11dfbc7bcf451b2ae9a948f7a38",
+    "data\\rq3_cross_platform_analysis\\classification\\BiRefNet_441_Original_Label_Comparison.csv": "1ac062ee887d808da075587bf88bd7073c570c7600a0a30d470df411d8d82826",
+    "data\\rq3_cross_platform_analysis\\classification\\Cross_Project_400_Human_Labels.csv": "60925295227d5fcd20f5b1c1835aa13e21fdedd721d5c7c618922c2a8cc53f06"
+  },
+  "note": "Final labels preserve the frozen Granger inputs. human and original automated labels are separate. No new LLM calls or human labels were created."
+}

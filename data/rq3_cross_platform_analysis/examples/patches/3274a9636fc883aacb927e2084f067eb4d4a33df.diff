@@ -1,0 +1,50 @@
+diff --git a/README.md b/README.md
+index 6142fa7..78ca29d 100644
+--- a/README.md
++++ b/README.md
+@@ -46,13 +46,6 @@ language:
+ 
+ Este repositório apresenta um modelo baseado no YOLOv8s, ajustado para detectar assinaturas manuscritas em imagens de documentos.
+ 
+-<script
+-	type="module"
+-	src="https://gradio.s3-us-west-2.amazonaws.com/5.12.0/gradio.js"
+-></script>
+-
+-<gradio-app src="https://tech4humans-signature-detection.hf.space"></gradio-app>
+-
+ ---
+ ## **Dataset**
+ 
+@@ -236,6 +229,31 @@ Para uma inferência otimizada, você pode encontrar o código de inferência co
+ 
+ --- 
+ 
++## **Demo**
++
++Você pode explorar o modelo e testar a inferência em tempo real na demo do Hugging Face Spaces, construída com Gradio e ONNXRuntime.
++
++[![Open in Spaces](https://huggingface.co/datasets/huggingface/badges/resolve/main/open-in-hf-spaces-md.svg)](https://huggingface.co/spaces/tech4humans/signature-detection)
++
++---
++
++## 🔗 **Inferência com Triton Server**
++
++Se você deseja implementar este modelo de detecção de assinaturas em um ambiente de produção, acesse nosso repositório do servidor de inferência, baseado no NVIDIA Triton Inference Server.
++
++<table>
++  <tr>
++    <td>
++      <a href="#"><img src="https://img.shields.io/badge/Triton-Inference%20Server-76B900?style=for-the-badge&labelColor=black&logo=nvidia" alt="Triton Badge" /></a>
++    </td>
++    <td>
++      <a href="https://github.com/tech4ai/t4ai-signature-detect-server"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" /></a>
++    </td>
++  </tr>
++</table>
++
++---
++
+ ## **Infraestrutura**
+ 
+ ### Software

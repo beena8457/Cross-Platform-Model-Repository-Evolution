@@ -1,0 +1,52 @@
+diff --git a/config.json b/config.json
+index f1c094e69c1676e5b5988f4fb76c0177d9f02f3d..5e1bc0277a4a1d9beaf28b8cf3590e2fd5d0962a 100644
+--- a/config.json
++++ b/config.json
+@@ -47,7 +47,6 @@
+     "use_noise_augment": false,
+     "audio": {
+         "sample_rate": 22050,
+-        "diffusion_sample_rate": 24000,
+         "output_sample_rate": 24000
+     },
+     "use_phonemes": false,
+@@ -103,8 +102,6 @@
+         "clvp_checkpoint": null,
+         "decoder_checkpoint": null,
+         "num_chars": 255,
+-        "use_hifigan": true,
+-        "use_ne_hifigan": false,
+         "tokenizer_file": "",
+         "gpt_max_audio_tokens": 605,
+         "gpt_max_text_tokens": 402,
+@@ -159,9 +156,9 @@
+         "ko",
+         "ja"
+     ],
+-    "temperature": 0.65,
++    "temperature": 0.75,
+     "length_penalty": 1.0,
+-    "repetition_penalty": 2.0,
++    "repetition_penalty": 10.0,
+     "top_k": 50,
+     "top_p": 0.85,
+     "cond_free_k": 2.0,
+diff --git a/dvae.pth b/dvae.pth
+new file mode 100644
+index 0000000000000000000000000000000000000000..8615724c5bd21738638210ac62090133d0713ebb
+--- /dev/null
++++ b/dvae.pth
+@@ -0,0 +1,3 @@
++version https://git-lfs.github.com/spec/v1
++oid sha256:b29bc227d410d4991e0a8c09b858f77415013eeb9fba9650258e96095557d97a
++size 210514388
+diff --git a/model.pth b/model.pth
+index ba70dbaa66011ed658579b9cfc3286f67bb6c268..6c41f3c7a9774700e0181a2ba5d5985750f56c9f 100644
+--- a/model.pth
++++ b/model.pth
+@@ -1,3 +1,3 @@
+ version https://git-lfs.github.com/spec/v1
+-oid sha256:ba3f6a97bba2a816ae18e7d6356d798a73b89cb2490f4ff6ff75b66b4136d0ba
+-size 1863575902
++oid sha256:6a09d1ad43896f06041ed8195956c9698f13b6189dc80f1c74bdc2b8e8d15324
++size 1863575774

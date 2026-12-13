@@ -1,0 +1,3 @@
+﻿direction,models,events,min,q1,median,q3,max,mean,unit,aggregation
+GitHub → HF,132,1003,6.944444444444444e-05,0.1931423611111111,0.9370949074074074,4.7365567129629635,678.7916666666666,13.063922076363502,days,all saved cross-platform transition events; not median of model medians
+HF → GitHub,129,993,0.00024305555555555555,0.13350694444444444,0.6483796296296296,3.47787037037037,355.3057060185185,7.847203083622393,days,all saved cross-platform transition events; not median of model medians

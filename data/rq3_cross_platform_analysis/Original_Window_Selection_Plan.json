@@ -1,0 +1,22 @@
+{
+  "window_weeks": 26,
+  "window_days": 182,
+  "step_weeks": 1,
+  "calendar": "Complete Friday-Thursday shared-period bins; per-project dates may differ.",
+  "ranking_in_order": [
+    "More active weeks on the less-active platform: min(GH active weeks, HF active weeks)",
+    "More weeks with activity on both platforms",
+    "More adjacent-week activity links in both directions combined",
+    "Earlier start as deterministic tie-break"
+  ],
+  "candidate_min_active_weeks_per_platform": 2,
+  "minimum_note": "A minimal descriptive filter for activity spanning more than one week, not a statistical power criterion or a definition of strong correspondence.",
+  "next_week_rates": "Within-window GH-active week followed by HF-active next week / GH-active source weeks among first W-1 weeks; reverse analogously. These are descriptive rates, not association-rule confidence or propagation rates.",
+  "same_week_jaccard": "Both-active weeks / weeks active on either platform; blank if union is zero.",
+  "no_Granger_p_values_used_or_recomputed": true,
+  "no_categories_used": true,
+  "no_semantic_matches_inferred": true,
+  "selection_limit": "Windows selected for favorable temporal activity are exploratory. Subsequent tests are conditional on selection and cannot establish typical full-history behavior.",
+  "coverage_limit": "Saved-history completeness is unverified. Observed zero bins are conditional on the saved histories; missing platforms or short history are never extended or zero-imputed.",
+  "source_analysis_plan_SHA256": "abc825f14553edab8234604892bef2c3c0f50e6932e44eb4ce46d057d629e69d"
+}

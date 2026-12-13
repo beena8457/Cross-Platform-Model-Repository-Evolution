@@ -1,0 +1,3 @@
+
+BiRefNet review rules:
+Use the diff to decide what changed. Use file paths and the commit message as context. Assign multiple labels only when the evidence supports each one. Treat prose, usage examples in docs, and comment-only edits as Documentation. Use Configuration for changed settings, Data for changed dataset handling, and Repository maintenance for housekeeping or log formatting. Classify metric or validation changes as Evaluation and optimizer or loss changes as Training. Distinguish checkpoint artifact changes from checkpoint loading code. Treat binary file metadata as evidence of an artifact change when its role is identifiable. Use Unclear for ambiguous or missing evidence.

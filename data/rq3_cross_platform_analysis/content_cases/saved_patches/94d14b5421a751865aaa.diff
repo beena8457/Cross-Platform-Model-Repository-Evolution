@@ -1,0 +1,1957 @@
+diff --git a/README.md b/README.md
+index b31ab83..dcedaaa 100644
+--- a/README.md
++++ b/README.md
+@@ -1,7 +1,8 @@
+-[![arXiv](https://img.shields.io/badge/arXiv-UniDepth-red)](https://arxiv.org/abs/2403.18913)
+-[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Cooming%20Soon-yellow)](https://huggingface.co/spaces/lpiccinelli/UniDepth)
++[![arXiv](https://img.shields.io/badge/arXiv-2403.18913-blue?logo=arxiv&color=%23B31B1B)](https://arxiv.org/abs/2403.18913)
++[![ProjectPage](https://img.shields.io/badge/Project_Page-UniDepth-blue)](https://lpiccinelli-eth.github.io/pub/unidepth/)
++<!-- [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Cooming%20Soon-yellow)](https://huggingface.co/spaces/lpiccinelli/UniDepth) -->
+ 
+-[![KITTI Benchmark](https://img.shields.io/badge/KITTI%20Benchmark-1st%20(at%20submission%20time)-blue)](https://www.cvlibs.net/datasets/kitti/eval_depth.php?benchmark=depth_prediction)
++[![KITTI Benchmark](https://img.shields.io/badge/KITTI%20Benchmark-1st%20(at%20submission%20time)-orange)](https://www.cvlibs.net/datasets/kitti/eval_depth.php?benchmark=depth_prediction)
+ [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/unidepth-universal-monocular-metric-depth/monocular-depth-estimation-on-nyu-depth-v2)](https://paperswithcode.com/sota/monocular-depth-estimation-on-nyu-depth-v2?p=unidepth-universal-monocular-metric-depth)
+ [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/unidepth-universal-monocular-metric-depth/monocular-depth-estimation-on-kitti-eigen)](https://paperswithcode.com/sota/monocular-depth-estimation-on-kitti-eigen?p=unidepth-universal-monocular-metric-depth)
+ 
+@@ -12,7 +13,7 @@
+ 
+ > [**UniDepth: Universal Monocular Metric Depth Estimation**](https://arxiv.org/abs/2403.18913),  
+ > Luigi Piccinelli, Yung-Hsu Yang, Christos Sakaridis, Mattia Segu, Siyuan Li, Luc Van Gool, Fisher Yu,  
+-> CVPR 2024 (to appear),  
++> CVPR 2024,  
+ > *Paper at [arXiv 2403.18913](https://arxiv.org/pdf/2403.18913.pdf)*  
+ 
+ 
+@@ -20,7 +21,7 @@
+ 
+ - [ ] Release UniDepth on PyPI.
+ - [ ] Release HuggingFace/Gradio demo.
+-- [ ] Release smaller V2 models (Small and Base).
++- [x] `12.06.2024`: Release smaller V2 models (Base is coming soon).
+ - [x] `01.05.2024`: Release UniDepthV2.
+ - [x] `02.04.2024`: Release UniDepth as python package.
+ - [x] `01.04.2024`: Inference code and V1 models are released.
+@@ -141,13 +142,49 @@ data = {"image": rgb, "K": intrinsics}
+ predictions = model(data, {})
+ ```
+ 
+-Please visit [Hugging Face](https://huggingface.co/lpiccinelli) to access the repo models with weights. You can load UniDepth as:
++## Model Zoo
++
++The available models are the following:
++
++<table border="0">
++    <tr>
++        <th>Model</th>
++        <th>Backbone</th>
++        <th>Name</th>
++    </tr>
++    <tr>
++        <td rowspan="2"><b>UnidepthV1</b></td>
++        <td>ConvNext-L</td>
++        <td><a href="https://huggingface.co/lpiccinelli/unidepth-v1-cnvnxtl">unidepth-v1-cnvnxtl</a></td>
++    </tr>
++    <tr>
++        <td>ViT-L</td>
++        <td><a href="https://huggingface.co/lpiccinelli/unidepth-v1-vitl14">unidepth-v1-vitl14</a></td>
++    </tr>
++    <hr style="border: 2px solid black;">
++    <tr>
++        <td rowspan="3"><b>UnidepthV2</b></td>
++        <td>ViT-S</td>
++        <td><a href="https://huggingface.co/lpiccinelli/unidepth-v2-vits14">unidepth-v2-vits14</a></td>
++    </tr>
++    <tr>
++        <td>ViT-B</td>
++        <td>unidepth-v1-vitb14 (Coming Soon)</td>
++    </tr>
++    <tr>
++        <td>ViT-L</td>
++        <td><a href="https://huggingface.co/lpiccinelli/unidepth-v2-vitl14">unidepth-v2-vitl14</a></td>
++    </tr>
++</table>
++
++Please visit [Hugging Face](https://huggingface.co/lpiccinelli) or click on the links above to access the repo models with weights.
++You can load UniDepth as the following, with `name` variable matching the table above:
+ 
+ ```python
+ from unidepth.models import UniDepthV1, UniDepthV2
+ 
+-model_v1 = UniDepthV1.from_pretrained(f"lpiccinelli/unidepth-v1-{backbone}")
+-model_v2 = UniDepthV2.from_pretrained(f"lpiccinelli/unidepth-v2-{backbone}")
++model_v1 = UniDepthV1.from_pretrained(f"lpiccinelli/{name}")
++model_v2 = UniDepthV2.from_pretrained(f"lpiccinelli/{name}")
+ ```
+ 
+ In addition, we provide loading from TorchHub as:
+@@ -159,7 +196,6 @@ backbone = "vitl14"
+ model = torch.hub.load("lpiccinelli-eth/UniDepth", "UniDepth", version=version, backbone=backbone, pretrained=True, trust_repo=True, force_reload=True)
+ ```
+ 
+-where backbones available are "vitl14" and "cnvnxtl", and versions available are "v1" and "v2".
+ You can look into function `UniDepth` in [hubconf.py](hubconf.py) to see how to instantiate the model from local file: provide a local `path` in line 34.
+ 
+ 
+@@ -202,10 +238,10 @@ If you find any bug in the code, please report to Luigi Piccinelli (lpiccinelli@
+ If you find our work useful in your research please consider citing our publication:
+ ```bibtex
+ @inproceedings{piccinelli2024unidepth,
+-    title={UniDepth: Universal Monocular Metric Depth Estimation},
+-    author = {Piccinelli, Luigi and Yang, Yung-Hsu and Sakaridis, Christos and Segu, Mattia and Li, Siyuan and Van Gool, Luc and Yu, Fisher},
+-    booktitle = {IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+-    year={2024}
++    title     = {{U}ni{D}epth: Universal Monocular Metric Depth Estimation},
++    author    = {Piccinelli, Luigi and Yang, Yung-Hsu and Sakaridis, Christos and Segu, Mattia and Li, Siyuan and Van Gool, Luc and Yu, Fisher},
++    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
++    year      = {2024}
+ }
+ ```
+ 
+diff --git a/assets/demo/output.png b/assets/demo/output.png
+index 8a5a9fa..d089cd3 100644
+Binary files a/assets/demo/output.png and b/assets/demo/output.png differ
+diff --git a/assets/docs/V2_README.md b/assets/docs/V2_README.md
+index 64183a5..455b2ef 100644
+--- a/assets/docs/V2_README.md
++++ b/assets/docs/V2_README.md
+@@ -3,17 +3,11 @@
+ 
+ ### Input shape and ratio flexibility.
+ 
+-Input images do not have to be resized to a specific ratio. Training ratios are in tha range: `[2/3, 2/1]`. The image shape and size is flexible and can be adapted to the needs and performances desired. "Pixels" are meant after the patchification, for instance for ViT they are `(1/14)**2` of the original input number of pixels. Training number of pixels for ViT are in the range `[1800, 2400]` as in the config. The model will ue the training values and try to find the closest input size as `max(min(num_pixels, pixels_bounds[1]), pixels_bounds[0])` (line 51 in `unidepthv2.py`). You can modify it by changing the attribute `self.shape_constraints["pixels_bound"]` in `UniDepthV2` object. For instance, to use the largest training input size you can set `self.shape_constraints["pixels_bound"] = [2400, 2400]`. If you set less than the maximum a warning is triggered. For instance, you can use the maximum as:
++1. Input images will not be reshaped to a specific image size. Training image ratios are in tha range: `[2/3, 2/1]`, thus if your image ratio is outside of these boundaries, we suggest to crop or pad it to be within the image ratio bounds.
+ 
+-```python
+-from unidepth.models import UniDepthV2
++2. UnidepthV2 exposes the attribute `self.resolution_level` (with range `[0,10]`) that is used in the preprocess function and can be used to tradeoff resolution and speed, with **possible effect** on the output scale. In particular, the level describes the linear interpolation degree of the processed image area within the training bounds. The training image area (named "pixels") for ViT are in the range `[1400, 2400]` (see `pixels_bounds` in config). If no attribute is set, the max level, i.e. 10, will be used. We improperly use the concept of "pixels" which accounts for the image area after patchification, e.g. for ViT means that it is `1/14**2` the actual original image area.
+ 
+-model = UniDepthV2.from_pretrained("lpiccinelli/unidepth-v2-vitl14")
+-max_pixels = model.shape_constraints["pixels_bound"][1]
+-model.shape_constraints["pixels_bound"] = [max_pixels, max_pixels]
+-```
+-
+-Infer method will use interpolation mode expressed by the attribute `self.interpolation_mode`, default is `nearest-exact`.
++3. Infer method will use interpolation mode defined by the attribute `self.interpolation_mode`, default is `bilinear`.
+ 
+ 
+ ### Confidence output  
+diff --git a/configs/config_v2_vitl14.json b/configs/config_v2_vitl14.json
+index 9fc87a3..f5e6c3e 100644
+--- a/configs/config_v2_vitl14.json
++++ b/configs/config_v2_vitl14.json
+@@ -8,7 +8,7 @@
+         "image_shape": [420, 560],
+         "shape_constraints": {
+             "ratio_bounds": [0.66, 2.0],
+-            "pixels_bounds": [1800, 2400],
++            "pixels_bounds": [1400, 2400],
+             "patch_size": 14
+         }
+     },
+diff --git a/configs/config_v2_vits14.json b/configs/config_v2_vits14.json
+new file mode 100644
+index 0000000..ae7a394
+--- /dev/null
++++ b/configs/config_v2_vits14.json
+@@ -0,0 +1,32 @@
++{
++    "generic": {
++        "seed": 13,
++        "deterministic": true
++    },
++    "training": {},
++    "data": {
++        "image_shape": [420, 560],
++        "shape_constraints": {
++            "ratio_bounds": [0.66, 2.0],
++            "pixels_bounds": [1400, 2400],
++            "patch_size": 14
++        }
++    },
++    "model": {
++        "name": "UniDepthV2",
++        "num_heads": 8,
++        "expansion": 4,
++        "pixel_decoder": {
++            "hidden_dim": 512,
++            "depths": [6, 0, 0],
++            "dropout": 0.0
++        },
++        "pixel_encoder": {
++            "name": "dinov2_vits14",
++            "pretrained": null,
++            "use_norm": true,
++            "stacking_fn": "last",
++            "output_idx": [9,10,11,12]
++        }
++    }
++}
+\ No newline at end of file
+diff --git a/hubconf.py b/hubconf.py
+index f15c277..78ca357 100644
+--- a/hubconf.py
++++ b/hubconf.py
+@@ -16,7 +16,7 @@
+ 
+ BACKBONES = {
+     "v1": ["vitl14", "cnvnxtl"],
+-    "v2": ["vitl14"]
++    "v2": ["vitl14", "vits14"]
+ }
+ 
+ 
+diff --git a/scripts/demo.py b/scripts/demo.py
+index 961c7b6..1014720 100644
+--- a/scripts/demo.py
++++ b/scripts/demo.py
+@@ -1,9 +1,9 @@
+-import torch
+ import numpy as np
++import torch
+ from PIL import Image
+ 
+-from unidepth.utils import colorize, image_grid
+ from unidepth.models import UniDepthV1, UniDepthV2
++from unidepth.utils import colorize, image_grid
+ 
+ 
+ def demo(model):
+@@ -37,8 +37,17 @@ def demo(model):
+ 
+ if __name__ == "__main__":
+     print("Torch version:", torch.__version__)
++    name = "unidepth-v2-vitl14"
+     # model = UniDepthV1.from_pretrained("lpiccinelli/unidepth-v1-vitl14")
+-    model = UniDepthV2.from_pretrained("lpiccinelli/unidepth-v2-vitl14")
++    model = UniDepthV2.from_pretrained(f"lpiccinelli/{name}")
++
++    # set resolution level (only V2)
++    # model.resolution_level = 0
++
++    # set interpolation mode (only V2)
++    # model.interpolation_mode = "bilinear"
++
++
+     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+     model = model.to(device)
+     demo(model)
+diff --git a/unidepth/layers/__init__.py b/unidepth/layers/__init__.py
+index 4acb250..8d5eb48 100644
+--- a/unidepth/layers/__init__.py
++++ b/unidepth/layers/__init__.py
+@@ -1,11 +1,11 @@
+-from .activation import SwiGLU, GEGLU
+-from .convnext import CvnxtBlock
++from .activation import GEGLU, SwiGLU
+ from .attention import AttentionBlock, AttentionDecoderBlock
++from .convnext import CvnxtBlock
++from .mlp import MLP
+ from .nystrom_attention import NystromBlock
+ from .positional_encoding import PositionEmbeddingSine
+-from .upsample import ConvUpsample, ConvUpsampleShuffle
+-from .mlp import MLP
+-
++from .upsample import (ConvUpsample, ConvUpsampleShuffle,
++                       ConvUpsampleShuffleResidual)
+ 
+ __all__ = [
+     "SwiGLU",
+@@ -18,4 +18,5 @@
+     "MLP",
+     "ConvUpsampleShuffle",
+     "AttentionDecoderBlock",
++    "ConvUpsampleShuffleResidual",
+ ]
+diff --git a/unidepth/layers/convnext.py b/unidepth/layers/convnext.py
+index 12a4e9a..23a104b 100644
+--- a/unidepth/layers/convnext.py
++++ b/unidepth/layers/convnext.py
+@@ -10,20 +10,20 @@ def __init__(
+         layer_scale=1.0,
+         expansion=4,
+         dilation=1,
++        padding_mode: str = "zeros",
+     ):
+         super().__init__()
+         self.dwconv = nn.Conv2d(
+             dim,
+             dim,
+             kernel_size=kernel_size,
+-            padding="same",
++            padding=dilation * (kernel_size - 1) // 2,
+             groups=dim,
+             dilation=dilation,
++            padding_mode=padding_mode,
+         )  # depthwise conv
+-        self.norm = nn.LayerNorm(dim, eps=1e-6)
+-        self.pwconv1 = nn.Linear(
+-            dim, expansion * dim
+-        )  # pointwise/1x1 convs, implemented with linear layers
++        self.norm = nn.LayerNorm(dim)
++        self.pwconv1 = nn.Linear(dim, expansion * dim)
+         self.act = nn.GELU()
+         self.pwconv2 = nn.Linear(expansion * dim, dim)
+         self.gamma = (
+diff --git a/unidepth/layers/mlp.py b/unidepth/layers/mlp.py
+index 074b7e3..c934083 100644
+--- a/unidepth/layers/mlp.py
++++ b/unidepth/layers/mlp.py
+@@ -2,6 +2,7 @@
+ import torch.nn as nn
+ 
+ from unidepth.utils.misc import default
++
+ from .activation import SwiGLU
+ 
+ 
+diff --git a/unidepth/layers/positional_encoding.py b/unidepth/layers/positional_encoding.py
+index 616dc19..431918d 100644
+--- a/unidepth/layers/positional_encoding.py
++++ b/unidepth/layers/positional_encoding.py
+@@ -8,7 +8,6 @@
+ 
+ import torch
+ import torch.nn as nn
+-
+ from einops import rearrange, repeat
+ 
+ 
+diff --git a/unidepth/layers/upsample.py b/unidepth/layers/upsample.py
+index f3bca34..11d91e8 100644
+--- a/unidepth/layers/upsample.py
++++ b/unidepth/layers/upsample.py
+@@ -77,3 +77,58 @@ def forward(self, x: torch.Tensor):
+         x = self.up(x)
+         x = rearrange(x, "b c h w -> b (h w) c")
+         return x
++
++
++class ConvUpsampleShuffleResidual(nn.Module):
++    def __init__(
++        self,
++        hidden_dim,
++        num_layers: int = 2,
++        expansion: int = 4,
++        layer_scale: float = 1.0,
++        kernel_size: int = 7,
++        padding_mode: str = "zeros",
++        **kwargs,
++    ):
++        super().__init__()
++        self.convs = nn.ModuleList([])
++        for _ in range(num_layers):
++            self.convs.append(
++                CvnxtBlock(
++                    hidden_dim,
++                    kernel_size=kernel_size,
++                    expansion=expansion,
++                    layer_scale=layer_scale,
++                    padding_mode=padding_mode,
++                )
++            )
++        self.up = nn.Sequential(
++            nn.PixelShuffle(2),
++            nn.Conv2d(
++                hidden_dim // 4,
++                hidden_dim // 4,
++                kernel_size=7,
++                padding=3,
++                padding_mode=padding_mode,
++                groups=hidden_dim // 4,
++            ),
++            nn.ReLU(),
++            nn.Conv2d(
++                hidden_dim // 4,
++                hidden_dim // 2,
++                kernel_size=3,
++                padding=1,
++                padding_mode=padding_mode,
++            ),
++        )
++        self.residual = nn.Sequential(
++            nn.Conv2d(hidden_dim, hidden_dim // 2, kernel_size=1, padding=0),
++            nn.UpsamplingBilinear2d(scale_factor=2),
++        )
++
++    def forward(self, x: torch.Tensor):
++        for conv in self.convs:
++            x = conv(x)
++        x = self.up(x) + self.residual(x)
++        x = rearrange(x, "b c h w -> b (h w) c")
++        return x
+diff --git a/unidepth/models/backbones/__init__.py b/unidepth/models/backbones/__init__.py
+index 55f55cd..d443b3f 100644
+--- a/unidepth/models/backbones/__init__.py
++++ b/unidepth/models/backbones/__init__.py
+@@ -1,5 +1,5 @@
+-from .convnext2 import ConvNeXtV2
+ from .convnext import ConvNeXt
++from .convnext2 import ConvNeXtV2
+ from .dinov2 import _make_dinov2_model
+ 
+ __all__ = [
+diff --git a/unidepth/models/backbones/convnext.py b/unidepth/models/backbones/convnext.py
+index b745415..11b89a9 100644
+--- a/unidepth/models/backbones/convnext.py
++++ b/unidepth/models/backbones/convnext.py
+@@ -1,25 +1,15 @@
+ from collections import OrderedDict
+ from functools import partial
+-from typing import Callable, Optional, Tuple, Union, Sequence
++from typing import Callable, Optional, Sequence, Tuple, Union
+ 
+ import torch
+ import torch.nn as nn
++from timm.layers import (AvgPool2dSame, DropPath, GlobalResponseNormMlp,
++                         LayerNorm, LayerNorm2d, Mlp, create_conv2d,
++                         get_act_layer, make_divisible, to_ntuple,
++                         trunc_normal_)
+ from torch.utils.checkpoint import checkpoint
+ 
+-from timm.layers import (
+-    trunc_normal_,
+-    AvgPool2dSame,
+-    DropPath,
+-    Mlp,
+-    GlobalResponseNormMlp,
+-    LayerNorm2d,
+-    LayerNorm,
+-    create_conv2d,
+-    get_act_layer,
+-    make_divisible,
+-    to_ntuple,
+-)
+-
+ 
+ def get_num_layer_for_convnext(var_name):
+     """
+diff --git a/unidepth/models/backbones/convnext2.py b/unidepth/models/backbones/convnext2.py
+index 7935381..74d5bbf 100644
+--- a/unidepth/models/backbones/convnext2.py
++++ b/unidepth/models/backbones/convnext2.py
+@@ -1,7 +1,7 @@
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+-from timm.models.layers import trunc_normal_, DropPath
++from timm.models.layers import DropPath, trunc_normal_
+ 
+ 
+ def get_num_layer_for_convnext_single(var_name, depths):
+diff --git a/unidepth/models/backbones/dinov2.py b/unidepth/models/backbones/dinov2.py
+index 2048e42..726846d 100644
+--- a/unidepth/models/backbones/dinov2.py
++++ b/unidepth/models/backbones/dinov2.py
+@@ -1,21 +1,15 @@
+-from functools import partial
+-import math
+ import logging
+-from typing import Sequence, Callable
++import math
++from functools import partial
++from typing import Callable, Sequence
+ 
+ import torch
+ import torch.nn as nn
+ from torch.nn.init import trunc_normal_
+ 
+-from .metadinov2 import (
+-    Mlp,
+-    PatchEmbed,
+-    SwiGLUFFNFused,
+-    MemEffAttention,
+-    Attention,
+-    NestedTensorBlock as Block,
+-)
+-
++from .metadinov2 import Attention, MemEffAttention, Mlp
++from .metadinov2 import NestedTensorBlock as Block
++from .metadinov2 import PatchEmbed, SwiGLUFFNFused
+ 
+ _DINOV2_BASE_URL = "https://dl.fbaipublicfiles.com/dinov2"
+ logger = logging.getLogger("dinov2")
+diff --git a/unidepth/models/backbones/metadinov2/__init__.py b/unidepth/models/backbones/metadinov2/__init__.py
+index dd9d075..e9efd71 100644
+--- a/unidepth/models/backbones/metadinov2/__init__.py
++++ b/unidepth/models/backbones/metadinov2/__init__.py
+@@ -4,9 +4,9 @@
+ # This source code is licensed under the license found in the
+ # LICENSE file in the root directory of this source tree.
+ 
++from .attention import Attention, MemEffAttention
++from .block import NestedTensorBlock
+ from .dino_head import DINOHead
+ from .mlp import Mlp
+ from .patch_embed import PatchEmbed
+ from .swiglu_ffn import SwiGLUFFN, SwiGLUFFNFused
+-from .block import NestedTensorBlock
+-from .attention import MemEffAttention, Attention
+diff --git a/unidepth/models/backbones/metadinov2/attention.py b/unidepth/models/backbones/metadinov2/attention.py
+index 38efc12..cf3c886 100644
+--- a/unidepth/models/backbones/metadinov2/attention.py
++++ b/unidepth/models/backbones/metadinov2/attention.py
+@@ -10,15 +10,14 @@
+ 
+ import logging
+ 
+-from torch import Tensor
+ import torch.nn as nn
+-
++from torch import Tensor
+ 
+ logger = logging.getLogger("dinov2")
+ 
+ 
+ try:
+-    from xformers.ops import memory_efficient_attention, unbind, fmha
++    from xformers.ops import fmha, memory_efficient_attention, unbind
+ 
+     XFORMERS_AVAILABLE = True
+ except ImportError:
+diff --git a/unidepth/models/backbones/metadinov2/block.py b/unidepth/models/backbones/metadinov2/block.py
+index 2ea9ada..801f8f6 100644
+--- a/unidepth/models/backbones/metadinov2/block.py
++++ b/unidepth/models/backbones/metadinov2/block.py
+@@ -9,7 +9,7 @@
+ #   https://github.com/rwightman/pytorch-image-models/tree/master/timm/layers/patch_embed.py
+ 
+ import logging
+-from typing import Callable, List, Any, Tuple, Dict
++from typing import Any, Callable, Dict, List, Tuple
+ 
+ import torch
+ import torch.nn as nn
+@@ -19,13 +19,11 @@
+ from .layer_scale import LayerScale
+ from .mlp import Mlp
+ 
+-
+ logger = logging.getLogger("dinov2")
+ 
+ 
+ try:
+-    from xformers.ops import fmha
+-    from xformers.ops import scaled_index_add, index_select_cat
++    from xformers.ops import fmha, index_select_cat, scaled_index_add
+ 
+     XFORMERS_AVAILABLE = True
+ except ImportError:
+diff --git a/unidepth/models/backbones/metadinov2/layer_scale.py b/unidepth/models/backbones/metadinov2/layer_scale.py
+index 08c2947..40d18b5 100644
+--- a/unidepth/models/backbones/metadinov2/layer_scale.py
++++ b/unidepth/models/backbones/metadinov2/layer_scale.py
+@@ -9,8 +9,8 @@
+ from typing import Union
+ 
+ import torch
+-from torch import Tensor
+ import torch.nn as nn
++from torch import Tensor
+ 
+ 
+ class LayerScale(nn.Module):
+diff --git a/unidepth/models/backbones/metadinov2/patch_embed.py b/unidepth/models/backbones/metadinov2/patch_embed.py
+index 837f952..e5a56c0 100644
+--- a/unidepth/models/backbones/metadinov2/patch_embed.py
++++ b/unidepth/models/backbones/metadinov2/patch_embed.py
+@@ -10,8 +10,8 @@
+ 
+ from typing import Callable, Optional, Tuple, Union
+ 
+-from torch import Tensor
+ import torch.nn as nn
++from torch import Tensor
+ 
+ 
+ def make_2tuple(x):
+diff --git a/unidepth/models/backbones/metadinov2/swiglu_ffn.py b/unidepth/models/backbones/metadinov2/swiglu_ffn.py
+index b3324b2..e82999e 100644
+--- a/unidepth/models/backbones/metadinov2/swiglu_ffn.py
++++ b/unidepth/models/backbones/metadinov2/swiglu_ffn.py
+@@ -6,8 +6,8 @@
+ 
+ from typing import Callable, Optional
+ 
+-from torch import Tensor, nn
+ import torch.nn.functional as F
++from torch import Tensor, nn
+ 
+ 
+ class SwiGLUFFN(nn.Module):
+diff --git a/unidepth/models/encoder.py b/unidepth/models/encoder.py
+index 5ceddea..319e21c 100644
+--- a/unidepth/models/encoder.py
++++ b/unidepth/models/encoder.py
+@@ -1,7 +1,7 @@
+ import torch
+ import torch.nn as nn
+ 
+-from unidepth.models.backbones import ConvNeXtV2, _make_dinov2_model, ConvNeXt
++from unidepth.models.backbones import ConvNeXt, ConvNeXtV2, _make_dinov2_model
+ 
+ 
+ class ModelWrap(nn.Module):
+@@ -110,10 +110,11 @@ def convnext_large_pt(config, **kwargs):
+         use_checkpoint=config.get("use_checkpoint", False),
+         **kwargs,
+     )
+-    from unidepth.models.backbones.convnext import HF_URL, checkpoint_filter_fn
+     from huggingface_hub import hf_hub_download
+     from huggingface_hub.utils import disable_progress_bars
+ 
++    from unidepth.models.backbones.convnext import HF_URL, checkpoint_filter_fn
++
+     disable_progress_bars()
+     repo_id, filename = HF_URL["convnext_large_pt"]
+     state_dict = torch.load(hf_hub_download(repo_id=repo_id, filename=filename))
+@@ -141,7 +142,7 @@ def dinov2_vits14(config, pretrained: bool = True, **kwargs):
+     """
+     vit = _make_dinov2_model(
+         arch_name="vit_small",
+-        pretrained=pretrained,
++        pretrained=config["pretrained"],
+         output_idx=config.get("output_idx", [3, 6, 9, 12]),
+         checkpoint=config.get("use_checkpoint", False),
+         drop_path_rate=config.get("drop_path", 0.0),
+@@ -160,7 +161,7 @@ def dinov2_vitb14(config, pretrained: bool = True, **kwargs):
+     """
+     vit = _make_dinov2_model(
+         arch_name="vit_base",
+-        pretrained=pretrained,
++        pretrained=config["pretrained"],
+         output_idx=config.get("output_idx", [3, 6, 9, 12]),
+         checkpoint=config.get("use_checkpoint", False),
+         drop_path_rate=config.get("drop_path", 0.0),
+diff --git a/unidepth/models/unidepthv1/decoder.py b/unidepth/models/unidepthv1/decoder.py
+index 9592f93..6448d3a 100644
+--- a/unidepth/models/unidepthv1/decoder.py
++++ b/unidepth/models/unidepthv1/decoder.py
+@@ -5,25 +5,17 @@
+ 
+ from typing import List, Tuple
+ 
+-from einops import rearrange
+-from timm.models.layers import trunc_normal_
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
++from einops import rearrange
++from timm.models.layers import trunc_normal_
+ 
+-from unidepth.layers import (
+-    MLP,
+-    AttentionBlock,
+-    NystromBlock,
+-    PositionEmbeddingSine,
+-    ConvUpsample,
+-)
+-from unidepth.utils.sht import rsh_cart_8
+-from unidepth.utils.geometric import (
+-    generate_rays,
+-    flat_interpolate,
+-)
++from unidepth.layers import (MLP, AttentionBlock, ConvUpsample, NystromBlock,
++                             PositionEmbeddingSine)
++from unidepth.utils.geometric import flat_interpolate, generate_rays
+ from unidepth.utils.misc import max_stack
++from unidepth.utils.sht import rsh_cart_8
+ 
+ 
+ class ListAdapter(nn.Module):
+diff --git a/unidepth/models/unidepthv1/unidepthv1.py b/unidepth/models/unidepthv1/unidepthv1.py
+index cd14499..e02be9e 100644
+--- a/unidepth/models/unidepthv1/unidepthv1.py
++++ b/unidepth/models/unidepthv1/unidepthv1.py
+@@ -3,9 +3,9 @@
+ Licensed under the CC-BY NC 4.0 license (http://creativecommons.org/licenses/by-nc/4.0/)
+ """
+ 
+-from math import ceil
+-from copy import deepcopy
+ import importlib
++from copy import deepcopy
++from math import ceil
+ 
+ import torch
+ import torch.nn as nn
+@@ -14,15 +14,13 @@
+ from einops import rearrange
+ from huggingface_hub import PyTorchModelHubMixin
+ 
+-from unidepth.utils.geometric import (
+-    generate_rays,
+-    spherical_zbuffer_to_euclidean,
+-)
+-from unidepth.utils.misc import get_params
+-from unidepth.utils.distributed import is_main_process
+-from unidepth.utils.constants import IMAGENET_DATASET_MEAN, IMAGENET_DATASET_STD
+ from unidepth.models.unidepthv1.decoder import Decoder
+-
++from unidepth.utils.constants import (IMAGENET_DATASET_MEAN,
++                                      IMAGENET_DATASET_STD)
++from unidepth.utils.distributed import is_main_process
++from unidepth.utils.geometric import (generate_rays,
++                                      spherical_zbuffer_to_euclidean)
++from unidepth.utils.misc import get_params
+ 
+ MAP_BACKBONES = {"ViTL14": "vitl14", "ConvNextL": "cnvnxtl"}
+ 
+@@ -307,7 +305,7 @@ def build(self, config):
+             **config["training"],
+             **config["data"],
+             **config["model"]["pixel_encoder"],
+-            "interpolate_offset": 0.1
++            "interpolate_offset": 0.1,
+         }
+         pixel_encoder = pixel_encoder_factory(pixel_encoder_config)
+ 
+diff --git a/unidepth/models/unidepthv2/decoder.py b/unidepth/models/unidepthv2/decoder.py
+index 26355fa..dce6e5a 100644
+--- a/unidepth/models/unidepthv2/decoder.py
++++ b/unidepth/models/unidepthv2/decoder.py
+@@ -1,24 +1,13 @@
+-"""
+-Author: Luigi Piccinelli
+-Licensed under the CC-BY NC 4.0 license (http://creativecommons.org/licenses/by-nc/4.0/)
+-"""
+-
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+-
+ from einops import rearrange
+ from timm.models.layers import trunc_normal_
+ 
+-from unidepth.layers import (
+-    MLP,
+-    AttentionBlock,
+-    NystromBlock,
+-    PositionEmbeddingSine,
+-    ConvUpsampleShuffle,
+-)
++from unidepth.layers import (MLP, AttentionBlock, ConvUpsampleShuffleResidual,
++                             NystromBlock, PositionEmbeddingSine)
++from unidepth.utils.geometric import flat_interpolate, generate_rays
+ from unidepth.utils.positional_embedding import generate_fourier_features
+-from unidepth.utils.geometric import generate_rays, flat_interpolate
+ 
+ 
+ class ListAdapter(nn.Module):
+@@ -44,6 +33,7 @@ class CameraHead(nn.Module):
+     def __init__(
+         self,
+         hidden_dim: int,
++        num_heads: int = 8,
+         expansion: int = 4,
+         dropout: float = 0.0,
+         **kwargs,
+@@ -195,9 +185,7 @@ def __init__(
+         self.ups = nn.ModuleList([])
+         self.process_layers = nn.ModuleList([])
+         self.norms, self.out_layers = nn.ModuleList([]), nn.ModuleList([])
+-        self.confidence_norms, self.confidence_out_layers = nn.ModuleList(
+-            []
+-        ), nn.ModuleList([])
++        self.depth_mlp, self.confidence_mlp = nn.ModuleList([]), nn.ModuleList([])
+         for i, depth in enumerate(depths):
+             blk_lst = nn.ModuleList([])
+             for _ in range(depth):
+@@ -212,21 +200,33 @@ def __init__(
+             self.process_layers.append(blk_lst)
+             self.rays_layers.append(nn.Linear(camera_dim + 3, hidden_dim // int(2**i)))
+             self.ups.append(
+-                ConvUpsampleShuffle(
++                ConvUpsampleShuffleResidual(
+                     hidden_dim // int(2**i),
+                     expansion=expansion,
+                     kernel_size=7,
+                     num_layers=2,
+                 )
+             )
+-            self.norms.append(nn.LayerNorm(hidden_dim // int(2 ** (i + 1))))
+-            self.out_layers.append(
+-                nn.Conv2d(hidden_dim // int(2 ** (i + 1)), 1, 3, padding=1)
++            self.depth_mlp.append(
++                MLP(
++                    input_dim=hidden_dim // int(2 ** (i + 1)),
++                    output_dim=16,
++                    expansion=1,
++                )
+             )
+-            self.confidence_norms.append(nn.LayerNorm(hidden_dim // int(2 ** (i + 1))))
+-            self.confidence_out_layers.append(
+-                nn.Conv2d(hidden_dim // int(2 ** (i + 1)), 1, 3, padding=1)
++            self.confidence_mlp.append(
++                MLP(
++                    input_dim=hidden_dim // int(2 ** (i + 1)),
++                    output_dim=16,
++                    expansion=1,
++                )
+             )
++        self.to_depth = nn.Conv2d(
++            16 * len(depths), 1, 7, padding=3, padding_mode="reflect"
++        )
++        self.to_confidence = nn.Conv2d(
++            16 * len(depths), 1, 7, padding=3, padding_mode="reflect"
++        )
+ 
+     def set_original_shapes(self, shapes: tuple[int, int]):
+         self.original_shapes = shapes
+@@ -255,9 +255,8 @@ def project_rays(self, rays, shapes):
+         return embedded_rays
+ 
+     def decode_depth(self, latents_16, rays, shapes):
+-        dtype = latents_16.dtype
+         latents = latents_16
+-        out_features, confidences, outs = [], [], []
++        out_features, depths, confidences = [], [], []
+         for i, (up, layers, rays_embedding) in enumerate(
+             zip(self.ups, self.process_layers, rays)
+         ):
+@@ -279,48 +278,32 @@ def decode_depth(self, latents_16, rays, shapes):
+             )
+             out_features.append(out)
+ 
+-        for i, (norm, out_layer, features) in enumerate(
+-            zip(self.norms[::-1], self.out_layers[::-1], out_features[::-1])
++        # aggregate output and project to depth
++        for i, (layer, features) in enumerate(
++            zip(self.depth_mlp[::-1], out_features[::-1])
+         ):
+-            features = norm(features)
+-            out_d = out_layer(features.permute(0, 3, 1, 2))
+-            outs.append(out_d)
+-        out = sum(
+-            F.interpolate(
+-                x,
+-                size=outs[0].shape[-2:],
+-                mode="bilinear",
+-            )
+-            for x in outs
+-        )
+-        out = out / len(outs)
+-        # jit complains, fix as list (loose dyn input)
+-        out_shapes = [int(s) for s in out.shape[1:]]
+-        out = F.layer_norm(out.float(), out_shapes)
+-        out = out.clamp(-10.0, 10.0).exp().to(dtype, non_blocking=True)
+-
+-        for i, (norm, out_layer, features) in enumerate(
+-            zip(
+-                self.confidence_norms[::-1],
+-                self.confidence_out_layers[::-1],
+-                out_features[::-1],
++            out_depth_features = layer(features).permute(0, 3, 1, 2)
++            out_depth_features = F.interpolate(
++                out_depth_features, size=self.original_shapes, mode="bilinear"
+             )
++            depths.append(out_depth_features)
++        logdepth = self.to_depth(torch.cat(depths, dim=1))
++
++        # aggregate output and project to confidences
++        for i, (layer, features) in enumerate(
++            zip(self.confidence_mlp[::-1], out_features[::-1])
+         ):
+-            features = norm(features)
+-            out_c = out_layer(features.permute(0, 3, 1, 2))
+-            confidences.append(out_c)
+-        confidence = sum(
+-            F.interpolate(
+-                x,
+-                size=confidences[0].shape[-2:],
+-                mode="bilinear",
++            out_conf_features = layer(features).permute(0, 3, 1, 2)
++            out_conf_features = F.interpolate(
++                out_conf_features, size=self.original_shapes, mode="bilinear"
+             )
+-            for x in confidences
+-        )
+-        confidence = confidence / len(confidences)
++            confidences.append(out_conf_features)
++        confidence = self.to_confidence(torch.cat(confidences, dim=1))
++
++        # apply sigmoid ot get conf in [0, 1]
+         confidence = torch.sigmoid(confidence)
+ 
+-        return out, confidence
++        return logdepth, confidence
+ 
+     def init_latents(self, features, shapes):
+         # Generate latents with init as pooled features
+@@ -355,9 +338,9 @@ def forward(
+         latents_16 = self.prompt_camera(latents_16, context=rays_embeddings[0])
+ 
+         # Decode depth
+-        out = self.decode_depth(latents_16, rays_embeddings, shapes)
++        logdepth, confidence = self.decode_depth(latents_16, rays_embeddings, shapes)
+ 
+-        return out
++        return logdepth, confidence, latents_16
+ 
+ 
+ class Decoder(nn.Module):
+@@ -445,6 +428,7 @@ def run_global(self, cls_tokens, features, rays):
+     def forward(self, inputs, image_metas) -> torch.Tensor:
+         B, C, H, W = inputs["image"].shape
+         device = inputs["image"].device
++        dtype = inputs["image"].dtype
+ 
+         # get features in b n d format
+         # level shapes, the shape per level, for swin like [[128, 128], [64, 64],...], for vit [[32,32]] -> mult times resolutions
+@@ -512,22 +496,27 @@ def forward(self, inputs, image_metas) -> torch.Tensor:
+         # run bulk of the model
+         self.depth_layer.set_shapes(common_shape)
+         self.depth_layer.set_original_shapes((H, W))
+-        out_normalized, confidence = self.depth_layer(
++        logdepth, confidence, depth_features = self.depth_layer(
+             features=features,
+             rays_hr=rays,
+             pos_embed=pos_embed,
+             level_embed=level_embed,
+         )
+-        # shift is scale invariant if we do (x + mu) * sigma
+-        out = (out_normalized + shift) * scale
++        logdepth = logdepth.to(torch.float32, non_blocking=True)
++
++        # norm in log space, why performs better?
++        depth_normalized = F.layer_norm(logdepth, logdepth.shape[1:]).exp()
++
++        depth = (
++            depth_normalized + shift
++        ) * scale  # shift is scale invariant if we do (x + mu) * sigma
++        depth = F.softplus(depth, beta=10.0).to(dtype, non_blocking=True)
+ 
+         outputs = {
+-            "depth": out.clamp(min=1e-3),
+-            "depth_ssi": out_normalized,
++            "depth": depth,
+             "confidence": confidence,
++            "depth_features": depth_features,
+             "K": intrinsics,
+-            "scale_shift": (scale, shift),
+-            "rays": rays,
+         }
+         return outputs
+ 
+diff --git a/unidepth/models/unidepthv2/decoder_old.py b/unidepth/models/unidepthv2/decoder_old.py
+new file mode 100644
+index 0000000..1d0bf42
+--- /dev/null
++++ b/unidepth/models/unidepthv2/decoder_old.py
+@@ -0,0 +1,588 @@
++"""
++Author: Luigi Piccinelli
++Licensed under the CC-BY NC 4.0 license (http://creativecommons.org/licenses/by-nc/4.0/)
++"""
++
++import torch
++import torch.nn as nn
++import torch.nn.functional as F
++from einops import rearrange
++from timm.models.layers import trunc_normal_
++
++from unidepth.layers import (MLP, AttentionBlock, ConvUpsampleShuffle,
++                             NystromBlock, PositionEmbeddingSine)
++from unidepth.utils.geometric import flat_interpolate, generate_rays
++from unidepth.utils.positional_embedding import generate_fourier_features
++
++
++class ListAdapter(nn.Module):
++    def __init__(self, input_dims: list[int], hidden_dim: int):
++        super().__init__()
++        self.input_adapters = nn.ModuleList([])
++        self.num_chunks = len(input_dims)
++        self.checkpoint = True
++        for input_dim in input_dims:
++            self.input_adapters.append(
++                nn.Sequential(
++                    nn.LayerNorm(input_dim), nn.Linear(input_dim, hidden_dim), nn.GELU()
++                )
++            )
++
++    def forward(self, x: torch.Tensor, splits: torch.Tensor) -> torch.Tensor:
++        xs = torch.split(x, splits.int().tolist(), dim=-1)
++        xs = [adapter(x) for x, adapter in zip(xs, self.input_adapters)]
++        return torch.cat(xs, dim=-1)
++
++
++class CameraHead(nn.Module):
++    def __init__(
++        self,
++        hidden_dim: int,
++        expansion: int = 4,
++        dropout: float = 0.0,
++        **kwargs,
++    ):
++        super().__init__()
++        self.aggregate1 = AttentionBlock(
++            hidden_dim, num_heads=1, expansion=expansion, dropout=dropout
++        )
++        self.aggregate2 = AttentionBlock(
++            hidden_dim, num_heads=1, expansion=expansion, dropout=dropout
++        )
++        self.latents_pos = nn.Parameter(
++            torch.randn(1, 4, hidden_dim), requires_grad=True
++        )
++        self.in_features = MLP(hidden_dim, expansion=2, dropout=dropout)
++        self.project_cls = MLP(hidden_dim, dropout=dropout)
++        self.out = MLP(hidden_dim, expansion=2, dropout=0.0, output_dim=1)
++
++    def fill_intrinsics(self, x):
++        camera_intrinsics = torch.zeros(
++            x.shape[0], 3, 3, device=x.device, requires_grad=False
++        )
++        camera_intrinsics[:, 0, 0] = x[:, 0].exp()
++        camera_intrinsics[:, 1, 1] = x[:, 1].exp()
++        camera_intrinsics[:, 0, 2] = x[:, 2].sigmoid()
++        camera_intrinsics[:, 1, 2] = x[:, 3].sigmoid()
++        camera_intrinsics[:, 2, 2] = 1.0
++        return camera_intrinsics
++
++    def forward(self, features, cls_tokens, pos_embed) -> torch.Tensor:
++        features = features.unbind(dim=-1)
++        cls_tokens = self.project_cls(cls_tokens)
++        latents_pos = self.latents_pos.expand(cls_tokens.shape[0], -1, -1)
++        features = self.in_features(torch.cat(features, dim=1) + pos_embed)
++        features = torch.cat((features, cls_tokens), dim=1)
++        cls_tokens = self.aggregate1(
++            cls_tokens, context=features, pos_embed=latents_pos
++        )
++        cls_tokens = self.aggregate2(
++            cls_tokens, context=features, pos_embed=latents_pos
++        )
++
++        # project to intrinsics
++        x = self.out(cls_tokens).squeeze(-1)
++        camera_intrinsics = self.fill_intrinsics(x)
++
++        return camera_intrinsics
++
++    def set_shapes(self, shapes: tuple[int, int]):
++        self.shapes = shapes
++
++
++class GlobalHead(nn.Module):
++    def __init__(
++        self,
++        hidden_dim: int,
++        camera_dim: int,
++        expansion: int = 4,
++        dropout: float = 0.0,
++        **kwargs,
++    ):
++        super().__init__()
++        self.camera_dim = camera_dim
++        self.in_features = nn.Linear(hidden_dim, hidden_dim)
++        self.project_rays = nn.Linear(camera_dim + 3, hidden_dim)
++        self.aggregate1 = AttentionBlock(
++            hidden_dim, num_heads=1, expansion=expansion, dropout=dropout
++        )
++        self.aggregate2 = AttentionBlock(
++            hidden_dim, num_heads=1, expansion=expansion, dropout=dropout
++        )
++        self.project_cls = MLP(hidden_dim, dropout=dropout)
++        self.out = MLP(hidden_dim, expansion=2, dropout=0.0, output_dim=1)
++
++    def embed_rays(self, rays, shapes):
++        rays_embedding = flat_interpolate(rays, old=self.original_shapes, new=shapes)
++        rays_embedding = F.normalize(rays_embedding, dim=-1)
++        rays_embedding = generate_fourier_features(
++            rays_embedding,
++            dim=self.camera_dim,
++            max_freq=max(shapes) // 2,
++            use_log=True,
++            cat_orig=True,
++        )
++        return rays_embedding
++
++    def set_original_shapes(self, shapes: tuple[int, int]):
++        self.original_shapes = shapes
++
++    def set_shapes(self, shapes: tuple[int, int]):
++        self.shapes = shapes
++
++    def get_scaleshift(self, x):
++        scale, shift = torch.chunk(x, 2, dim=1)
++        scale = scale.exp().reshape(-1, 1, 1, 1)
++        shift = shift.reshape(-1, 1, 1, 1)
++        return scale, shift
++
++    def forward(self, features, cls_tokens, rays) -> torch.Tensor:
++        features = features.unbind(dim=-1)
++        cls_tokens = self.project_cls(cls_tokens)
++        rays_embedding = self.project_rays(self.embed_rays(rays, self.shapes))
++        rays_embedding = rays_embedding.repeat(1, len(features), 1)
++        features = self.in_features(torch.cat(features, dim=1) + rays_embedding)
++        features = torch.cat((features, cls_tokens), dim=1)
++        cls_tokens = self.aggregate1(cls_tokens, context=features)
++        cls_tokens = self.aggregate2(cls_tokens, context=features)
++        x = self.out(cls_tokens).squeeze(-1)
++        scale, shift = self.get_scaleshift(x)
++        return scale, shift
++
++
++class DepthHead(nn.Module):
++    def __init__(
++        self,
++        hidden_dim: int,
++        num_heads: int = 8,
++        expansion: int = 4,
++        depths: int | list[int] = 4,
++        checkpoint: bool = True,
++        camera_dim: int = 256,
++        num_resolutions: int = 4,
++        dropout: float = 0.0,
++        **kwargs,
++    ) -> None:
++        super().__init__()
++        self.checkpoint = checkpoint
++        self.camera_dim = camera_dim
++        self.skip_depth = False
++
++        self.to_latents = MLP(hidden_dim, expansion=2, dropout=dropout)
++        self.features_channel_cat = nn.Linear(hidden_dim * num_resolutions, hidden_dim)
++        self.aggregate_16 = AttentionBlock(
++            hidden_dim,
++            num_heads=1,
++            expansion=expansion,
++            dropout=dropout,
++            context_dim=hidden_dim,
++        )
++        self.prompt_camera = AttentionBlock(
++            hidden_dim,
++            num_heads=1,
++            expansion=expansion,
++            dropout=dropout,
++            context_dim=hidden_dim,
++        )
++
++        self.rays_layers = nn.ModuleList([])
++        self.ups = nn.ModuleList([])
++        self.process_layers = nn.ModuleList([])
++        self.norms, self.out_layers = nn.ModuleList([]), nn.ModuleList([])
++        self.confidence_norms, self.confidence_out_layers = nn.ModuleList(
++            []
++        ), nn.ModuleList([])
++        for i, depth in enumerate(depths):
++            blk_lst = nn.ModuleList([])
++            for _ in range(depth):
++                blk_lst.append(
++                    NystromBlock(
++                        hidden_dim // int(2**i),
++                        num_heads=num_heads // int(2**i),
++                        expansion=expansion,
++                        dropout=dropout,
++                    )
++                )
++            self.process_layers.append(blk_lst)
++            self.rays_layers.append(nn.Linear(camera_dim + 3, hidden_dim // int(2**i)))
++            self.ups.append(
++                ConvUpsampleShuffle(
++                    hidden_dim // int(2**i),
++                    expansion=expansion,
++                    kernel_size=7,
++                    num_layers=2,
++                )
++            )
++            self.norms.append(nn.LayerNorm(hidden_dim // int(2 ** (i + 1))))
++            self.out_layers.append(
++                nn.Conv2d(hidden_dim // int(2 ** (i + 1)), 1, 3, padding=1)
++            )
++            self.confidence_norms.append(nn.LayerNorm(hidden_dim // int(2 ** (i + 1))))
++            self.confidence_out_layers.append(
++                nn.Conv2d(hidden_dim // int(2 ** (i + 1)), 1, 3, padding=1)
++            )
++
++    def set_original_shapes(self, shapes: tuple[int, int]):
++        self.original_shapes = shapes
++
++    def set_shapes(self, shapes: tuple[int, int]):
++        self.shapes = shapes
++
++    def embed_rays(self, rays, shapes):
++        rays_embedding = flat_interpolate(rays, old=self.original_shapes, new=shapes)
++        rays_embedding = F.normalize(rays_embedding, dim=-1)
++        rays_embedding = generate_fourier_features(
++            rays_embedding,
++            dim=self.camera_dim,
++            max_freq=max(shapes) // 2,
++            use_log=True,
++            cat_orig=True,
++        )
++        return rays_embedding
++
++    def project_rays(self, rays, shapes):
++        embedded_rays = []
++        for i, layer in enumerate(self.rays_layers):
++            embedded_rays.append(
++                layer(self.embed_rays(rays, [(2**i) * x for x in shapes]))
++            )
++        return embedded_rays
++
++    def decode_depth(self, latents_16, rays, shapes):
++        dtype = latents_16.dtype
++        latents = latents_16
++        out_features, confidences, outs = [], [], []
++        for i, (up, layers, rays_embedding) in enumerate(
++            zip(self.ups, self.process_layers, rays)
++        ):
++            for layer in layers:
++                latents = layer(latents, pos_embed=rays_embedding)
++            latents = up(
++                rearrange(
++                    latents + rays_embedding,
++                    "b (h w) c -> b c h w",
++                    h=shapes[0] * int(2**i),
++                    w=shapes[1] * int(2**i),
++                ).contiguous()
++            )
++            out = rearrange(
++                latents,
++                "b (h w) c -> b h w c",
++                h=shapes[0] * int(2 ** (1 + i)),
++                w=shapes[1] * int(2 ** (1 + i)),
++            )
++            out_features.append(out)
++
++        for i, (norm, out_layer, features) in enumerate(
++            zip(self.norms[::-1], self.out_layers[::-1], out_features[::-1])
++        ):
++            features = norm(features)
++            out_d = out_layer(features.permute(0, 3, 1, 2))
++            outs.append(out_d)
++        out = sum(
++            F.interpolate(
++                x,
++                size=outs[0].shape[-2:],
++                mode="bilinear",
++            )
++            for x in outs
++        )
++        out = out / len(outs)
++        # jit complains, fix as list (loose dyn input)
++        out_shapes = [int(s) for s in out.shape[1:]]
++        out = F.layer_norm(out.float(), out_shapes)
++        out = out.clamp(-10.0, 10.0).exp().to(dtype, non_blocking=True)
++
++        for i, (norm, out_layer, features) in enumerate(
++            zip(
++                self.confidence_norms[::-1],
++                self.confidence_out_layers[::-1],
++                out_features[::-1],
++            )
++        ):
++            features = norm(features)
++            out_c = out_layer(features.permute(0, 3, 1, 2))
++            confidences.append(out_c)
++        confidence = sum(
++            F.interpolate(
++                x,
++                size=confidences[0].shape[-2:],
++                mode="bilinear",
++            )
++            for x in confidences
++        )
++        confidence = confidence / len(confidences)
++        confidence = torch.sigmoid(confidence)
++
++        return out, confidence
++
++    def init_latents(self, features, shapes):
++        # Generate latents with init as pooled features
++        features_channels = torch.cat(features, dim=-1)
++        features_16 = self.features_channel_cat(features_channels)
++        latents_16 = features_16 + self.to_latents(
++            flat_interpolate(features_16, old=self.shapes, new=shapes, antialias=False)
++        )
++        return latents_16
++
++    def forward(
++        self, features: torch.Tensor, rays_hr: torch.Tensor, pos_embed, level_embed
++    ) -> torch.Tensor:
++        B = features.shape[0]
++        features = features.unbind(dim=-1)
++        shapes = self.shapes
++
++        # camera_embedding
++        rays_embeddings = self.project_rays(rays_hr, shapes)
++
++        # Init latents
++        init_latents_16 = self.init_latents(features, shapes)
++
++        # Aggregate features: F -> D
++        latents_16 = self.aggregate_16(
++            init_latents_16,
++            context=torch.cat(features, dim=1),
++            pos_embed_context=pos_embed + level_embed,
++        )
++
++        # Aggregate camera: D -> D|E
++        latents_16 = self.prompt_camera(latents_16, context=rays_embeddings[0])
++
++        # Decode depth
++        out, confidence = self.decode_depth(latents_16, rays_embeddings, shapes)
++
++        return out, confidence, latents_16
++
++
++class Decoder(nn.Module):
++    def __init__(
++        self,
++        config,
++    ):
++        super().__init__()
++        self.build(config)
++        self.apply(self._init_weights)
++
++    def _init_weights(self, m):
++        if isinstance(m, nn.Linear):
++            trunc_normal_(m.weight, std=0.02)
++            if m.bias is not None:
++                nn.init.constant_(m.bias, 0)
++        elif isinstance(m, nn.Conv2d):
++            trunc_normal_(m.weight, std=0.02)
++            if m.bias is not None:
++                nn.init.constant_(m.bias, 0)
++        elif isinstance(m, nn.LayerNorm):
++            if m.bias is not None:
++                nn.init.constant_(m.bias, 0)
++            if m.weight is not None:
++                nn.init.constant_(m.weight, 1.0)
++
++    def get_adapted_features(self, features_flat, splits):
++        features_flat_cat = torch.cat(features_flat, dim=-1)
++        features_projected = self.input_adapter(
++            features_flat_cat, splits
++        )  # list [b hw c] shapes
++        features = torch.chunk(features_projected, len(splits), dim=-1)
++        return features
++
++    def run_camera(self, cls_tokens, features, pos_embed, original_shapes, rays_gt):
++        # get cls tokens projections
++        cls_tokens_splits = torch.tensor(
++            [x.shape[-1] for x in cls_tokens],
++            device=features.device,
++            requires_grad=False,
++            dtype=features.dtype,
++        )
++        cls_tokens = torch.cat(cls_tokens, dim=-1)
++        cls_tokens = self.camera_token_adapter(cls_tokens, cls_tokens_splits)
++        cls_tokens = torch.cat(
++            torch.chunk(cls_tokens, len(cls_tokens_splits), dim=-1), dim=1
++        )
++
++        # camera layer
++        intrinsics = self.camera_layer(
++            features=features, cls_tokens=cls_tokens, pos_embed=pos_embed
++        )
++        intrinsics[:, 0, 0] = max(original_shapes) / 2 * intrinsics[:, 0, 0]
++        intrinsics[:, 1, 1] = max(original_shapes) / 2 * intrinsics[:, 1, 1]
++        intrinsics[:, 0, 2] = intrinsics[:, 0, 2] * original_shapes[1]
++        intrinsics[:, 1, 2] = intrinsics[:, 1, 2] * original_shapes[0]
++
++        rays = (
++            rays_gt
++            if rays_gt is not None
++            else generate_rays(intrinsics, original_shapes)[0]
++        )
++        return intrinsics, rays
++
++    def run_global(self, cls_tokens, features, rays):
++        # get cls tokens projections
++        cls_tokens_splits = torch.tensor(
++            [x.shape[-1] for x in cls_tokens],
++            device=features.device,
++            requires_grad=False,
++            dtype=torch.float32,
++        )
++        cls_tokens = torch.cat(cls_tokens, dim=-1)
++        cls_tokens = self.global_token_adapter(cls_tokens, cls_tokens_splits)
++        cls_tokens = torch.cat(
++            torch.chunk(cls_tokens, len(cls_tokens_splits), dim=-1), dim=1
++        )
++
++        scale, shift = self.global_layer(
++            features=features, rays=rays, cls_tokens=cls_tokens
++        )
++
++        return scale, shift
++
++    def forward(self, inputs, image_metas) -> torch.Tensor:
++        B, C, H, W = inputs["image"].shape
++        device = inputs["image"].device
++
++        # get features in b n d format
++        # level shapes, the shape per level, for swin like [[128, 128], [64, 64],...], for vit [[32,32]] -> mult times resolutions
++        level_shapes = sorted(
++            list(set([tuple([x.shape[1], x.shape[2]]) for x in inputs["features"]]))
++        )[::-1]
++        if len(level_shapes) == 1:
++            level_shapes = level_shapes * self.num_resolutions
++        input_shapes = [
++            level_shapes[i]
++            for i, (start, end) in enumerate(self.slices_encoder)
++            for _ in range(end - start)
++        ]
++        common_shape = level_shapes[-2]
++
++        # input shapes repeat shapes for each level, times the amount of the layers:
++        features_flat = [
++            flat_interpolate(
++                rearrange(x, "b h w c -> b (h w) c"), old=input_shape, new=common_shape
++            )
++            for x, input_shape in zip(inputs["features"], input_shapes)
++        ]
++        features_splits = torch.tensor(
++            [x.shape[-1] for x in features_flat],
++            device=device,
++            requires_grad=False,
++            dtype=torch.float32,
++        )
++        features = self.get_adapted_features(features_flat, features_splits)
++        features = torch.stack(features, dim=-1)
++
++        # positional embeddings, spatial and level
++        level_embed = torch.cat(
++            [
++                self.level_embed_layer(self.level_embeds)[i : i + 1]
++                .unsqueeze(0)
++                .repeat(B, common_shape[0] * common_shape[1], 1)
++                for i in range(self.num_resolutions)
++            ],
++            dim=1,
++        )
++        dummy_tensor = torch.zeros(
++            B, 1, common_shape[0], common_shape[1], device=device, requires_grad=False
++        )
++        pos_embed = self.pos_embed(dummy_tensor)
++        pos_embed = rearrange(pos_embed, "b c h w -> b (h w) c").repeat(
++            1, self.num_resolutions, 1
++        )
++
++        self.camera_layer.set_shapes(common_shape)
++        intrinsics, rays = self.run_camera(
++            inputs["camera_tokens"],
++            features=features,
++            pos_embed=pos_embed + level_embed,
++            original_shapes=(H, W),
++            rays_gt=inputs.get("rays"),
++        )
++
++        self.global_layer.set_shapes(common_shape)
++        self.global_layer.set_original_shapes((H, W))
++        scale, shift = self.run_global(
++            inputs["global_tokens"], features=features, rays=rays
++        )
++
++        # run bulk of the model
++        self.depth_layer.set_shapes(common_shape)
++        self.depth_layer.set_original_shapes((H, W))
++        out_normalized, confidence, depth_features = self.depth_layer(
++            features=features,
++            rays_hr=rays,
++            pos_embed=pos_embed,
++            level_embed=level_embed,
++        )
++        # shift is scale invariant if we do (x + mu) * sigma
++        out = (out_normalized + shift) * scale
++
++        outputs = {
++            "depth": out.clamp(min=1e-3),
++            "confidence": confidence,
++            "K": intrinsics,
++            "rays": rays,
++            "depth_features": depth_features,
++        }
++        return outputs
++
++    @torch.jit.ignore
++    def no_weight_decay_keywords(self):
++        return {"latents_pos", "level_embeds"}
++
++    def build(self, config):
++        input_dims = config["model"]["pixel_encoder"]["embed_dims"]
++        hidden_dim = config["model"]["pixel_decoder"]["hidden_dim"]
++        expansion = config["model"]["expansion"]
++        num_heads = config["model"]["num_heads"]
++        dropout = config["model"]["pixel_decoder"]["dropout"]
++        depths_encoder = config["model"]["pixel_encoder"]["depths"]
++        depth = config["model"]["pixel_decoder"]["depths"]
++        depths_encoder = config["model"]["pixel_encoder"]["depths"]
++        self.downsample = 4
++        self.num_resolutions = len(depths_encoder)
++
++        self.slices_encoder = list(zip([d - 1 for d in depths_encoder], depths_encoder))
++        cls_token_input_dims = [input_dims[i] for i in [-1, -2, -3, -4]]
++        input_dims = [input_dims[d - 1] for d in depths_encoder]
++
++        # # camera layer
++        self.camera_layer = CameraHead(
++            hidden_dim=hidden_dim,
++            num_heads=num_heads,
++            expansion=expansion,
++            dropout=dropout,
++        )
++
++        # # scale shift layer
++        self.global_layer = GlobalHead(
++            hidden_dim=hidden_dim,
++            camera_dim=96,
++            num_heads=num_heads,
++            expansion=expansion,
++            dropout=dropout,
++        )
++
++        # # adapt from encoder features, just project
++        self.input_adapter = ListAdapter(input_dims, hidden_dim)
++        self.camera_token_adapter = ListAdapter(cls_token_input_dims, hidden_dim)
++        self.global_token_adapter = ListAdapter(cls_token_input_dims[:2], hidden_dim)
++
++        self.depth_layer = DepthHead(
++            hidden_dim=hidden_dim,
++            num_heads=num_heads,
++            expansion=expansion,
++            depths=depth,
++            dropout=dropout,
++            camera_dim=96,
++            num_resolutions=self.num_resolutions,
++        )
++
++        self.pos_embed = PositionEmbeddingSine(hidden_dim // 2, normalize=True)
++        self.level_embeds = nn.Parameter(
++            torch.randn(len(input_dims), hidden_dim), requires_grad=True
++        )
++        self.level_embed_layer = nn.Sequential(
++            nn.Linear(hidden_dim, hidden_dim),
++            nn.GELU(),
++            nn.Linear(hidden_dim, hidden_dim),
++            nn.LayerNorm(hidden_dim),
++        )
+diff --git a/unidepth/models/unidepthv2/export.py b/unidepth/models/unidepthv2/export.py
+index ce4d97b..5f0ece4 100644
+--- a/unidepth/models/unidepthv2/export.py
++++ b/unidepth/models/unidepthv2/export.py
+@@ -3,18 +3,17 @@
+ Licensed under the CC-BY NC 4.0 license (http://creativecommons.org/licenses/by-nc/4.0/)
+ """
+ 
+-import os
+-import json
+ import argparse
++import json
++import os
+ from math import ceil
+ 
++import huggingface_hub
+ import torch.nn.functional as F
+ import torch.onnx
+-import huggingface_hub
+-
+ 
+-from unidepth.utils.geometric import generate_rays
+ from unidepth.models.unidepthv2 import UniDepthV2
++from unidepth.utils.geometric import generate_rays
+ 
+ 
+ class UniDepthV2ONNX(UniDepthV2):
+diff --git a/unidepth/models/unidepthv2/unidepthv2.py b/unidepth/models/unidepthv2/unidepthv2.py
+index baf7b63..3aa41be 100644
+--- a/unidepth/models/unidepthv2/unidepthv2.py
++++ b/unidepth/models/unidepthv2/unidepthv2.py
+@@ -1,7 +1,7 @@
++import importlib
+ import warnings
+-from math import ceil
+ from copy import deepcopy
+-import importlib
++from math import ceil
+ 
+ import torch
+ import torch.nn as nn
+@@ -10,21 +10,14 @@
+ from einops import rearrange
+ from huggingface_hub import PyTorchModelHubMixin
+ 
+-from unidepth.utils.geometric import (
+-    generate_rays,
+-    spherical_zbuffer_to_euclidean,
+-)
+-from unidepth.utils.misc import (
+-    max_stack,
+-    mean_stack,
+-    first_stack,
+-    last_stack,
+-    softmax_stack,
+-)
+-from unidepth.utils.distributed import is_main_process
+-from unidepth.utils.constants import IMAGENET_DATASET_MEAN, IMAGENET_DATASET_STD
+ from unidepth.models.unidepthv2.decoder import Decoder
+-
++from unidepth.utils.constants import (IMAGENET_DATASET_MEAN,
++                                      IMAGENET_DATASET_STD)
++from unidepth.utils.distributed import is_main_process
++from unidepth.utils.geometric import (generate_rays,
++                                      spherical_zbuffer_to_euclidean)
++from unidepth.utils.misc import (first_stack, last_stack, max_stack,
++                                 mean_stack, softmax_stack)
+ 
+ STACKING_FNS = {
+     "max": max_stack,
+@@ -33,6 +26,7 @@
+     "last": last_stack,
+     "softmax": softmax_stack,
+ }
++RESOLUTION_LEVELS = 10
+ 
+ 
+ # inference helpers
+@@ -43,8 +37,34 @@ def _check_ratio(image_ratio, ratio_bounds):
+     ):
+         warnings.warn(
+             f"Input image ratio ({image_ratio:.3f}) is out of training "
+-            f"distribution: {ratio_bounds}. This may lead to unexpected results."
++            f"distribution: {ratio_bounds}. This may lead to unexpected results. "
++            f"Consider resizing/padding the image to match the training distribution."
++        )
++
++
++def _check_resolution(shape_constraints, resolution_level):
++    if resolution_level is None:
++        warnings.warn(
++            "Resolution level is not set. Using max resolution. "
++            "You can tradeoff resolution for speed by setting a number in [0,10]. "
++            "This can be achieved by setting model's `resolution_level` attribute."
++        )
++        resolution_level = RESOLUTION_LEVELS
++    pixel_bounds = sorted(shape_constraints["pixels_bounds_ori"])
++    pixel_range = pixel_bounds[-1] - pixel_bounds[0]
++    clipped_resolution_level = min(max(resolution_level, 0), RESOLUTION_LEVELS)
++    if clipped_resolution_level != resolution_level:
++        warnings.warn(
++            f"Resolution level {resolution_level} is out of bounds ([0,{RESOLUTION_LEVELS}]). "
++            f"Clipping to {clipped_resolution_level}."
+         )
++    shape_constraints["pixels_bounds"] = [
++        pixel_bounds[0]
++        + ceil(pixel_range * clipped_resolution_level / RESOLUTION_LEVELS),
++        pixel_bounds[0]
++        + ceil(pixel_range * clipped_resolution_level / RESOLUTION_LEVELS),
++    ]
++    return shape_constraints
+ 
+ 
+ def _get_closes_num_pixels(image_shape, pixels_bounds):
+@@ -52,12 +72,6 @@ def _get_closes_num_pixels(image_shape, pixels_bounds):
+     num_pixels = h * w
+     pixels_bounds = sorted(pixels_bounds)
+     num_pixels = max(min(num_pixels, pixels_bounds[1]), pixels_bounds[0])
+-    if num_pixels < pixels_bounds[1]:
+-        warnings.warn(
+-            f"Number of pixels ({num_pixels}) is lower than maximum: "
+-            f"{pixels_bounds[1]}. You can force it by setting "
+-            f"`shape_constraints` in UniDepthV2 `build` method."
+-        )
+     return num_pixels
+ 
+ 
+@@ -92,9 +106,6 @@ def _preprocess(rgbs, intrinsics, shapes, ratio):
+ 
+ def _postprocess(outs, ratio, original_shapes, mode="nearest-exact"):
+     outs["depth"] = F.interpolate(outs["depth"], size=original_shapes, mode=mode)
+-    outs["depth_ssi"] = F.interpolate(
+-        outs["depth_ssi"], size=original_shapes, mode=mode
+-    )
+     outs["confidence"] = F.interpolate(
+         outs["confidence"], size=original_shapes, mode="bilinear", antialias=True
+     )
+@@ -120,8 +131,9 @@ def __init__(
+     ):
+         super().__init__()
+         self.build(config)
+-        self.interpolation_mode = "nearest-exact"
++        self.interpolation_mode = "bilinear"
+         self.eps = eps
++        self.resolution_level = None
+ 
+     def forward(self, inputs, image_metas):
+         H, W = inputs["depth"].shape[-2:]
+@@ -165,13 +177,6 @@ def forward(self, inputs, image_metas):
+             align_corners=False,
+             antialias=True,
+         )
+-        predictions_normalized = F.interpolate(
+-            outs["depth_ssi"],
+-            size=(H, W),
+-            mode="bilinear",
+-            align_corners=False,
+-            antialias=True,
+-        )
+         confidence = F.interpolate(
+             outs["confidence"],
+             size=(H, W),
+@@ -187,15 +192,15 @@ def forward(self, inputs, image_metas):
+         outputs = {
+             "K": outs["K"],
+             "depth": predictions,
+-            "depth_ssi": predictions_normalized,
+             "confidence": confidence,
+-            "scale_shift": outs["scale_shift"],
+             "points": predictions_3d,
++            "depth_features": outs["depth_features"],
+         }
+         return outputs
+ 
+     @torch.no_grad()
+     def infer(self, rgbs: torch.Tensor, intrinsics=None):
++        shape_constraints = self.shape_constraints
+         if rgbs.ndim == 3:
+             rgbs = rgbs.unsqueeze(0)
+         if intrinsics is not None and intrinsics.ndim == 2:
+@@ -216,8 +221,11 @@ def infer(self, rgbs: torch.Tensor, intrinsics=None):
+                 std=IMAGENET_DATASET_STD,
+             )
+ 
++        # check resolution constraints: tradeoff resolution and speed
++        shape_constraints = _check_resolution(shape_constraints, self.resolution_level)
++
+         # get image shape
+-        (h, w), ratio = _shapes((H, W), self.shape_constraints)
++        (h, w), ratio = _shapes((H, W), shape_constraints)
+         rgbs, gt_intrinsics = _preprocess(
+             rgbs,
+             intrinsics,
+@@ -258,8 +266,6 @@ def infer(self, rgbs: torch.Tensor, intrinsics=None):
+         outs = _postprocess(outs, ratio, (H, W), mode=self.interpolation_mode)
+         pred_intrinsics = outs["K"]
+         depth = outs["depth"]
+-        depth_ssi = outs["depth_ssi"]
+-        scale_shift = outs["scale_shift"]
+         confidence = outs["confidence"]
+ 
+         # final 3D points backprojection
+@@ -275,8 +281,6 @@ def infer(self, rgbs: torch.Tensor, intrinsics=None):
+             "intrinsics": pred_intrinsics,
+             "points": points_3d,
+             "depth": depth,
+-            "depth_ssi": depth_ssi,
+-            "scale_shift": scale_shift,
+             "confidence": confidence,
+         }
+         return outputs
+@@ -341,10 +345,6 @@ def build(self, config):
+             zip([0, *pixel_encoder.depths[:-1]], pixel_encoder.depths)
+         )
+         self.shape_constraints = config["data"]["shape_constraints"]
+-
+-        # Force your own num pixels based on cost and performance!
+-        # NB: `num_pixels` is after dividing by `patch_size`
+-        # self.shape_constraints["pixels_bounds"] = ...
+-        # Example:
+-        # max_num_pixels = self.shape_constraints["pixels_bounds"][1]
+-        # self.shape_constraints["pixels_bounds"] = [max_num_pixels, max_num_pixels]
++        self.shape_constraints["pixels_bounds_ori"] = self.shape_constraints.get(
++            "pixels_bounds", [1400, 2400]
++        )
+diff --git a/unidepth/ops/__init__.py b/unidepth/ops/__init__.py
+index 412c242..eb25b2f 100644
+--- a/unidepth/ops/__init__.py
++++ b/unidepth/ops/__init__.py
+@@ -1,4 +1,4 @@
+-from .losses import SILog, MSE, SelfCons
++from .losses import MSE, SelfCons, SILog
+ from .scheduler import CosineScheduler
+ 
+ __all__ = [
+diff --git a/unidepth/ops/losses.py b/unidepth/ops/losses.py
+index 21cef3a..c082769 100644
+--- a/unidepth/ops/losses.py
++++ b/unidepth/ops/losses.py
+@@ -3,13 +3,12 @@
+ Licensed under the CC-BY NC 4.0 license (http://creativecommons.org/licenses/by-nc/4.0/)
+ """
+ 
+-from typing import Any, Optional, Dict, Tuple, List
++from typing import Any, Dict, List, Optional, Tuple
+ 
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+ 
+-
+ FNS = {
+     "sqrt": torch.sqrt,
+     "log": torch.log,
+diff --git a/unidepth/utils/__init__.py b/unidepth/utils/__init__.py
+index 4e31538..08d9035 100644
+--- a/unidepth/utils/__init__.py
++++ b/unidepth/utils/__init__.py
+@@ -1,16 +1,10 @@
+-from .evaluation_depth import eval_depth, DICT_METRICS
++from .distributed import (barrier, get_dist_info, get_rank, is_main_process,
++                          setup_multi_processes, setup_slurm,
++                          sync_tensor_across_gpus)
++from .evaluation_depth import DICT_METRICS, eval_depth
++from .geometric import spherical_zbuffer_to_euclidean, unproject_points
++from .misc import format_seconds, get_params, identity, remove_padding
+ from .visualization import colorize, image_grid, log_train_artifacts
+-from .misc import format_seconds, remove_padding, get_params, identity
+-from .distributed import (
+-    is_main_process,
+-    setup_multi_processes,
+-    setup_slurm,
+-    sync_tensor_across_gpus,
+-    barrier,
+-    get_rank,
+-    get_dist_info,
+-)
+-from .geometric import unproject_points, spherical_zbuffer_to_euclidean
+ 
+ __all__ = [
+     "eval_depth",
+diff --git a/unidepth/utils/constants.py b/unidepth/utils/constants.py
+index 7b23481..fb18fd1 100644
+--- a/unidepth/utils/constants.py
++++ b/unidepth/utils/constants.py
+@@ -4,6 +4,7 @@
+ """
+ 
+ import math
++
+ import torch
+ 
+ OPENAI_DATASET_MEAN = (0.48145466, 0.4578275, 0.40821073)
+diff --git a/unidepth/utils/distributed.py b/unidepth/utils/distributed.py
+index 9bd8a50..2b2f16f 100644
+--- a/unidepth/utils/distributed.py
++++ b/unidepth/utils/distributed.py
+@@ -5,15 +5,14 @@
+ 
+ import os
+ import platform
+-import warnings
+ import subprocess
++import warnings
+ 
+ import cv2
+-
+ import torch
+ import torch.utils.data.distributed
+-from torch import multiprocessing as mp
+ from torch import distributed as dist
++from torch import multiprocessing as mp
+ 
+ 
+ def is_dist_avail_and_initialized():
+diff --git a/unidepth/utils/ema_torch.py b/unidepth/utils/ema_torch.py
+index 9a37461..bea1d29 100644
+--- a/unidepth/utils/ema_torch.py
++++ b/unidepth/utils/ema_torch.py
+@@ -3,14 +3,13 @@
+ Licensed under the CC-BY NC 4.0 license (http://creativecommons.org/licenses/by-nc/4.0/)
+ """
+ 
+-from __future__ import division
+-from __future__ import unicode_literals
++from __future__ import division, unicode_literals
+ 
+-from typing import Iterable, Optional
+-import weakref
+-import copy
+ import contextlib
++import copy
++import weakref
+ from math import tanh
++from typing import Iterable, Optional
+ 
+ import torch
+ 
+diff --git a/unidepth/utils/evaluation_depth.py b/unidepth/utils/evaluation_depth.py
+index d31c12a..0ab2135 100644
+--- a/unidepth/utils/evaluation_depth.py
++++ b/unidepth/utils/evaluation_depth.py
+@@ -12,9 +12,10 @@
+ import torch
+ import torch.nn.functional as F
+ 
++from unidepth.utils.constants import DEPTH_BINS
++
+ # from chamfer_distance import ChamferDistance
+ 
+-from unidepth.utils.constants import DEPTH_BINS
+ 
+ 
+ # chamfer_cls = ChamferDistance()
+diff --git a/unidepth/utils/misc.py b/unidepth/utils/misc.py
+index cf4f4f5..7084f07 100644
+--- a/unidepth/utils/misc.py
++++ b/unidepth/utils/misc.py
+@@ -1,14 +1,12 @@
+-from functools import partial, wraps
+ from collections import defaultdict
++from functools import partial, wraps
+ 
+ import numpy as np
+-from scipy import interpolate
+-
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+-
+-from einops import rearrange, repeat, reduce
++from einops import rearrange, reduce, repeat
++from scipy import interpolate
+ 
+ 
+ def max_stack(tensors):
+diff --git a/unidepth/utils/positional_embedding.py b/unidepth/utils/positional_embedding.py
+index 8883076..63872de 100644
+--- a/unidepth/utils/positional_embedding.py
++++ b/unidepth/utils/positional_embedding.py
+@@ -8,7 +8,6 @@
+ 
+ import torch
+ import torch.nn as nn
+-
+ from einops import rearrange, repeat
+ 
+ 
+diff --git a/unidepth/utils/sht.py b/unidepth/utils/sht.py
+index 4b89273..4d6492a 100644
+--- a/unidepth/utils/sht.py
++++ b/unidepth/utils/sht.py
+@@ -1407,6 +1407,7 @@ def rsh_cart_8(xyz: torch.Tensor):
+ 
+ 
+ from typing import Optional
++
+ import torch
+ 
+ 
+diff --git a/unidepth/utils/visualization.py b/unidepth/utils/visualization.py
+index 8504ec0..85beba4 100644
+--- a/unidepth/utils/visualization.py
++++ b/unidepth/utils/visualization.py
+@@ -5,11 +5,11 @@
+ 
+ import os
+ 
++import matplotlib.pyplot as plt
+ import numpy as np
+-from PIL import Image
+-import matplotlib.cm
+-import wandb
+ import torch
++import wandb
++from PIL import Image
+ 
+ from unidepth.utils.misc import ssi_helper
+ 
+@@ -29,7 +29,7 @@ def colorize(
+     value = (value - vmin) / (vmax - vmin)  # vmin..vmax
+ 
+     # set color
+-    cmapper = matplotlib.cm.get_cmap(cmap)
++    cmapper = plt.get_cmap(cmap)
+     value = cmapper(value, bytes=True)  # (nxmx4)
+     value[invalid_mask] = 0
+     img = value[..., :3]

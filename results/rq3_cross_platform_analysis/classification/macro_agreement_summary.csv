@@ -1,0 +1,3 @@
+﻿sample,n,mean_binary_kappa,human_support_weighted_mean_kappa,exact_macro_matches,exact_macro_agreement
+BiRefNet_441,441,0.7482807739217917,0.7485847252176608,290,0.6575963718820862
+Cross_Project_400,400,0.7674644578402392,0.794745413856735,295,0.7375

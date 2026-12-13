@@ -1,0 +1,126 @@
+{
+  "checks_passed": true,
+  "patches": [
+    {
+      "commit_hash": "ce853a094a9ad0a9397f62f5cc2d9cf529353afe",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/f2ba5e8102bee69c8d96.diff",
+      "sha256": "09f7c9626bddaa381c88a38733b5ccb5355e92c797b9555ff480ef06fd820300",
+      "author_UTC": "2023-09-12T13:26:31+00:00"
+    },
+    {
+      "commit_hash": "96c0f5bedd59de8af09fbc3a3f79ff3eb5429cc3",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/6a8e4f93fb4348115a2e.diff",
+      "sha256": "dfbd31527bd2f70f9a59f5cab335a0333c715471d24178c0f8df227f8fdba56c",
+      "author_UTC": "2023-09-12T13:26:53+00:00"
+    },
+    {
+      "commit_hash": "9bbf6eb8dd5145dd4f5f72cc92f20337017745b9",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/c800117ebcab94f68d21.diff",
+      "sha256": "2797875bcc061e681086265f3d610871b412b44bb8dc1c5a93b9c1135eaa29a4",
+      "author_UTC": "2023-11-06T17:43:38+00:00"
+    },
+    {
+      "commit_hash": "cbdbc44e0f15752e439437d7078538f229e1ec99",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/fe82c819aca87b4e2e28.diff",
+      "sha256": "b8d8906e77a6a6f02e662a042ef0eb4a723e5487dcc6a53c72000754705c4667",
+      "author_UTC": "2023-11-07T13:16:44+00:00"
+    },
+    {
+      "commit_hash": "865bf5bf3b75b8ec8bdf7e3266a98154ca391baa",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/0af1837bd3f5a2d63eeb.diff",
+      "sha256": "e5b6d78430bf8598ef58193acf1235b3cb538ab75b105601aa8d2c680d50c8cc",
+      "author_UTC": "2023-11-07T10:21:38+00:00"
+    },
+    {
+      "commit_hash": "d3f05c498dc32e86921cc0cdf93c0f27efd3e069",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/acd0217f9a4599f47dc5.diff",
+      "sha256": "1542380595bfcae4827311d59dd50056cb966186ee21746b1dead40b13f52d8b",
+      "author_UTC": "2025-01-29T23:58:54+00:00"
+    },
+    {
+      "commit_hash": "e2b4e502a4d65dd12ce4ad1275d0c700b4843e00",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/d0e301b163ad74012765.diff",
+      "sha256": "1563164b08e779e9d2b9eaf0842390c2deacd42c1d319d0d90d37c4aa3048405",
+      "author_UTC": "2025-01-29T19:34:49+00:00"
+    },
+    {
+      "commit_hash": "e39594ff73fdbc751108e7daa246303c904bddb8",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/94d14b5421a751865aaa.diff",
+      "sha256": "ffedd5943a353be4829f427779197401e6af4e9a989f117f35ea3543d7333e8f",
+      "author_UTC": "2024-06-13T09:33:36+00:00"
+    },
+    {
+      "commit_hash": "7f1db1a68a7a8b65abcc43c1a16a12f745252db7",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/bdcbb308b1fbc7854665.diff",
+      "sha256": "9b5a54c4edf4b2b27d04873368854a8310ae7213075e1bb00399ae9179ee18d4",
+      "author_UTC": "2024-06-12T12:45:26+00:00"
+    },
+    {
+      "commit_hash": "9d759324e914de6c96dbd1468b3a4a50243c6528",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/d01efff4a3efaead8222.diff",
+      "sha256": "664a8f31088386d3661c23f563d4a18816a25fb99a4852bcd5408795da6e182d",
+      "author_UTC": "2023-11-30T22:51:22+00:00"
+    },
+    {
+      "commit_hash": "a34f475109cbea68bee972da91e2c723bd45c2ee",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/c2c7fbeda08e901c420a.diff",
+      "sha256": "f8d4dbd4a4edd2858a207636b1f3d0e6812f232df6c478648b3ddd277fdbb0e7",
+      "author_UTC": "2024-07-16T10:14:03+00:00"
+    },
+    {
+      "commit_hash": "fede455c2532b4f611fcef720825137b405af776",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/03253e57bfc4d96c1333.diff",
+      "sha256": "dda7984c472fd8b907c95ae421ba13442deb81d0865a546c6327c68da7f17c50",
+      "author_UTC": "2024-07-15T23:58:59+00:00"
+    },
+    {
+      "commit_hash": "0096a99066b73650354282eeef18114cf0dab75c",
+      "relative_patch": "data/rq3_cross_platform_analysis/content_cases/saved_patches/943bc106919684201b73.diff",
+      "sha256": "ad3422ab14f2bba8559147e3f6c1df198a57ebbffabbbe8cd2234be26a84d1f4",
+      "author_UTC": "2023-12-01T17:36:02+00:00"
+    },
+    {
+      "commit_hash": "cb783c1051c7d85a0c27aa3495632d142a4389f1",
+      "relative_patch": "data/rq3_cross_platform_analysis/examples/patches/cb783c1051c7d85a0c27aa3495632d142a4389f1.diff",
+      "sha256": "b47095fa49d5c3a078a86dc2d892305be0393aff61380b306555f4dd622e6fd7",
+      "author_UTC": "2025-05-22T11:13:39+00:00"
+    },
+    {
+      "commit_hash": "63ed37ac9341a0184282dda4fbbb6ac9238d3851",
+      "relative_patch": "data/rq3_cross_platform_analysis/examples/patches/63ed37ac9341a0184282dda4fbbb6ac9238d3851.diff",
+      "sha256": "7f76ef8e37e75c2899072e5d63e84c47b51fadae653ca0be9be66fd82949ff61",
+      "author_UTC": "2025-05-22T11:10:01+00:00"
+    },
+    {
+      "commit_hash": "6a6f4aa4197940add57724a7707d069478df56b1",
+      "relative_patch": "data/rq3_cross_platform_analysis/examples/patches/6a6f4aa4197940add57724a7707d069478df56b1.diff",
+      "sha256": "fe31f90f6f188a6f843a89835855fa9ef3f27b34943b2f1726b25a40c9b5d38f",
+      "author_UTC": "2025-02-24T03:32:07+00:00"
+    },
+    {
+      "commit_hash": "c9353aba6c6b45860c58c37d17e76568a8587e71",
+      "relative_patch": "data/rq3_cross_platform_analysis/examples/patches/c9353aba6c6b45860c58c37d17e76568a8587e71.diff",
+      "sha256": "7719368afa360338500aea66bd1a86833e75483d367d7f0b14bdecfbcbab3cac",
+      "author_UTC": "2025-02-24T03:25:44+00:00"
+    },
+    {
+      "commit_hash": "711ad2ea6aa40cfca18895e8aca02ab92df1a746",
+      "relative_patch": "data/rq3_cross_platform_analysis/examples/patches/711ad2ea6aa40cfca18895e8aca02ab92df1a746.diff",
+      "sha256": "fe31f90f6f188a6f843a89835855fa9ef3f27b34943b2f1726b25a40c9b5d38f",
+      "author_UTC": "2025-02-24T03:31:29+00:00"
+    },
+    {
+      "commit_hash": "3274a9636fc883aacb927e2084f067eb4d4a33df",
+      "relative_patch": "data/rq3_cross_platform_analysis/examples/patches/3274a9636fc883aacb927e2084f067eb4d4a33df.diff",
+      "sha256": "0ad56e048a9f2456374d5e2aa6c4808ded5fde2a6c303a020b8f9e911d35dd58",
+      "author_UTC": "2025-01-21T15:05:17+00:00"
+    },
+    {
+      "commit_hash": "90bcaf4c4c58d33acd68d2155f2ff37fba18a584",
+      "relative_patch": "data/rq3_cross_platform_analysis/examples/patches/90bcaf4c4c58d33acd68d2155f2ff37fba18a584.diff",
+      "sha256": "38cf92d6c4f25c8a379f2ee1c0aad820593e514961a57f1a93a021a729d2336d",
+      "author_UTC": "2025-01-22T23:24:44+00:00"
+    }
+  ],
+  "limit": "Content checks and author-time order do not establish causal transfer or validate the weekly Granger lag."
+}

@@ -1,0 +1,18 @@
+﻿analysis,period,reason,tests
+Total commits,Full shared history,InfeasibleTestError: The Granger causality test statistic cannot be computed because the VAR has a perfect fit of the data.,12
+Total commits,Full shared history,At least one series is constant,14
+Total commits,Full shared history,Missing saved platform history,2
+Macro categories,Full shared history,At least one series is constant,1926
+Macro categories,Full shared history,InfeasibleTestError: The Granger causality test statistic cannot be computed because the VAR has a perfect fit of the data.,169
+Macro categories,Full shared history,Missing saved platform history,32
+Total commits,Selected six-month window,No previously selected window: NO_WINDOW_WITH_BOTH_PLATFORMS_ACTIVE,16
+Total commits,Selected six-month window,No previously selected window: ACTIVITY_TOO_CONCENTRATED_FOR_MINIMAL_FILTER,40
+Total commits,Selected six-month window,No previously selected window: SHARED_HISTORY_SHORTER_THAN_WINDOW,12
+Total commits,Selected six-month window,No previously selected window: MISSING_SAVED_PLATFORM_HISTORY,2
+Macro categories,Selected six-month window,At least one series is constant,1462
+Macro categories,Selected six-month window,InfeasibleTestError: The Granger causality test statistic cannot be computed because the VAR has a perfect fit of the data.,131
+Macro categories,Selected six-month window,No previously selected window: NO_WINDOW_WITH_BOTH_PLATFORMS_ACTIVE,256
+Macro categories,Selected six-month window,No previously selected window: ACTIVITY_TOO_CONCENTRATED_FOR_MINIMAL_FILTER,640
+Macro categories,Selected six-month window,No previously selected window: SHARED_HISTORY_SHORTER_THAN_WINDOW,192
+Macro categories,Selected six-month window,No previously selected window: MISSING_SAVED_PLATFORM_HISTORY,32
+Macro categories,Selected six-month window,InfeasibleTestError: The x values include a column with constant values and so the test statistic cannot be computed.,34

@@ -1,0 +1,14 @@
+core_category,macro_code,macro_category
+Model architecture,Mod_Impl,Model implementation code
+Training and fine-tuning,Mod_Impl,Model implementation code
+Inference and deployment,Mod_Impl,Model implementation code
+Tokenization and preprocessing,Mod_Impl,Model implementation code
+Evaluation,Mod_Impl,Model implementation code
+Configuration,Mod_Art,Model artifacts and settings
+Data,Mod_Art,Model artifacts and settings
+Weights and checkpoints,Mod_Art,Model artifacts and settings
+Dependencies and packaging,Devel,Development infrastructure and repository maintenance
+Testing and automation,Devel,Development infrastructure and repository maintenance
+Repository maintenance,Devel,Development infrastructure and repository maintenance
+Documentation and model cards,Doc_Gov,Documentation and governance
+Licensing and governance,Doc_Gov,Documentation and governance

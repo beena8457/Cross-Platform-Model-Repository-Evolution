@@ -1,0 +1,64 @@
+{
+  "model_id": "tech4humans/yolov8s-signature-detector",
+  "github_repository": "tech4ai/t4ai-signature-detect-server",
+  "checks": {
+    "HF_handler_is_new_file": true,
+    "HF_reads_confidence_threshold": true,
+    "HF_reads_iou_threshold": true,
+    "HF_uses_thresholds_in_NMS": true,
+    "HF_explicit_model_repository": true,
+    "GH_GUI_is_new_file": true,
+    "GH_confidence_slider": true,
+    "GH_iou_slider": true,
+    "GH_passes_both_controls": true,
+    "GH_explicit_same_model_link": true,
+    "HF_week": true,
+    "GH_week": true
+  },
+  "HF_commit": "8fe2440d5c943c90eb40f7b2f4bc4288eb96ee31",
+  "GH_commit": "4f62b90e887d47c511aa94b4a9b2cf1edbaf61e3",
+  "HF_author_UTC": "2025-01-05T04:56:00+00:00",
+  "GH_author_UTC": "2025-01-10T18:38:07+00:00",
+  "author_time_gap": "5 days, 13:42:07",
+  "gap_seconds": 481327.0,
+  "weekly_counts": [
+    {
+      "model_id": "tech4humans/yolov8s-signature-detector",
+      "period": "Full shared history",
+      "week_start_UTC": "2025-01-03",
+      "platform": "GH",
+      "category": "Total commits",
+      "commits": "16"
+    },
+    {
+      "model_id": "tech4humans/yolov8s-signature-detector",
+      "period": "Full shared history",
+      "week_start_UTC": "2025-01-03",
+      "platform": "HF",
+      "category": "Total commits",
+      "commits": "24"
+    },
+    {
+      "model_id": "tech4humans/yolov8s-signature-detector",
+      "period": "Full shared history",
+      "week_start_UTC": "2025-01-10",
+      "platform": "GH",
+      "category": "Total commits",
+      "commits": "18"
+    },
+    {
+      "model_id": "tech4humans/yolov8s-signature-detector",
+      "period": "Full shared history",
+      "week_start_UTC": "2025-01-10",
+      "platform": "HF",
+      "category": "Total commits",
+      "commits": "19"
+    }
+  ],
+  "interpretation": "Functional correspondence: confidence and IoU controls for the same explicitly identified model, in consecutive weekly bins. Not a verified copy, checkpoint transfer, or causal explanation of the Granger result.",
+  "default_thresholds_differ": "HF IoU default 0.45; GH GUI default 0.5. Confidence default is 0.25 on both.",
+  "patch_SHA256": {
+    "8fe2440d5c943c90eb40f7b2f4bc4288eb96ee31": "6f2675ca185c1b4aeb1ab7fca88287ae525213c51ac1112caa4b76b34537a28a",
+    "4f62b90e887d47c511aa94b4a9b2cf1edbaf61e3": "a175c3eec007afee0fdf9fea6d5d3eb3a9688ec63150e3b4295868e189424d9e"
+  }
+}

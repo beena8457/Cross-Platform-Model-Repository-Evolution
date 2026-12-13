@@ -1,0 +1,239 @@
+diff --git a/README.md b/README.md
+index be4a7111f849e757fcbe3dd47fb9b0fcf4993899..407aa7598c60d5b91514221407deca5ef225c3f9 100644
+--- a/README.md
++++ b/README.md
+@@ -7,11 +7,12 @@ tags:
+ - time series foundation models
+ - time series
+ - time-series
++- transformers
+ - forecasting
+ - safetensors
+ - apache-2.0
+ paper:
+-- - Link to Paper
++- [Link to Paper] # TODO
+ datasets:
+ - Salesforce/GiftEvalPretrain
+ - autogluon/chronos_datasets
+@@ -19,65 +20,24 @@ leaderboards:
+ - GiftEval (if results are public)#TODO(Anna) check how to do that
+ - BOOM (if results are public)#TODO(Anna) check how to do that
+ license: apache-2.0
+-pipeline_tag: time-series-forecasting
+ ---
+ # Toto-Open-Base-1.0
+ 
+-<!-- TODO: Update this section to align with the new abstract of the paper once finalized. -->
++Toto (Time Series Optimized Transformer for [Observability](https://en.wikipedia.org/wiki/Observability_(software))) is a time-series foundation model designed for multi-variate time series forecasting, emphasizing observability metrics. Toto efficiently handles high-dimensional, sparse, and non-stationary data commonly encountered in observability scenarios.
+ 
+-Toto (Time Series Optimized Transformer for [Observability](https://en.wikipedia.org/wiki/Observability_(software))) is a time-series foundation model designed for multi-variate time series forecasting with a focus on observability metrics. Toto leverages new architectural innovations and training recipes making it able to efficiently handle high-dimensional, sparse, and non-stationary time series that are hallmarks of the observability domain.
+-
+-The model has been trained on a mixture of 2.36 trillion time series data points, 43% of which are data points taken from real-world observability metrics (note: no customer data was used to train this model). Toto demonstrates state-of-the-art zero-shot performance on observability-specific tasks as well as a top ranking performance (as of DATE) on the multi-domain time series forecasting GiftEval benchmark.
+-
+----
+ 
+ <div style="width: 90%; margin: auto; padding: 1rem;">
+   <img src="figures/architecture.png" alt="model architecture" style="width: 100%; height: auto;" />
+   <em style="display: block; margin-top: 0.5rem; text-align: center;">
+-    <strong>Overview of the Toto-Open-Base-1.0 model architecture:</strong>
+-    Multivariate input time series of <code>L</code> steps are scaled using causal patch-based instance normalization,
+-    transformed into patch embeddings, and passed through a decoder-only transformer stack. The transformed features are unembedded
+-    and passed through a Student-T mixture model (<em>Section: Probabilistic Prediction</em>) which generates probabilistic
+-    next-patch predictions.
+-    <strong>B.</strong> The patch embedding takes as input a time series of <code>M</code> channels by <code>L</code> time steps.
+-    It divides the time dimension into patches of size <code>P</code> and projects these linearly into an embedding space of
+-    latent dimension <code>D</code>. This results in an output of size <code>M × (L/P) × D</code> which is fed to the transformer decoder.
+-    <strong>C.</strong> The transformer stack contains <code>F</code> identical segments. Each segment contains <code>N</code> time-wise
+-    transformer blocks followed by one channel-wise block.
++    Overview of Toto-Open-Base-1.0 architecture.
+   </em>
+ </div>
+ 
+-### Key Features 
+-
+-- **Zero-Shot Forecasting**: Perform forecasting without fine-tuning on your specific time series
+-- **Multi-Variate Support**: Efficiently process multiple variables using Proportional Factorized Space-Time Attention
+-- **Decoder-Only Transformer Architecture**: supporting variable prediction horizons and context lengths.
+-- **Probabilistic Predictions**: Generate both point forecasts and uncertainty estimates using a Student-T mixture model
+-- **Causal Patch-Wise Instance Normalization:**  Improves forecasting performance and training stability in decoder-only models.
+-- **Extensive Pretraining on Large-Scale Data:** Pretrained on 5–10× more data than leading time series foundation models, using a combination of synthetic, public, and observability-specific datasets.
+-- **High-Dimensional Time Series Support:** Efficiently handles datasets with a large number of variables.
+-- **Tailored for Observability:** Observability metrics are machine-generated time series collected in near-real-time to monitor and optimize the performance and reliability of modern infrastructure and applications.
+-- **State-of-the-Art Performance**: Achieves top scores in benchmarks covering diverse time series forecasting tasks. This includes the established multi-domain benchmark [GiftEval](https://huggingface.co/spaces/Salesforce/GIFT-Eval), as well as our own observability-focused benchmark [BOOM](https://huggingface.co/datasets/Datadog/BOOM).
+-
+-For more information on Toto, including an architecture deep-dive and detailed evaluation results, see our [paper](#TODO-link-to-paper).
+-
+-### Model Weights
+-
+-Currently available checkpoints:
+-
+-| Checkpoint | Parameters | Config | Notes |
+-|------------|------------|--------|-------|
+-| [Toto-Open-Base-1.0](https://huggingface.co/Datadog/Toto-Open-Base-1.0/blob/main/model.safetensors) | 151M | [Config](https://huggingface.co/Datadog/Toto-Open-Base-1.0/blob/main/config.json)| The initial open relase of Toto. Achieves state-of-the-art performance on both general-purpose and observability-focused benchmarking tasks, as described in our paper. |
+-
+-
+-### Resources - TODO
++---
++---
+ 
+-- **Paper:** "[Link to arxiv paper]"
+-- **Repository:** [Toto](https://github.com/DataDog/toto.git)
+-- **Blog Post:** "[Link to Datadog BlogPost]"
+-- **BOOM:** [Dataset card](https://huggingface.co/datasets/Datadog/BOOM)
++## ⚡ Quick Start: Model Inference
+ 
+-## Usage
+ ### Installation
+ 
+ ```bash
+@@ -89,9 +49,9 @@ cd toto
+ pip install -r requirements.txt
+ ```
+ 
+-### Running an Inference
++### 🚀 Inference Example
+ 
+-Here's a simple example to get you started with forecasting:
++Here's how to quickly generate forecasts using Toto:
+ 
+ ```python
+ import torch
+@@ -99,23 +59,19 @@ from data.util.dataset import MaskedTimeseries
+ from inference.forecaster import TotoForecaster
+ from model.toto import Toto
+ 
+-# Load the pre-trained model
+-toto = Toto.from_pretrained('Datadog/Toto-Open-Base-1.0')
+-toto.to('cuda')  # Move to GPU
++# Load pre-trained Toto model
++toto = Toto.from_pretrained('Datadog/Toto-Open-Base-1.0').to('cuda')
+ 
+-# Optionally compile the model for faster inference
+-toto.compile()  # Uses Torch's JIT compilation for better performance
++# Optional: compile model for enhanced speed
++toto.compile()
+ 
+ forecaster = TotoForecaster(toto.model)
+ 
+-# Prepare your input time series (channels, time_steps)
+-input_series = torch.randn(7, 4096).to('cuda')  # Example with 7 variables and 4096 timesteps
+-
+-# Prepare timestamp information (optional, but expected by API; not used by the current model release)
++# Example input series (7 variables, 4096 timesteps)
++input_series = torch.randn(7, 4096).to('cuda')
+ timestamp_seconds = torch.zeros(7, 4096).to('cuda')
+-time_interval_seconds = torch.full((7,), 60*15).to('cuda')  # 15-minute intervals
++time_interval_seconds = torch.full((7,), 60*15).to('cuda')
+ 
+-# Create a MaskedTimeseries object
+ inputs = MaskedTimeseries(
+     series=input_series,
+     padding_mask=torch.full_like(input_series, True, dtype=torch.bool),
+@@ -124,52 +80,80 @@ inputs = MaskedTimeseries(
+     time_interval_seconds=time_interval_seconds,
+ )
+ 
+-# Generate forecasts for the next 336 timesteps
++# Generate forecasts for next 336 timesteps
+ forecast = forecaster.forecast(
+     inputs,
+     prediction_length=336,
+-    num_samples=256,  # Number of samples for probabilistic forecasting
+-    samples_per_batch=256,  # Control memory usage during inference
++    num_samples=256,
++    samples_per_batch=256,
+ )
+ 
+ # Access results
+-mean_prediction = forecast.mean  # Point forecasts
+-prediction_samples = forecast.samples  # Probabilistic samples
+-lower_quantile = forecast.quantile(0.1)  # 10th percentile for lower confidence bound
+-upper_quantile = forecast.quantile(0.9)  # 90th percentile for upper confidence bound
++mean_prediction = forecast.mean
++prediction_samples = forecast.samples
++lower_quantile = forecast.quantile(0.1)
++upper_quantile = forecast.quantile(0.9)
+ ```
+ 
+-For a step-by-step guide on running inferences with Toto, please refer to our [GitHub repository's inference tutorial notebook](https://github.com/DataDog/toto/blob/main/toto/notebooks/inference_tutorial.ipynb).
++For detailed inference instructions, refer to the [inference tutorial notebook](https://github.com/DataDog/toto/blob/main/toto/notebooks/inference_tutorial.ipynb).
++
++### Performance Recommendations
++- For best performance, install [xformers](https://github.com/facebookresearch/xformers) and [flash-attention](https://github.com/Dao-AILab/flash-attention).
+ 
+-#### Usage Recommendations
++---
+ 
+-- **For optimal inference speed, we highly suggest installing [xformers](https://github.com/facebookresearch/xformers?tab=readme-ov-file#installing-xformers) and [flash-attention](https://github.com/Dao-AILab/flash-attention?tab=readme-ov-file#installation-and-features)**
++### 💾 Available Checkpoints
+ 
+-## Training Details
++| Checkpoint | Parameters | Config | Size | Notes |
++|------------|------------|--------|------|-------|
++| [Toto-Open-Base-1.0](https://huggingface.co/Datadog/Toto-Open-Base-1.0/blob/main/model.safetensors) | 151M | [Config](https://huggingface.co/Datadog/Toto-Open-Base-1.0/blob/main/config.json) | 605 MB | Initial release with SOTA performance |
+ 
+-### Pre-Training Data
+ 
+-Toto was trained on a massive and diverse mixture of time series datasets:
++## ✨ Key Features
+ 
+-#### Observability Data
++- **Zero-Shot Forecasting**
++- **Multi-Variate Support**
++- **Decoder-Only Transformer Architecture**
++- **Probabilistic Predictions (Student-T mixture model)**
++- **Causal Patch-Wise Instance Normalization**
++- **Extensive Pretraining on Large-Scale Data**
++- **High-Dimensional Time Series Support**
++- **Tailored for Observability Metrics**
++- **State-of-the-Art Performance** on [GiftEval](https://huggingface.co/spaces/Salesforce/GIFT-Eval) and [BOOM](https://huggingface.co/datasets/Datadog/BOOM)
+ 
+-The largest portion of pretraining data comes from a dataset of approximately 1 trillion time series points collected from Datadog metrics. These metrics are generated from Datadog's monitoring of internal systems, and **do not** include any customer data. They cover a diverse array of software stacks and types of services, and span wide variety of domains within observability, including application performance, infrastructure, networking, security, databases, and more.
++---
+ 
+-#### Public Datasets
++## 📚 Training Data Summary
+ 
+-To improve the performance of Toto on general-purpose time series forecasting across many domains, we include publcly availa
+-- [GiftEval Pretrain](https://huggingface.co/datasets/Salesforce/GiftEvalPretrain)
+-- [Chronos pretraining data](https://huggingface.co/datasets/autogluon/chronos_datasets) (Note: only a subset of this dataset was used to avoid leakage with the GiftEval benchmark)
++- **Observability Metrics:** ~1 trillion points from Datadog internal systems (no customer data)
++- **Public Datasets:**
++  - [GiftEval Pretrain](https://huggingface.co/datasets/Salesforce/GiftEvalPretrain)
++  - [Chronos datasets](https://huggingface.co/datasets/autogluon/chronos_datasets)
++- **Synthetic Data:** ~1/3 of training data
+ 
+-#### Synthetic Data
+-To improve robustness, approximately 1/3 of the pretraining data mix consists of synthetically-generated time series.
++---
+ 
+-For more details about the pretraining data and preprocessing steps, please refer to the [paper](#TODO-Link-to-Paper).
++## 🔗 Additional Resources
+ 
++- **[Research Paper](#TODO-link-to-paper)**
++- **[GitHub Repository](https://github.com/DataDog/toto.git)**
++- **[Blog Post](#TODO-link-to-blogpost)**
++- **[BOOM Dataset](https://huggingface.co/datasets/Datadog/BOOM)**
+ 
+-## Citation
++---
++
++
++## 📖 Citation
+ If you use Toto in your research or applications, please cite us using the following:
+ 
+ ```bibtex
+-TODO
+-```
+\ No newline at end of file
++@misc{toto2025,
++  title={This Time is Different: An Observability Perspective on Time Series Foundation Models},
++  author={TODO},
++  year={2025},
++  eprint={arXiv:TODO},
++  archivePrefix={arXiv},
++  primaryClass={cs.LG}
++}
++
++```

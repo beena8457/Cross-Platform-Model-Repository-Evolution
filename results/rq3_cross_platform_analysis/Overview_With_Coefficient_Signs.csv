@@ -1,0 +1,5 @@
+﻿analysis,period,models,planned_tests,estimable_tests,non_estimable_tests,BH_significant_tests,significant_GH_to_HF,significant_HF_to_GH,models_with_estimable_tests,models_with_significant_tests,significant_GH_to_HF_models,significant_HF_to_GH_models,models_with_both_directions,significant_tests_passing_all_screens,models_without_estimable_tests,positive_significant_coefficients,negative_significant_coefficients
+Total commits,Full shared history,148,296,268,28,47,30,17,140,42,30,17,5,0,8,46,1
+Macro categories,Full shared history,148,4736,2609,2127,245,119,126,136,65,43,41,19,0,12,238,7
+Total commits,Selected six-month window,148,296,226,70,18,11,7,113,17,11,7,1,0,35,17,1
+Macro categories,Selected six-month window,148,4736,1989,2747,86,45,41,111,41,30,15,4,0,37,81,5

@@ -1,0 +1,21 @@
+{
+  "unique_commits": 53792,
+  "evidence_status_counts": {
+    "BOUNDED_EVIDENCE": 25218,
+    "SAVED_EVIDENCE": 28031,
+    "MESSAGE_ONLY": 543
+  },
+  "pilot_rows": 100,
+  "pilot_method": "Deterministic stratification by platform, evidence availability and BiRefNet reference availability.",
+  "register_sha256": "6deb5f3775d8c732e142bfc3606907b25ab35be1f0da91a22b47a899c594fb8e",
+  "max_evidence_budget": 9000,
+  "max_changed_lines_per_file": 18,
+  "unique_identity_verification_passed": true,
+  "existing_BiRefNet_references": 441,
+  "pilot_platforms": {
+    "github": 50,
+    "hf": 50
+  },
+  "live_GPU_inference_run": false,
+  "local_mock_pilot_resume_and_citation_check_passed": true
+}

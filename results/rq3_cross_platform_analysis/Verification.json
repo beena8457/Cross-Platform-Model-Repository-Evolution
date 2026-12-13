@@ -1,0 +1,13 @@
+{
+  "planned_tests": 10064,
+  "independently_verified_estimable_tests": 5092,
+  "BH_families_verified": 4,
+  "macro_test_count": 9472,
+  "total_test_count": 592,
+  "distinct_commit_union_weekly_rows_verified": 246500,
+  "all_existing_total_F_and_p_preserved": true,
+  "source_labels_changed": false,
+  "selected_windows_changed": false,
+  "original_window_selection_reproduced_for_models": 148,
+  "results_SHA256": "aebc8a1adc6b84860bb37c2eda285b51fa45d88afca0f8ce1a896861aa9ff97c"
+}

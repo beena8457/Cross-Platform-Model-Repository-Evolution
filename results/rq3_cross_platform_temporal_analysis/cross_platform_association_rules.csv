@@ -1,4 +1,0 @@
-antecedents_str,consequents_str,support,confidence,lift,supporting_baskets_count,supporting_basket_ids
-"github_Code & Headers, github_Dependencies, github_Documentation & Model Cards, hf_Documentation & Model Cards",github_Other,0.08875177978168011,0.8617511520737328,1.8211731970103862,187,"119, 120, 146, 147, 148, 149, 150, 151, 257, 258, 259, 260, 467, 468, 469, 470, 471, 472, 473, 479"
-"github_Code & Headers, github_Dependencies, hf_Documentation & Model Cards",github_Other,0.09634551495016612,0.8353909465020576,1.7654651196387516,203,"3, 119, 120, 146, 147, 148, 149, 150, 151, 257, 258, 259, 260, 410, 411, 467, 468, 469, 470, 471"
-"github_Dependencies, github_Documentation & Model Cards, hf_Documentation & Model Cards",github_Other,0.09397247271001424,0.8215767634854773,1.7362710538253767,198,"119, 120, 146, 147, 148, 149, 150, 151, 167, 168, 169, 257, 258, 259, 260, 467, 468, 469, 470, 471"

@@ -1,0 +1,65 @@
+﻿GH_category,HF_category,period,direction,significant,estimable,percentage,top_three_in_column
+Model implementation code,Model implementation code,Full shared history,GH to HF,10,53,18.867924528301888,True
+Model implementation code,Model implementation code,Full shared history,HF to GH,6,62,9.67741935483871,False
+Model implementation code,Model implementation code,Selected six-month window,GH to HF,2,39,5.128205128205129,False
+Model implementation code,Model implementation code,Selected six-month window,HF to GH,2,47,4.25531914893617,False
+Model implementation code,Model artifacts and settings,Full shared history,GH to HF,13,91,14.285714285714286,True
+Model implementation code,Model artifacts and settings,Full shared history,HF to GH,9,96,9.375,False
+Model implementation code,Model artifacts and settings,Selected six-month window,GH to HF,2,79,2.5316455696202533,False
+Model implementation code,Model artifacts and settings,Selected six-month window,HF to GH,3,85,3.5294117647058822,False
+Model implementation code,Development infrastructure and repository maintenance,Full shared history,GH to HF,2,42,4.761904761904762,False
+Model implementation code,Development infrastructure and repository maintenance,Full shared history,HF to GH,5,55,9.090909090909092,False
+Model implementation code,Development infrastructure and repository maintenance,Selected six-month window,GH to HF,1,23,4.3478260869565215,False
+Model implementation code,Development infrastructure and repository maintenance,Selected six-month window,HF to GH,1,35,2.857142857142857,False
+Model implementation code,Documentation and governance,Full shared history,GH to HF,10,108,9.25925925925926,False
+Model implementation code,Documentation and governance,Full shared history,HF to GH,12,117,10.256410256410257,False
+Model implementation code,Documentation and governance,Selected six-month window,GH to HF,4,87,4.597701149425287,False
+Model implementation code,Documentation and governance,Selected six-month window,HF to GH,2,89,2.247191011235955,False
+Model artifacts and settings,Model implementation code,Full shared history,GH to HF,1,54,1.8518518518518519,False
+Model artifacts and settings,Model implementation code,Full shared history,HF to GH,8,60,13.333333333333334,True
+Model artifacts and settings,Model implementation code,Selected six-month window,GH to HF,0,38,0.0,False
+Model artifacts and settings,Model implementation code,Selected six-month window,HF to GH,2,43,4.651162790697675,False
+Model artifacts and settings,Model artifacts and settings,Full shared history,GH to HF,12,99,12.121212121212121,False
+Model artifacts and settings,Model artifacts and settings,Full shared history,HF to GH,13,104,12.5,True
+Model artifacts and settings,Model artifacts and settings,Selected six-month window,GH to HF,2,85,2.3529411764705883,False
+Model artifacts and settings,Model artifacts and settings,Selected six-month window,HF to GH,4,90,4.444444444444445,False
+Model artifacts and settings,Development infrastructure and repository maintenance,Full shared history,GH to HF,1,42,2.380952380952381,False
+Model artifacts and settings,Development infrastructure and repository maintenance,Full shared history,HF to GH,6,53,11.320754716981131,False
+Model artifacts and settings,Development infrastructure and repository maintenance,Selected six-month window,GH to HF,0,23,0.0,False
+Model artifacts and settings,Development infrastructure and repository maintenance,Selected six-month window,HF to GH,2,33,6.0606060606060606,True
+Model artifacts and settings,Documentation and governance,Full shared history,GH to HF,15,114,13.157894736842104,False
+Model artifacts and settings,Documentation and governance,Full shared history,HF to GH,12,124,9.67741935483871,False
+Model artifacts and settings,Documentation and governance,Selected six-month window,GH to HF,10,91,10.989010989010989,True
+Model artifacts and settings,Documentation and governance,Selected six-month window,HF to GH,4,93,4.301075268817204,False
+Development infrastructure and repository maintenance,Model implementation code,Full shared history,GH to HF,3,54,5.555555555555555,False
+Development infrastructure and repository maintenance,Model implementation code,Full shared history,HF to GH,7,61,11.475409836065573,True
+Development infrastructure and repository maintenance,Model implementation code,Selected six-month window,GH to HF,1,37,2.7027027027027026,False
+Development infrastructure and repository maintenance,Model implementation code,Selected six-month window,HF to GH,1,44,2.272727272727273,False
+Development infrastructure and repository maintenance,Model artifacts and settings,Full shared history,GH to HF,11,100,11.0,False
+Development infrastructure and repository maintenance,Model artifacts and settings,Full shared history,HF to GH,6,104,5.769230769230769,False
+Development infrastructure and repository maintenance,Model artifacts and settings,Selected six-month window,GH to HF,3,78,3.8461538461538463,False
+Development infrastructure and repository maintenance,Model artifacts and settings,Selected six-month window,HF to GH,1,84,1.1904761904761905,False
+Development infrastructure and repository maintenance,Development infrastructure and repository maintenance,Full shared history,GH to HF,3,40,7.5,False
+Development infrastructure and repository maintenance,Development infrastructure and repository maintenance,Full shared history,HF to GH,3,52,5.769230769230769,False
+Development infrastructure and repository maintenance,Development infrastructure and repository maintenance,Selected six-month window,GH to HF,2,22,9.090909090909092,True
+Development infrastructure and repository maintenance,Development infrastructure and repository maintenance,Selected six-month window,HF to GH,1,34,2.9411764705882355,False
+Development infrastructure and repository maintenance,Documentation and governance,Full shared history,GH to HF,9,115,7.826086956521739,False
+Development infrastructure and repository maintenance,Documentation and governance,Full shared history,HF to GH,9,124,7.258064516129032,False
+Development infrastructure and repository maintenance,Documentation and governance,Selected six-month window,GH to HF,3,90,3.3333333333333335,False
+Development infrastructure and repository maintenance,Documentation and governance,Selected six-month window,HF to GH,2,93,2.150537634408602,False
+Documentation and governance,Model implementation code,Full shared history,GH to HF,3,57,5.2631578947368425,False
+Documentation and governance,Model implementation code,Full shared history,HF to GH,5,63,7.936507936507937,False
+Documentation and governance,Model implementation code,Selected six-month window,GH to HF,1,41,2.4390243902439024,False
+Documentation and governance,Model implementation code,Selected six-month window,HF to GH,3,46,6.521739130434782,True
+Documentation and governance,Model artifacts and settings,Full shared history,GH to HF,8,104,7.6923076923076925,False
+Documentation and governance,Model artifacts and settings,Full shared history,HF to GH,9,110,8.181818181818182,False
+Documentation and governance,Model artifacts and settings,Selected six-month window,GH to HF,3,88,3.409090909090909,False
+Documentation and governance,Model artifacts and settings,Selected six-month window,HF to GH,4,94,4.25531914893617,False
+Documentation and governance,Development infrastructure and repository maintenance,Full shared history,GH to HF,2,43,4.651162790697675,False
+Documentation and governance,Development infrastructure and repository maintenance,Full shared history,HF to GH,6,57,10.526315789473685,False
+Documentation and governance,Development infrastructure and repository maintenance,Selected six-month window,GH to HF,2,24,8.333333333333334,False
+Documentation and governance,Development infrastructure and repository maintenance,Selected six-month window,HF to GH,5,37,13.513513513513514,True
+Documentation and governance,Documentation and governance,Full shared history,GH to HF,16,121,13.223140495867769,True
+Documentation and governance,Documentation and governance,Full shared history,HF to GH,10,130,7.6923076923076925,False
+Documentation and governance,Documentation and governance,Selected six-month window,GH to HF,9,98,9.183673469387756,True
+Documentation and governance,Documentation and governance,Selected six-month window,HF to GH,4,99,4.040404040404041,False

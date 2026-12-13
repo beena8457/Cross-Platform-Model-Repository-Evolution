@@ -1,0 +1,13 @@
+{
+  "GitHub": {
+    "brand_page": "https://brand.github.com/foundations/logo",
+    "download": "https://brand.github.com/GitHub_Logos.zip",
+    "file_in_archive": "GitHub Logos/PNG/GitHub_Invertocat_Black.png"
+  },
+  "Hugging Face": {
+    "brand_page": "https://huggingface.co/brand",
+    "download": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg"
+  },
+  "rendering": "Official mark colours and aspect ratios retained. Card and arrow colours indicate platform/direction, not changes to the marks.",
+  "evidence": "These saved official marks are reused for the weekly XTTS-v2 and Kokoro example cards. See examples/weekly_content for the current inspected changes."
+}

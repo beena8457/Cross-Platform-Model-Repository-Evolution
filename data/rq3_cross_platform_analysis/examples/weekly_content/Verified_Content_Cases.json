@@ -1,0 +1,65 @@
+[
+  {
+    "case": "Kokoro dependency guidance",
+    "model_id": "hexgrad/Kokoro-82M",
+    "evidence": "Same installation requirement kokoro>=0.3.1 and soundfile in README usage/environment guidance.",
+    "limitation": "Related installation documentation, not evidence that the Conda instructions were copied.",
+    "source_commit": "e2b4e502a4d65dd12ce4ad1275d0c700b4843e00",
+    "target_commit": "87766f8d580fa26b1e29712e7556f8f071497dfe",
+    "source_UTC": "2025-01-29T19:34:49+00:00",
+    "target_UTC": "2025-02-01T17:30:20+00:00",
+    "source_week": "2025-01-24",
+    "target_week": "2025-01-31",
+    "checks": {
+      "HF_previous_requirement": true,
+      "HF_new_requirement": true,
+      "GH_same_requirement": true,
+      "GH_soundfile": true,
+      "GH_conda_documentation": true
+    },
+    "source_patch_sha256": "1563164b08e779e9d2b9eaf0842390c2deacd42c1d319d0d90d37c4aa3048405",
+    "target_patch_sha256": "29db6ffce2993e4c414703f70fe8a3cf3c9c7ef5150c99139fe1476681cfa541"
+  },
+  {
+    "case": "XTTS inference defaults",
+    "model_id": "coqui/XTTS-v2",
+    "evidence": "Same changes: temperature 0.65 -> 0.75; repetition_penalty 2.0 -> 10.0, from HF config.json to GH inference defaults.",
+    "limitation": "Exact parameter/value correspondence; does not establish which change caused the other or explains the fitted model.",
+    "source_commit": "865bf5bf3b75b8ec8bdf7e3266a98154ca391baa",
+    "target_commit": "675f98355077310f4f0fbb88fdb135730d0426f2",
+    "source_UTC": "2023-11-07T10:21:38+00:00",
+    "target_UTC": "2023-11-16T10:01:11+00:00",
+    "source_week": "2023-11-03",
+    "target_week": "2023-11-10",
+    "checks": {
+      "HF_temperature_change": true,
+      "HF_repetition_change": true,
+      "GH_temperature_change": true,
+      "GH_repetition_change": true,
+      "GH_xtts_implementation_file": true
+    },
+    "source_patch_sha256": "e5b6d78430bf8598ef58193acf1235b3cb538ab75b105601aa8d2c680d50c8cc",
+    "target_patch_sha256": "e353baf82ecb07aebbaf6275e2f2352d0decfc142621166f731a2e73c8add6f6"
+  },
+  {
+    "case": "Toto citation maintenance",
+    "model_id": "Datadog/Toto-Open-Base-1.0",
+    "evidence": "HF adds a citation template naming the Toto paper; GH subsequently fills its citation placeholder for the same paper.",
+    "limitation": "Partial citation correspondence, not a copied complete BibTeX entry across weeks. HF also completed its citation on 22 May, the same day as GH.",
+    "source_commit": "487f7ef74daa1739cae2348e45dd142840948686",
+    "target_commit": "cb783c1051c7d85a0c27aa3495632d142a4389f1",
+    "source_UTC": "2025-05-14T02:20:27+00:00",
+    "target_UTC": "2025-05-22T11:13:39+00:00",
+    "source_week": "2025-05-09",
+    "target_week": "2025-05-16",
+    "checks": {
+      "HF_specific_paper_title": true,
+      "GH_same_paper_title": true,
+      "HF_author_placeholder": true,
+      "GH_replaces_placeholder": true,
+      "GH_arxiv_identifier": true
+    },
+    "source_patch_sha256": "9f51add528fdf6503e1ad8273d6d42fd74890ecf99dbe5f1677fef94a601c535",
+    "target_patch_sha256": "b47095fa49d5c3a078a86dc2d892305be0393aff61380b306555f4dd622e6fd7"
+  }
+]

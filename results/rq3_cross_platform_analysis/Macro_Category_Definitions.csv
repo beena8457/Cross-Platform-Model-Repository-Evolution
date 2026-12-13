@@ -1,0 +1,14 @@
+﻿macro_category,core_category
+Model implementation code,Model architecture
+Model implementation code,Training and fine-tuning
+Model implementation code,Inference and deployment
+Model implementation code,Tokenization and preprocessing
+Model implementation code,Evaluation
+Model artifacts and settings,Configuration
+Model artifacts and settings,Data
+Model artifacts and settings,Weights and checkpoints
+Development infrastructure and repository maintenance,Dependencies and packaging
+Development infrastructure and repository maintenance,Testing and automation
+Development infrastructure and repository maintenance,Repository maintenance
+Documentation and governance,Documentation and model cards
+Documentation and governance,Licensing and governance

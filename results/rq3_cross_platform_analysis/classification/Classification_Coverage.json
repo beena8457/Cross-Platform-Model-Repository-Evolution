@@ -1,0 +1,11 @@
+{
+  "unique_commits": 53792,
+  "counts": {
+    "core": 53003,
+    "unresolved": 613,
+    "Unclear": 169,
+    "supplementary_only": 7
+  },
+  "core_categories": 13,
+  "human_labels_modified": false
+}

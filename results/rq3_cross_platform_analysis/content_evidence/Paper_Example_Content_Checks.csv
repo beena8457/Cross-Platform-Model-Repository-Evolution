@@ -1,0 +1,9 @@
+﻿case,evidence,value,gap_seconds
+hexgrad/Kokoro-82M,Matching normalized added documentation lines,7,15845
+coqui/XTTS-v2,Same removed option and exact checkpoint SHA-256 reference,6a09d1ad43896f06041ed8195956c9698f13b6189dc80f1c74bdc2b8e8d15324,59880
+coqui/XTTS-v2 reverse reference,HF checkpoint followed by GH registry reference,6a09d1ad43896f06041ed8195956c9698f13b6189dc80f1c74bdc2b8e8d15324,10506
+Datadog/Toto-Open-Base-1.0,"Matching BibTeX key, title and author lines",3,218
+tech4humans/yolov8s-signature-detector,Reciprocal repository links,model and inference-server references,116367
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B,Same author-field simplification in citations for different reports,DeepSeek-AI,383
+BAAI/bge-base-en-v1.5,No matching long added text; HF removes metadata entry,0,22
+lpiccinelli/unidepth-v2-vitl14,Model-specific pixels_bounds correspondence,"1400, 2400",74890

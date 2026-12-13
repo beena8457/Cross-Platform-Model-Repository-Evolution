@@ -1,0 +1,10 @@
+diff --git a/README.md b/README.md
+index 11f669a2e603e53a19e04ed041a9353e31eb826c..5124f01766405bb68a800cb760882a6f179e4191 100644
+--- a/README.md
++++ b/README.md
+@@ -1,5 +1,4 @@
+ ---
+-pipeline_tag: sentence-similarity
+ tags:
+ - sentence-transformers
+ - feature-extraction

@@ -1,0 +1,9 @@
+﻿sample,category,n,human_positive,automated_positive,agreement,binary_kappa
+BiRefNet_441,Model implementation code,441,222,180,0.8503401360544217,0.7010537992235163
+BiRefNet_441,Model artifacts and settings,441,190,213,0.8843537414965986,0.7676141471126127
+BiRefNet_441,Development infrastructure and repository maintenance,441,152,107,0.8526077097505669,0.6491045525210855
+BiRefNet_441,Documentation and governance,441,174,164,0.9410430839002267,0.8753505968299523
+Cross_Project_400,Model implementation code,400,109,76,0.8775,0.6587268421785761
+Cross_Project_400,Model artifacts and settings,400,126,112,0.875,0.7013855709507884
+Cross_Project_400,Development infrastructure and repository maintenance,400,96,86,0.93,0.8010233086981241
+Cross_Project_400,Documentation and governance,400,228,220,0.955,0.9087221095334684

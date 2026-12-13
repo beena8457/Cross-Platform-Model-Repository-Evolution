@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Illustrative one-week-lag Granger results for four projects}
+\scriptsize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{0.26\linewidth}Xllrrr}
+\toprule
+Model & Source / target & Direction & Period & F & Raw p & BH q \\
+\midrule
+hexgrad/Kokoro-82M & Doc-Gov / Doc-Gov & HF to GH & Full & 63.42 & 6.29e-10 & 4.96e-08 \\
+hexgrad/Kokoro-82M & Doc-Gov / Doc-Gov & HF to GH & Six months & 33.57 & 7.9e-06 & 0.00113 \\
+coqui/XTTS-v2 & Mod-Art. / Mod-Impl & HF to GH & Full & 23.21 & 4.96e-06 & 0.000204 \\
+coqui/XTTS-v2 & Mod-Art. / Mod-Impl & HF to GH & Six months & 5.11 & 0.0341 & 0.877 \\
+tech4humans/yolov8s-signature-detector & Total / Total & HF to GH & Full & 115.16 & 9.7e-14 & 4.79e-12 \\
+tech4humans/yolov8s-signature-detector & Total / Total & HF to GH & Six months & 58.64 & 1.21e-07 & 8.96e-06 \\
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B & Total / Total & GH to HF & Full & 34.36 & 7.39e-07 & 1.56e-05 \\
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B & Total / Total & GH to HF & Six months & 34.02 & 7.21e-06 & 0.000356 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\footnotesize One specified directional comparison per model, both periods. Cohort-wide BH values are used. XTTS-v2 selected-window result is not adjusted-significant. No displayed comparison passes every diagnostic screen.
+\end{table}

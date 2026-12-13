@@ -1,0 +1,96 @@
+diff --git a/README.md b/README.md
+index f60fd73ad4fc5c5e1a7c2e05be2d8d036a1acdd3..99e159265b29846beefb07a8a374c606790dc7ea 100644
+--- a/README.md
++++ b/README.md
+@@ -59,10 +59,10 @@ from meldataset import get_mel_spectrogram
+ 
+ # load wav file and compute mel spectrogram
+ wav, sr = librosa.load('/path/to/your/audio.wav', sr=model.h.sampling_rate, mono=True) # wav is np.ndarray with shape [T_time] and values in [-1, 1]
+-wav = torch.FloatTensor(wav).to(device).unsqueeze(0) # wav is FloatTensor with shape [B(1), T_time]
++wav = torch.FloatTensor(wav).unsqueeze(0) # wav is FloatTensor with shape [B(1), T_time]
+ 
+ # compute mel spectrogram from the ground truth audio
+-mel = get_mel_spectrogram(wav, model.h) # mel is FloatTensor with shape [B(1), C_mel, T_frame]
++mel = get_mel_spectrogram(wav, model.h).to(device) # mel is FloatTensor with shape [B(1), C_mel, T_frame]
+ 
+ # generate waveform from mel
+ with torch.inference_mode():
+diff --git a/bigvgan.py b/bigvgan.py
+index ca262d17428c98000010c13ba71708e4a6579482..04041b0ff78968c6ac02024bf600bf240d341bba 100644
+--- a/bigvgan.py
++++ b/bigvgan.py
+@@ -257,14 +257,18 @@ class BigVGAN(
+         return x
+ 
+     def remove_weight_norm(self):
+-        print('Removing weight norm...')
+-        for l in self.ups:
+-            for l_i in l:
+-                remove_weight_norm(l_i)
+-        for l in self.resblocks:
+-            l.remove_weight_norm()
+-        remove_weight_norm(self.conv_pre)
+-        remove_weight_norm(self.conv_post)
++        try:
++            print('Removing weight norm...')
++            for l in self.ups:
++                for l_i in l:
++                    remove_weight_norm(l_i)
++            for l in self.resblocks:
++                l.remove_weight_norm()
++            remove_weight_norm(self.conv_pre)
++            remove_weight_norm(self.conv_post)
++        except ValueError:
++            print('[INFO] Model already removed weight norm. Skipping!')
++            pass
+ 
+     ##################################################################
+     # additional methods for huggingface_hub support
+@@ -304,17 +308,21 @@ class BigVGAN(
+         ##################################################################
+         # download and load hyperparameters (h) used by BigVGAN
+         ##################################################################
+-        config_file = hf_hub_download(
+-            repo_id=model_id,
+-            filename='config.json',
+-            revision=revision,
+-            cache_dir=cache_dir,
+-            force_download=force_download,
+-            proxies=proxies,
+-            resume_download=resume_download,
+-            token=token,
+-            local_files_only=local_files_only,
+-        )
++        if os.path.isdir(model_id):
++            print("Loading config.json from local directory")
++            config_file = os.path.join(model_id, 'config.json')
++        else:
++            config_file = hf_hub_download(
++                repo_id=model_id,
++                filename='config.json',
++                revision=revision,
++                cache_dir=cache_dir,
++                force_download=force_download,
++                proxies=proxies,
++                resume_download=resume_download,
++                token=token,
++                local_files_only=local_files_only,
++            )
+         h = load_hparams_from_json(config_file)
+ 
+         ##################################################################
+@@ -347,6 +355,12 @@ class BigVGAN(
+                 )
+         
+         checkpoint_dict = torch.load(model_file, map_location=map_location)
+-        model.load_state_dict(checkpoint_dict['generator'])
++
++        try:
++            model.load_state_dict(checkpoint_dict['generator'])
++        except RuntimeError:
++            print(f"[INFO] the pretrained checkpoint does not contain weight norm. Loading the checkpoint after removing weight norm!")
++            model.remove_weight_norm()
++            model.load_state_dict(checkpoint_dict['generator'])
+ 
+         return model
+\ No newline at end of file

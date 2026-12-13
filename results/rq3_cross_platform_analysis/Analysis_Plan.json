@@ -1,0 +1,70 @@
+{
+  "models": 148,
+  "macro_categories": {
+    "Model implementation code": [
+      "Model architecture",
+      "Training and fine-tuning",
+      "Inference and deployment",
+      "Tokenization and preprocessing",
+      "Evaluation"
+    ],
+    "Model artifacts and settings": [
+      "Configuration",
+      "Data",
+      "Weights and checkpoints"
+    ],
+    "Development infrastructure and repository maintenance": [
+      "Dependencies and packaging",
+      "Testing and automation",
+      "Repository maintenance"
+    ],
+    "Documentation and governance": [
+      "Documentation and model cards",
+      "Licensing and governance"
+    ]
+  },
+  "lag_weeks": 1,
+  "frequency": "Complete Friday\u2013Thursday weeks, UTC author timestamps",
+  "cutoff_UTC": "2025-11-30",
+  "periods": [
+    "Full shared history",
+    "Selected six-month window"
+  ],
+  "selected_period": "Previous activity-selected 26-week windows reused exactly; not first six months",
+  "category_counting": "Distinct commit union within each macro category; categories can overlap",
+  "macro_tests_per_model": 64,
+  "total_commit_tests_per_model": 4,
+  "planned_tests": 10064,
+  "BH_families": [
+    {
+      "analysis": "Total commits",
+      "period": "Full shared history",
+      "planned_tests": 296
+    },
+    {
+      "analysis": "Macro categories",
+      "period": "Full shared history",
+      "planned_tests": 4736
+    },
+    {
+      "analysis": "Total commits",
+      "period": "Selected six-month window",
+      "planned_tests": 296
+    },
+    {
+      "analysis": "Macro categories",
+      "period": "Selected six-month window",
+      "planned_tests": 4736
+    }
+  ],
+  "non_estimable": "Reported F/p/q blank; p=1 only within planned BH adjustment",
+  "input_SHA256": {
+    "Content_Linked_Cases.csv": "c75b0e3ca78daafc6fdf1e3d99b376bd93bac20c965f108da3667a13a3affd50",
+    "Existing_Total_Commit_Tests_592.csv": "5484120353a4ceef541100517637ce8a912dee43eb4c9971932a44ec5ed3168c",
+    "Final_Unique_Commit_Labels_53792.csv": "c23c558a9c3ea805c195d0e0d4406288427df00c60fbbd47db12566a0dc0ce7b",
+    "Model_Cohort_148.csv": "eaab2107583a7d243a34dfea4bb51839a4e6d943ee8875276cab8854bb450b7b",
+    "Selected_Window_Dates_148.csv": "f4416aebe86eb89d68d62ef5691d000a5b6d926f2f4147324b86ffc8bd161504"
+  },
+  "interpretation": "Exploratory predictive association; neither semantic correspondence nor causal propagation",
+  "third_macro_name": "Development infrastructure and repository maintenance: provisional descriptive name; original child definitions unchanged"
+}
