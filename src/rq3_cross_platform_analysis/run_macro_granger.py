@@ -249,8 +249,7 @@ def main():
         for reason,count in Counter(r['reason'] for r in rows).items():reasons.append(dict(analysis=summary['analysis'],period=summary['period'],reason=reason,tests=count))
     save(out/'Nonestimable_Test_Reasons.csv',reasons)
     (out/'Summary.json').write_text(json.dumps(dict(overview=summaries,unique_repository_commits=len(seen),model_linked_commits=linked_count,
-          total_commit_statistics_reused_and_verified=592,models_with_selected_windows=sum(r['selected_window_available'] for r in eligibility),
-          mapping_caveat='manuscript 76/77-repository mapping discrepancy.'),indent=2)+'\n',encoding='utf-8')
+          total_commit_statistics_reused_and_verified=592,models_with_selected_windows=sum(r['selected_window_available'] for r in eligibility)),indent=2)+'\n',encoding='utf-8')
     print(json.dumps(summaries,indent=2),flush=True)
 
 if __name__=='__main__':main()

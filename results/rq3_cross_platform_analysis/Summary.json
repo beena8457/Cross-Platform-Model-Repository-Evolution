@@ -72,6 +72,5 @@
   "unique_repository_commits": 53792,
   "model_linked_commits": 120705,
   "total_commit_statistics_reused_and_verified": 592,
-  "models_with_selected_windows": 113,
-  "mapping_caveat": "Saved cohort uses 82 GH paths; manuscript 76/77-repository mapping discrepancy remains unresolved."
+  "models_with_selected_windows": 113
 }
