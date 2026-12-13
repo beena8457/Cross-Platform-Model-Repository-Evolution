@@ -1,6 +1,6 @@
 ﻿metric,unit,n,min,q1,median,q3,max,mean
-gh_issues_created,distinct GH path,82,0.0,35.25,145.5,456.25,4253.0,463.5
-gh_prs_created,distinct GH path,82,0.0,8.0,55.0,134.25,11411.0,324.5
-gh_discussions_created,distinct GH path,82,0.0,0.0,0.0,1.75,2121.0,78.01219512195122
-hf_discussions_without_prs_created,HF model repository,142,0.0,2.0,7.0,19.0,213.0,17.866197183098592
-hf_prs_created,HF model repository,142,0.0,3.0,6.0,12.0,338.0,13.211267605633802
+gh_prs_created,GitHub repository with reviewed PR counts,74,0,5,43,132,11411,307.70
+hf_prs_created,HF model repository with available PR counts,142,0,3,6,12,338,13.21
+gh_discussions_created,GitHub repository with reviewed discussion counts,74,0,0,0,1,2121,78.60
+hf_discussions_without_prs_created,HF model repository with available discussion counts,142,0,2,7,19,213,17.87
+gh_issues_created,GitHub repository with reviewed issue counts,77,0,32,128,405,4253,410.84

@@ -19,6 +19,8 @@ def rq0():
     selected = read(data / 'selected_models_dataset.csv')
     ids = {r['model_id'] for r in selected}
     assert len(selected) == len(ids) == 148
+    supplied=read(data / 'community_descriptive_statistics_manuscript.csv')
+    assert read(out / 'community_descriptive_statistics_snapshot.csv') == supplied
     contributors = read(out / 'paired_contributor_test/Paired_Contributor_Test.csv')[0]
     assert int(contributors['eligible_pairs']) == 145 and float(contributors['Wilcoxon_W']) == 95.5
     community = read(out / 'paired_community_tests/Community_Paired_Tests.csv')

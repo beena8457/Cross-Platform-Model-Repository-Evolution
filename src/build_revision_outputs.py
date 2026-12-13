@@ -122,7 +122,33 @@ def macro_outputs():
           [[r['model_id'],('Total / Total' if r['analysis']=='Total commits' else ABBREV[r['source_category']]+' / '+ABBREV[r['target_category']]),r['direction'],('Full' if r['period'].startswith('Full') else 'Six months'),f"{float(r['F']):.2f}",f"{float(r['raw_p']):.3g}",f"{float(r['BH_q']):.3g}"] for r in current],
           'One specified directional comparison per model, both periods. Cohort-wide BH values are used. XTTS-v2 selected-window result is not adjusted-significant. No displayed comparison passes every diagnostic screen.')
 
+def community_table():
+    out=ROOT/'results'/Q0
+    rows=read(out/'community_descriptive_statistics_snapshot.csv')
+    labels={'gh_prs_created':'GitHub PRs','hf_prs_created':'HF PRs',
+            'gh_discussions_created':'GitHub Discussions',
+            'hf_discussions_without_prs_created':'HF Discussions',
+            'gh_issues_created':'GitHub Issues'}
+    display=[]
+    for r in rows:
+        display.append([labels[r['metric']],r['n'],
+                        *[f"{float(r[k]):,.0f}" for k in ['min','q1','median','q3','max']],
+                        f"{float(r['mean']):.2f}"])
+    title='Descriptive statistics for number of PRs, discussions, and issues across forges'
+    table(out/'tables','community_descriptive_statistics_snapshot',title,
+          ['Activity','# Repos','Min','Q1','Median','Q3','Max','Mean'],display)
+    lines=[r'\begin{table}[t]',r'\centering',r'\small',r'\caption{'+title+'}',
+           r'\label{tab:hf_github_dis_issue}',r'\begin{tabular}{lrrrrrrr}',r'\toprule',
+           r'Activity & \# Repos & Min & Q1 & Median & Q3 & Max & Mean \\',r'\midrule']
+    for i,row in enumerate(display):
+        lines.append(' & '.join(row)+r' \\')
+        if i in {1,3}:lines.append(r'\hline')
+    lines.extend([r'\bottomrule',r'\end{tabular}',r'\end{table}'])
+    (out/'tables/community_descriptive_statistics_snapshot.tex').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+
+
 def saved_tables():
+    community_table()
     for rq in [Q0]:
         out=ROOT/'results'/rq
         names=({'community_descriptive_statistics_snapshot.csv','contributor_counts_per_association.csv','contributor_count_descriptives_working_77.csv','contributor_overlap_both_platforms_descriptive_stats.csv'} if rq==Q0 else
@@ -130,7 +156,7 @@ def saved_tables():
                {'commit_distribution_summary.csv','section_taxonomy_change_statistics_ignore_initial.csv','ui_metadata_change_statistics_ignore_initial.csv','github_category_commit_descriptive_stats.csv','hf_category_commit_descriptive_stats.csv'})
         for name in names:
             p=out/name
-            if not p.exists():continue
+            if not p.exists() or name=='community_descriptive_statistics_snapshot.csv':continue
             rows=read(p)
             # Large raw model tables remain CSV rather than repeated PDF pages.
             if len(rows)>40:continue

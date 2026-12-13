@@ -21,17 +21,12 @@ def summary(values):
 
 def rq0():
     out=ROOT/'results'/Q0
-    counts=read(out/'model_issue_pr_discussion_counts_refined.csv')
-    channel=[]
-    for field in ['gh_issues_created','gh_prs_created','gh_discussions_created','hf_discussions_without_prs_created','hf_prs_created']:
-        values=[];seen=set()
-        for r in counts:
-            if not r[field].strip():continue
-            if field.startswith('gh_'):
-                if r['github_repository'].lower() in seen:continue
-                seen.add(r['github_repository'].lower())
-            values.append(int(r[field]))
-        channel.append(dict(metric=field,unit='distinct GH path' if field.startswith('gh_') else 'HF model repository',**summary(values)))
+    # The manuscript table uses the supplied reviewed summary, including its
+    # activity-specific denominators. It is a separate input from model-level pairs.
+    channel=read(ROOT/'data'/Q0/'community_descriptive_statistics_manuscript.csv')
+    assert [(r['metric'],int(r['n'])) for r in channel]==[
+        ('gh_prs_created',74),('hf_prs_created',142),('gh_discussions_created',74),
+        ('hf_discussions_without_prs_created',142),('gh_issues_created',77)]
     save(out/'community_descriptive_statistics_snapshot.csv',channel)
     metrics=read(out/'contributor_overlap_per_model_metrics.csv')
     cover=read(out/'contributor_model_coverage_148.csv')

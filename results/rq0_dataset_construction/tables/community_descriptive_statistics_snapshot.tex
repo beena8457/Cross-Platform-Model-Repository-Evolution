@@ -1,17 +1,19 @@
 \begin{table}[t]
 \centering
-\caption{community descriptive statistics snapshot}
-\scriptsize
-\begin{tabularx}{\linewidth}{Xrrrrrrrr}
+\small
+\caption{Descriptive statistics for number of PRs, discussions, and issues across forges}
+\label{tab:hf_github_dis_issue}
+\begin{tabular}{lrrrrrrr}
 \toprule
-metric & unit & n & min & q1 & median & q3 & max & mean \\
+Activity & \# Repos & Min & Q1 & Median & Q3 & Max & Mean \\
 \midrule
-gh\_issues\_created & distinct GH path & 82 & 0 & 35.25 & 145.5 & 456.2 & 4253 & 463.5 \\
-gh\_prs\_created & distinct GH path & 82 & 0 & 8 & 55 & 134.2 & 1.141e+04 & 324.5 \\
-gh\_discussions\_created & distinct GH path & 82 & 0 & 0 & 0 & 1.75 & 2121 & 78.01 \\
-hf\_discussions\_without\_prs\_created & HF model repository & 142 & 0 & 2 & 7 & 19 & 213 & 17.87 \\
-hf\_prs\_created & HF model repository & 142 & 0 & 3 & 6 & 12 & 338 & 13.21 \\
+GitHub PRs & 74 & 0 & 5 & 43 & 132 & 11,411 & 307.70 \\
+HF PRs & 142 & 0 & 3 & 6 & 12 & 338 & 13.21 \\
+\hline
+GitHub Discussions & 74 & 0 & 0 & 0 & 1 & 2,121 & 78.60 \\
+HF Discussions & 142 & 0 & 2 & 7 & 19 & 213 & 17.87 \\
+\hline
+GitHub Issues & 77 & 0 & 32 & 128 & 405 & 4,253 & 410.84 \\
 \bottomrule
-\end{tabularx}
-\par\smallskip\footnotesize Derived from the saved snapshot; see the CSV and README for units and coverage.
+\end{tabular}
 \end{table}

@@ -56,7 +56,7 @@ The scripts are organized by research question. A typical execution order is:
 3. `src/rq2_commit_change_analysis/` to extract commit histories and model-card changes.
 4. `src/rq3_cross_platform_analysis/` to reproduce macro-category labels, agreement, weekly Granger results and figures.
 
-The repository already includes the generated `data/` and `results/` files, so the scripts do not need to be rerun unless the dataset is being refreshed.
+The repository includes the datasets and analysis results used in the study, together with the scripts needed to reproduce the analyses.
 
 For the revised RQ0/RQ3 analyses, reproduce the saved results with:
 
@@ -118,6 +118,7 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
+| `community_descriptive_statistics_manuscript.csv` | CSV | 5 | 504 B | Reviewed activity summary used for the manuscript table. |
 | `github_contributors_deduplicated.csv` | CSV | 7126 | 531.6 KB | Deduplicated GitHub contributor list by model. |
 | `hf_contributors_deduplicated.csv` | CSV | 502 | 39.4 KB | Deduplicated Hugging Face contributor list by model. |
 | `hf_github_contributor_matches.csv` | CSV | 248 | 32.6 KB | Matched Hugging Face and GitHub contributors used for overlap analysis. |
@@ -169,7 +170,7 @@ Additional folders: `brand_assets/`, `classification/`, `content_cases/`, `examp
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `community_descriptive_statistics_snapshot.csv` | CSV | 5 | 459 B | community descriptive statistics snapshot. |
+| `community_descriptive_statistics_snapshot.csv` | CSV | 5 | 513 B | Manuscript activity summary reproduced from the reviewed summary input. |
 | `contributor_count_descriptives_working_77.csv` | CSV | 2 | 256 B | contributor count descriptives working 77. |
 | `contributor_counts_per_association.csv` | CSV | 148 | 5.1 KB | contributor counts per association. |
 | `contributor_input_filter_audit.csv` | CSV | 4 | 383 B | contributor input filter audit. |
@@ -307,7 +308,7 @@ Additional folders: `overlap_analysis/`.
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `file_manifest.csv` | CSV | 296 | 45.8 KB | Complete file listing, logical CSV row counts, sizes and SHA-256 checksums. |
+| `file_manifest.csv` | CSV | 297 | 46.0 KB | Complete file listing, logical CSV row counts, sizes and SHA-256 checksums. |
 
 ## Notes
 
