@@ -1,0 +1,10 @@
+{
+  "checks_passed": true,
+  "models": 148,
+  "paired_contributors": 145,
+  "paired_community": 142,
+  "screening_records": 190,
+  "screening_agreements": 176,
+  "selected_mapping_GH_paths": 82,
+  "limitation": "Shared GH repositories repeat across pairs. The 82-path mapping and 77-path RQ1 inventory are not reconciled."
+}

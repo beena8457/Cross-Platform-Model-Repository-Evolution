@@ -1,0 +1,7 @@
+# Frozen study inputs and manifest checksums must survive checkout unchanged.
+* -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.gz binary
+*.xlsx binary

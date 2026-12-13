@@ -1,0 +1,27 @@
+# Offline workflows: no API collection or model inference.
+rq0:
+  - script: src/rq0_dataset_construction/build_model_repository_mapping.py
+  - script: src/rq0_dataset_construction/compute_contributor_overlap_statistics.py
+    args: [--config, configs/rq0_contributor_overlap_statistics.yaml]
+  - script: src/rq0_dataset_construction/compare_paired_community_counts.py
+    args: [--config, configs/rq0_paired_community_counts.yaml]
+  - script: src/rq0_dataset_construction/compare_paired_contributors.py
+    args: [--config, configs/rq0_paired_contributors.yaml]
+  - script: src/rq0_dataset_construction/automated_screening/summarize_screening.py
+  - script: src/rq0_dataset_construction/compute_descriptive_statistics.py
+  - script: src/build_revision_outputs.py
+    args: [--rq, rq0]
+  - script: src/validate_revision.py
+    args: [--rq, rq0]
+rq3:
+  - script: src/rq3_cross_platform_analysis/export_macro_classifications.py
+  - script: src/rq3_cross_platform_analysis/overlap_analysis/compare_overlaps.py
+    args: [data/rq3_cross_platform_analysis/overlap_analysis/Granger_Contributor_Overlap_148.csv]
+  - script: src/rq3_cross_platform_analysis/summarize_temporal_gaps.py
+  - script: src/rq3_cross_platform_analysis/verify_results.py
+  - script: src/rq3_cross_platform_analysis/plot_macro_activity.py
+  - script: src/rq3_cross_platform_analysis/plot_weekly_content_examples.py
+  - script: src/build_revision_outputs.py
+    args: [--rq, rq3]
+  - script: src/validate_revision.py
+    args: [--rq, rq3]

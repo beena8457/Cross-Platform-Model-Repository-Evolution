@@ -1,0 +1,11 @@
+{
+  "checks_passed": true,
+  "models": 148,
+  "unique_commits": 53792,
+  "assessment_records": 400,
+  "assessment_exact_matches": 295,
+  "planned_tests": 10064,
+  "BH_families": 4,
+  "current_illustrative_models": 4,
+  "adjusted_significant_tests_passing_all_screens": 0
+}

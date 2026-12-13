@@ -12,3 +12,9 @@ tmp/
 temp/
 cloned_repos/
 cache/
+
+# Local classification checkpoints and plot caches
+*.sqlite
+*.sqlite-*
+*.db
+.matplotlib/

@@ -8,9 +8,9 @@ This repository contains the scripts, datasets, and derived results used to stud
 .
 ├── configs/    # YAML configuration files used to run scripts reproducibly
 ├── data/       # Cleaned analysis datasets and intermediate CSV/JSON files
-├── results/    # Tables, summaries, mined rules, and figures used in the paper
+├── results/    # Tables, statistical summaries, and figures used in the paper
 ├── src/        # Python scripts grouped by research question
-├── docs/       # Reproducibility commands and repository-structure notes
+├── docs/       # File manifest
 ├── requirements.txt
 ├── .env.example
 ├── run_examples.sh
@@ -21,10 +21,10 @@ This repository contains the scripts, datasets, and derived results used to stud
 
 | Folder | Purpose |
 | --- | --- |
-| `rq0_dataset_construction` | Builds the study dataset, extracts GitHub links from Hugging Face model cards, collects issue/discussion/PR counts, and computes contributor-overlap statistics. |
+| `rq0_dataset_construction` | Builds the study dataset, extracts GitHub links from Hugging Face model cards, collects issue/discussion/PR counts, and computes paired Wilcoxon comparisons and contributor-overlap statistics. |
 | `rq1_file_inventory` | Inventories files in Hugging Face and GitHub repositories and maps files to analysis categories such as code, documentation, configuration, dependencies, model weights, and CI/CD. |
 | `rq2_commit_change_analysis` | Extracts file-level commit histories, model-card section changes, UI metadata/tag changes, and commit-count distributions. |
-| `rq3_cross_platform_temporal_analysis` | Merges Hugging Face and GitHub timelines, computes cross-platform delay events, and mines association rules between category changes across platforms. |
+| `rq3_cross_platform_analysis` | Exports macro-category commit classifications, evaluates label agreement, and analyzes cross-platform weekly activity using Granger tests. |
 
 ## Setup
 
@@ -40,7 +40,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Some collection scripts use the GitHub API and Hugging Face Hub. Copy `.env.example` to `.env` and add tokens if needed:
+Some collection scripts use the GitHub API and Hugging Face Hub. Set the following environment variables when collecting live data; `.env.example` lists their names:
 
 ```bash
 GITHUB_TOKEN=...
@@ -54,11 +54,25 @@ The scripts are organized by research question. A typical execution order is:
 1. `src/rq0_dataset_construction/` to build the model sample and collect model-level metadata.
 2. `src/rq1_file_inventory/` to build Hugging Face and GitHub file inventories.
 3. `src/rq2_commit_change_analysis/` to extract commit histories and model-card changes.
-4. `src/rq3_cross_platform_temporal_analysis/` to compute temporal delay summaries and cross-platform association rules.
+4. `src/rq3_cross_platform_analysis/` to reproduce macro-category labels, agreement, weekly Granger results and figures.
 
 The repository already includes the generated `data/` and `results/` files, so the scripts do not need to be rerun unless the dataset is being refreshed.
 
-Full command examples are provided in `docs/reproducibility_commands.md`.
+For the revised RQ0/RQ3 analyses, reproduce the saved results with:
+
+```bash
+python src/reproduce_revision.py --rq rq0
+python src/reproduce_revision.py --rq rq3
+```
+
+These commands use saved inputs without API collection or fresh LLM inference.
+The RQ3 workflow independently verifies the saved statistics and regenerates tables
+and figures. Add `--full-granger --workers 4` to refit all Granger tests first.
+The selected six-month windows are the recorded activity-selected 26-week windows.
+
+The complete file listing is in `docs/file_manifest.csv`. After intentionally
+regenerating files, refresh it with `python src/update_file_manifest.py`;
+use `--check` to verify the recorded checksums.
 
 Example:
 
@@ -74,29 +88,29 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `requirements.txt` | TXT | — | 139 B | Python package requirements. |
-| `.env.example` | EXAMPLE | — | 150 B | Template for required environment variables and API tokens. |
-| `.gitignore` | File | — | 151 B | Git ignore rules for local caches, environments, and sensitive files. |
-| `run_examples.sh` | SH | — | 722 B | Small shell script with example analysis runs. |
+| `requirements.txt` | TXT | — | 194 B | Python package requirements. |
+| `.env.example` | EXAMPLE | — | 77 B | Template for required environment variables and API tokens. |
+| `.gitignore` |  | — | 261 B | Git ignore rules for local caches, environments, and sensitive files. |
+| `.gitattributes` | File | — | 158 B | Preserves frozen file bytes and marks binary figures and archives. |
+| `run_examples.sh` | SH | — | 219 B | Small shell script with example analysis runs. |
 
 ### `configs/`
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `rq0_collect_hf_models_with_github_links.yaml` | YAML | — | 86 B | Config for collecting top Hugging Face models and GitHub links. |
-| `rq0_contributor_overlap_statistics.yaml` | YAML | — | 816 B | Config for contributor-overlap statistics. |
-| `rq0_model_issue_discussion_stats.yaml` | YAML | — | 148 B | Config for GitHub issue and Hugging Face discussion statistics. |
-| `rq0_model_issue_pr_discussion_counts.yaml` | YAML | — | 153 B | Config for issue, pull-request, and discussion counts. |
-| `rq0_top_hf_models_commit_counts.yaml` | YAML | — | 94 B | Config for top Hugging Face model commit counts. |
-| `rq1_github_file_inventory.yaml` | YAML | — | 310 B | Config for GitHub repository file inventory. |
-| `rq1_hf_file_inventory.yaml` | YAML | — | 231 B | Config for Hugging Face repository file inventory. |
-| `rq2_compute_commit_distribution.yaml` | YAML | — | 309 B | Config for commit-distribution summary. |
-| `rq2_github_commit_file_change_inventory.yaml` | YAML | — | 646 B | Config for GitHub file-level commit-change extraction. |
-| `rq2_hf_commit_file_change_inventory.yaml` | YAML | — | 622 B | Config for Hugging Face file-level commit-change extraction. |
-| `rq2_model_card_section_changes.yaml` | YAML | — | 454 B | Config for model-card section change classification. |
-| `rq2_ui_metadata_tag_changes.yaml` | YAML | — | 537 B | Config for UI metadata/tag change classification. |
-| `rq3_commit_time_differences.yaml` | YAML | — | 560 B | Config for cross-platform delay computation. |
-| `rq3_cross_platform_association_rules.yaml` | YAML | — | 760 B | Config for temporal basket association-rule mining. |
+| `revision_workflows.yaml` | YAML | — | 1.5 KB | Offline RQ0/RQ3 reproduction steps. |
+| `rq0_collect_hf_models_with_github_links.yaml` | YAML | — | 88 B | Config for collecting top Hugging Face models and GitHub links. |
+| `rq0_community_counts.yaml` | YAML | — | 529 B | Settings for issue, PR and discussion collection. |
+| `rq0_contributor_overlap_statistics.yaml` | YAML | — | 587 B | Config for contributor-overlap statistics. |
+| `rq0_paired_community_counts.yaml` | YAML | — | 158 B | Inputs and outputs for paired community-count tests. |
+| `rq0_paired_contributors.yaml` | YAML | — | 323 B | Inputs and outputs for paired contributor-count tests. |
+| `rq1_github_file_inventory.yaml` | YAML | — | 242 B | Config for GitHub repository file inventory. |
+| `rq1_hf_file_inventory.yaml` | YAML | — | 235 B | Config for Hugging Face repository file inventory. |
+| `rq2_compute_commit_distribution.yaml` | YAML | — | 313 B | Config for commit-distribution summary. |
+| `rq2_github_commit_file_change_inventory.yaml` | YAML | — | 654 B | Config for GitHub file-level commit-change extraction. |
+| `rq2_hf_commit_file_change_inventory.yaml` | YAML | — | 630 B | Config for Hugging Face file-level commit-change extraction. |
+| `rq2_model_card_section_changes.yaml` | YAML | — | 459 B | Config for model-card section change classification. |
+| `rq2_ui_metadata_tag_changes.yaml` | YAML | — | 543 B | Config for UI metadata/tag change classification. |
 
 ### `data/`
 
@@ -104,15 +118,16 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `github_contributors_deduplicated.csv` | CSV | 9943 | 761.1 KB | Deduplicated GitHub contributor list by model. |
-| `hf_contributors_deduplicated.csv` | CSV | 666 | 53.2 KB | Deduplicated Hugging Face contributor list by model. |
+| `github_contributors_deduplicated.csv` | CSV | 7126 | 531.6 KB | Deduplicated GitHub contributor list by model. |
+| `hf_contributors_deduplicated.csv` | CSV | 502 | 39.4 KB | Deduplicated Hugging Face contributor list by model. |
 | `hf_github_contributor_matches.csv` | CSV | 248 | 32.6 KB | Matched Hugging Face and GitHub contributors used for overlap analysis. |
-| `hf_models_with_github_links.csv` | CSV | 190 | 17.5 KB | Hugging Face models from the top-1000 snapshot for which GitHub links were retrieved. |
-| `hf_top_1000_downloads_commit_counts.csv` | CSV | 1000 | 96.7 KB | Top Hugging Face model snapshot with model-level commit-count information. |
-| `hf_user_github_profile_links.csv` | CSV | 955 | 103.0 KB | GitHub profile links extracted from Hugging Face user profiles. |
-| `model_issue_discussion_stats.csv` | CSV | 190 | 22.8 KB | Model-level GitHub issue counts and Hugging Face discussion counts. |
-| `model_issue_pr_discussion_counts.csv` | CSV | 190 | 26.9 KB | Extended model-level issue, pull-request, and discussion counts. |
+| `hf_models_with_github_links_manual_sort.csv` | CSV | 190 | 17.5 KB | hf models with github links manual sort. |
+| `hf_models_with_github_links_unsorted.csv` | CSV | 190 | 25.3 KB | hf models with github links unsorted. |
+| `hf_user_github_profile_links.csv` | CSV | 757 | 81.1 KB | GitHub profile links extracted from Hugging Face user profiles. |
+| `model_repository_associations_148.csv` | CSV | 148 | 7.8 KB | Selected model-to-repository mapping for paired analyses. |
 | `selected_models_dataset.csv` | CSV | 148 | 12.6 KB | Final validated model sample used for the analysis. |
+
+Additional folders: `automated_screening/`, `collection_audit/`, `screening/`, `working_mapping_audit/`.
 
 #### `data/rq1_file_inventory/`
 
@@ -134,17 +149,19 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 | `section_taxonomy_mapping_used.csv` | CSV | 1586 | 116.8 KB | Mapping from model-card sections to section-level taxonomy categories. |
 | `ui_metadata_field_mapping_used.csv` | CSV | 32 | 806 B | Mapping from UI metadata fields to metadata categories. |
 
-#### `data/rq3_cross_platform_temporal_analysis/`
+#### `data/rq3_cross_platform_analysis/`
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `cross_platform_delay_events.csv` | CSV | 1996 | 531.6 KB | Detected cross-platform delay events between Hugging Face and GitHub. |
-| `merged_commit_level_timeline.csv` | CSV | 109870 | 38.4 MB | Commit-level timeline used for temporal analysis. |
-| `merged_commit_level_with_time_differences.csv` | CSV | 243246 | 94.2 MB | Merged commit-level timeline with computed time differences. |
-| `merged_hf_github_commit_timeline.csv` | CSV | 427607 | 91.5 MB | Merged Hugging Face and GitHub commit timeline. |
-| `normalized_commit_times.csv` | CSV | 109870 | 43.9 MB | Commit timestamps normalized with elapsed time fields. |
-| `window_baskets.csv` | CSV | 2107 | 415.0 KB | Time-window baskets used for association-rule mining. |
-| `window_commit_details.csv` | CSV | 26145 | 8.7 MB | Commit details for each temporal basket used in rule mining. |
+| `Content_Linked_Cases.csv` | CSV | 7 | 5.2 KB | Content Linked Cases. |
+| `Existing_Total_Commit_Tests_592.csv` | CSV | 592 | 384.7 KB | Earlier total-activity statistics retained for verification. |
+| `Final_Unique_Commit_Labels_53792.csv` | CSV | 53792 | 11.2 MB | Final labels for 53,792 distinct repository commits. |
+| `Model_Cohort_148.csv` | CSV | 148 | 23.5 KB | Model cohort and linked repositories used by RQ3. |
+| `Original_Window_Selection_Plan.json` | JSON | — | 1.6 KB | Original Window Selection Plan. |
+| `RQ3_Content_Change_Sequences.pdf` | PDF | — | 34.3 KB | RQ3 Content Change Sequences. |
+| `Selected_Window_Dates_148.csv` | CSV | 148 | 15.1 KB | Recorded activity-selected 26-week windows and availability. |
+
+Additional folders: `brand_assets/`, `classification/`, `content_cases/`, `examples/`, `manual_evaluation/`, `overlap_analysis/`, `prompts/`, `temporal_gaps/`.
 
 ### `results/`
 
@@ -152,13 +169,19 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `contributor_overlap_descriptive_stats.csv` | CSV | 3 | 288 B | Descriptive statistics for contributor overlap metrics. |
-| `contributor_overlap_per_model_metrics.csv` | CSV | 190 | 13.2 KB | Per-model contributor overlap metrics. |
-| `debug_github_alias_map.csv` | CSV | 22286 | 1.8 MB | Debug file for GitHub contributor alias mapping. |
-| `debug_hf_alias_map.csv` | CSV | 1673 | 165.3 KB | Debug file for Hugging Face contributor alias mapping. |
-| `debug_match_union_mapped.csv` | CSV | 224 | 51.3 KB | Debug file for union-mapped contributor matching. |
-| `debug_matched_pairs.csv` | CSV | 212 | 20.9 KB | Debug file with matched contributor pairs. |
-| `model_issue_discussion_summary.csv` | CSV | 2 | 153 B | Descriptive summary of GitHub issues and Hugging Face discussions. |
+| `community_descriptive_statistics_snapshot.csv` | CSV | 5 | 459 B | community descriptive statistics snapshot. |
+| `contributor_count_descriptives_working_77.csv` | CSV | 2 | 256 B | contributor count descriptives working 77. |
+| `contributor_counts_per_association.csv` | CSV | 148 | 5.1 KB | contributor counts per association. |
+| `contributor_input_filter_audit.csv` | CSV | 4 | 383 B | contributor input filter audit. |
+| `contributor_model_coverage_148.csv` | CSV | 148 | 7.3 KB | contributor model coverage 148. |
+| `contributor_overlap_both_platforms_descriptive_stats.csv` | CSV | 3 | 300 B | contributor overlap both platforms descriptive stats. |
+| `contributor_overlap_descriptive_stats.csv` | CSV | 3 | 292 B | Descriptive statistics for contributor overlap metrics. |
+| `contributor_overlap_per_model_metrics.csv` | CSV | 148 | 10.8 KB | Per-model contributor overlap metrics. |
+| `model_counts_148.csv` | CSV | 148 | 25.7 KB | model counts 148. |
+| `model_issue_pr_discussion_counts_refined.csv` | CSV | 148 | 25.6 KB | model issue pr discussion counts refined. |
+| `verification.json` | JSON | — | 297 B | verification. |
+
+Additional folders: `automated_screening/`, `paired_community_tests/`, `paired_contributor_test/`, `tables/`.
 
 #### `results/rq1_file_inventory/`
 
@@ -188,16 +211,37 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 | `ui_metadata_change_statistics_ignore_initial.csv` | CSV | 11 | 929 B | Summary statistics for UI metadata changes. |
 | `ui_metadata_mean_changes_ignore_initial.png` | PNG | — | 164.4 KB | Figure showing mean UI metadata changes after ignoring initial additions. |
 
-#### `results/rq3_cross_platform_temporal_analysis/`
+#### `results/rq3_cross_platform_analysis/`
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `all_association_rules.csv` | CSV | 86 | 19.8 KB | All mined association rules from temporal baskets. |
-| `cross_platform_association_rules.csv` | CSV | 3 | 913 B | Filtered cross-platform association rules. |
-| `cross_platform_association_rules_with_examples.csv` | CSV | 14 | 51.5 KB | Cross-platform association rules with supporting examples. |
-| `cross_platform_delay_summary.csv` | CSV | 2 | 271 B | Descriptive summary of cross-platform delay events. |
-| `cross_platform_association_heatmap.png` | PNG | — | 371.4 KB | Heatmap visualization of cross-platform association rules. |
-| `frequent_itemsets.csv` | CSV | 105 | 11.0 KB | Frequent itemsets mined from temporal baskets. |
+| `All_10064_Tests.csv` | CSV | 10064 | 4.2 MB | All planned total-activity and macro-category tests. |
+| `All_BH_Significant_Tests.csv` | CSV | 396 | 182.3 KB | All BH Significant Tests. |
+| `Analysis_Overview.csv` | CSV | 4 | 652 B | Planned, estimable and adjusted-significant tests and model counts. |
+| `Analysis_Plan.json` | JSON | — | 2.5 KB | Analysis Plan. |
+| `Category_Combination_Frequencies.csv` | CSV | 68 | 20.9 KB | Category Combination Frequencies. |
+| `Category_Combination_Percentages.csv` | CSV | 64 | 8.2 KB | Category Combination Percentages. |
+| `Five_Project_Illustrative_Tests.csv` | CSV | 10 | 5.0 KB | Earlier five-project supporting results. |
+| `Four_Project_Main_Tests.csv` | CSV | 8 | 4.1 KB | Current four-project illustrative results using cohort-wide BH values. |
+| `Inspected_Content_Cases_New_Macro_Results.csv` | CSV | 24 | 5.9 KB | Inspected Content Cases New Macro Results. |
+| `Macro_Category_Definitions.csv` | CSV | 13 | 765 B | Macro Category Definitions. |
+| `Macro_Category_Tests_9472.csv` | CSV | 9472 | 3.9 MB | All macro-category combinations, directions and periods. |
+| `Model_Analysis_Coverage_148.csv` | CSV | 148 | 40.1 KB | Model Analysis Coverage 148. |
+| `Model_Window_Eligibility_148.csv` | CSV | 148 | 16.5 KB | Model Window Eligibility 148. |
+| `Nonestimable_Test_Reasons.csv` | CSV | 17 | 1.9 KB | Nonestimable Test Reasons. |
+| `Overall_Macro_Category_Distribution.csv` | CSV | 4 | 386 B | Overall Macro Category Distribution. |
+| `Overview_With_Coefficient_Signs.csv` | CSV | 4 | 783 B | Overview With Coefficient Signs. |
+| `Reproduced_Window_Selection_148.csv` | CSV | 148 | 12.2 KB | Reproduced Window Selection 148. |
+| `Runtime_Versions.json` | JSON | — | 152 B | Runtime Versions. |
+| `Series_Stationarity_Checks.csv` | CSV | 2960 | 2.6 MB | Series Stationarity Checks. |
+| `Summary.json` | JSON | — | 2.6 KB | Summary. |
+| `Supporting_All_Granger_Results.xlsx` | XLSX | — | 104.6 KB | Supporting All Granger Results. |
+| `Total_Commit_Tests_592.csv` | CSV | 592 | 252.7 KB | Total-activity tests in both directions and periods. |
+| `Verification.json` | JSON | — | 497 B | Verification. |
+| `Weekly_Macro_Counts.csv` | CSV | 246500 | 23.1 MB | Weekly counts for each association, period, platform and macro category. |
+| `Weekly_Macro_Counts.csv.gz` | GZ | — | 862.5 KB | Weekly Macro Counts.csv. |
+
+Additional folders: `classification/`, `content_evidence/`, `figures/`, `overlap_analysis/`, `prompts/`, `tables/`, `temporal_gaps/`.
 
 ### `src/`
 
@@ -205,17 +249,27 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 
 | File | Type | Default config | Description |
 | --- | --- | --- | --- |
+| `build_revision_outputs.py` | PY | — | Generates revision tables and the results index. |
+| `reproduce_revision.py` | PY | `configs/revision_workflows.yaml` | Runs the configured RQ0/RQ3 offline reproduction steps. |
 | `runtime_config.py` | PY | — | Shared runtime helper used by scripts to read YAML configs and CLI overrides. |
+| `update_file_manifest.py` | PY | — | Builds or verifies the file manifest and SHA-256 checksums. |
+| `validate_revision.py` | PY | — | Checks revised cohort coverage and reported statistics. |
+
+Additional folders: `rq0_dataset_construction/`, `rq1_file_inventory/`, `rq2_commit_change_analysis/`, `rq3_cross_platform_analysis/`.
 
 #### `src/rq0_dataset_construction/`
 
 | File | Type | Default config | Description |
 | --- | --- | --- | --- |
+| `build_model_repository_mapping.py` | PY | — | Builds model-level repository associations for the selected cohort. |
 | `collect_hf_models_with_github_links.py` | PY | `configs/rq0_collect_hf_models_with_github_links.yaml` | Collects top Hugging Face models and extracts GitHub repository links from model cards. |
-| `collect_model_issue_discussion_stats.py` | PY | `configs/rq0_model_issue_discussion_stats.yaml` | Collects GitHub issue counts and Hugging Face discussion counts for selected models. |
-| `collect_model_issue_pr_discussion_counts.py` | PY | `configs/rq0_model_issue_pr_discussion_counts.yaml` | Collects GitHub issue/PR counts and Hugging Face discussion counts. |
-| `collect_top_hf_models_commit_counts.py` | PY | `configs/rq0_top_hf_models_commit_counts.yaml` | Collects commit-count information for the top Hugging Face model snapshot. |
+| `collect_rq0_community_counts_repo.py` | PY | `configs/rq0_community_counts.yaml` | Collects GitHub and HF issue, PR and discussion counts. |
+| `compare_paired_community_counts.py` | PY | `configs/rq0_paired_community_counts.yaml` | Paired Wilcoxon tests and effect sizes for PR and discussion counts. |
+| `compare_paired_contributors.py` | PY | `configs/rq0_paired_contributors.yaml` | Paired Wilcoxon contributor comparison and matched-pairs rank-biserial effect. |
 | `compute_contributor_overlap_statistics.py` | PY | `configs/rq0_contributor_overlap_statistics.yaml` | Computes contributor overlap between Hugging Face and GitHub contributors. |
+| `compute_descriptive_statistics.py` | PY | — | Rebuilds RQ0 community and contributor descriptive summaries. |
+
+Additional folders: `automated_screening/`.
 
 #### `src/rq1_file_inventory/`
 
@@ -234,21 +288,28 @@ Primary input/output paths can also be overridden directly with `--input` and `-
 | `github_commit_file_change_inventory.py` | PY | `configs/rq2_github_commit_file_change_inventory.yaml` | Extracts GitHub file-level commit-change inventory. |
 | `hf_commit_file_change_inventory.py` | PY | `configs/rq2_hf_commit_file_change_inventory.yaml` | Extracts Hugging Face file-level commit-change inventory. |
 
-#### `src/rq3_cross_platform_temporal_analysis/`
+#### `src/rq3_cross_platform_analysis/`
 
 | File | Type | Default config | Description |
 | --- | --- | --- | --- |
-| `compute_cross_platform_commit_time_differences.py` | PY | `configs/rq3_commit_time_differences.yaml` | Computes delay events and temporal summaries across Hugging Face and GitHub. |
-| `mine_cross_platform_association_rules.py` | PY | `configs/rq3_cross_platform_association_rules.yaml` | Mines frequent itemsets and association rules from temporal cross-platform baskets. |
+| `classify_commits.py` | PY | — | Classifies saved commit evidence with the configured LLM endpoint. |
+| `export_macro_classifications.py` | PY | — | Maps functional labels to macro categories and reproduces agreement. |
+| `plot_macro_activity.py` | PY | — | Generates macro-category timelines and frequency figures. |
+| `plot_weekly_content_examples.py` | PY | — | Draws inspected examples in adjacent weekly bins. |
+| `prepare_inputs.py` | PY | — | Prepares analysis inputs from saved classified commit records. |
+| `run_macro_granger.py` | PY | — | Fits total-activity and all macro-category combination Granger tests. |
+| `summarize_temporal_gaps.py` | PY | — | Summarizes the saved temporal-gap events. |
+| `verify_results.py` | PY | — | Independently verifies saved F statistics, BH families and weekly counts. |
+
+Additional folders: `overlap_analysis/`.
 
 ### `docs/`
 
 | File | Type | Rows | Size | Description |
 | --- | --- | --- | --- | --- |
-| `repository_structure.md` | MD | — | 2.0 KB | Notes explaining the repository organization and naming decisions. |
-| `reproducibility_commands.md` | MD | — | 3.1 KB | Command examples for reproducing each research-question analysis. |
+| `file_manifest.csv` | CSV | 296 | 45.8 KB | Complete file listing, logical CSV row counts, sizes and SHA-256 checksums. |
 
 ## Notes
 
 - The repository uses config-based paths. Check `configs/` before refreshing or rerunning a dataset collection step.
-- The Hugging Face top-1000 model list was collected as a snapshot at the time of data collection. Hugging Face rankings, download counts, and model-card contents are dynamic, so rerunning the live API may produce a different candidate set. The paper analyzes the final validated set of 190 models for which usable GitHub repository data could be retrieved from the September 2025 snapshot.
+- The Hugging Face top-1000 model list was collected as a snapshot at the time of data collection. Hugging Face rankings, download counts, and model-card contents are dynamic, so rerunning the live API may produce a different candidate set. The initial screening set contains 190 model–repository associations; the revised analysis cohort contains 148 selected models.
